@@ -20,9 +20,15 @@ def programs(name, extended):
         yield ("spectrum_check.py",)
         yield ("relaxation_check.py",)
         yield ("frontier_check.py",)
+        yield ("flag_check.py",)
+        yield ("koszul_check.py",)
+        yield ("odd_check.py",)
+        yield ("traces_check.py",)
+        yield ("asymptotic_check.py",)
         yield ("eleven_check.py",)
         yield ("shear_check.py",)
         if extended:
+            yield ("shadow_check.py",)
             yield ("codim_check.py",)
             yield ("codim_check.py", "odd")
             yield ("codim_check.py", "10", "3")
@@ -33,6 +39,7 @@ def programs(name, extended):
             yield ("cubic_check.py",)
         if name == "ramsey":
             yield ("higher_check.py",)
+            yield ("seven_check.py",)
 
 
 def main():
@@ -40,7 +47,7 @@ def main():
     parser.add_argument("tracks", nargs="*", help="default: " + " ".join(TRACKS))
     parser.add_argument("-v", "--verbose", action="store_true", help="show all checks")
     parser.add_argument("--extended", action="store_true",
-                        help="include large PD7 matrices (NumPy, several minutes, >1.5 GiB)")
+                        help="include PD10 ranks 26-29 and large PD7 matrices (NumPy, several minutes, >1.5 GiB)")
     args = parser.parse_args()
     names = args.tracks or TRACKS
     if set(names) - set(TRACKS):

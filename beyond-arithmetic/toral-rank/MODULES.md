@@ -10,7 +10,7 @@
 
 这里不要求形式性、对偶或陈类独立。若陈类独立，且 $D$ 是底空间最高非零上同调次数，取等必有 $D\ge 2r$。特别地，[十维问题](TEN.md)中 $m=s=0$ 的整个区间都满足猜想，独立陈类且 $r>5$ 时有 $b(X)\ge 2^r+2$。第 4 节给出含奇次时也能计算的修正量。
 
-**已有结果及本文的分工。** [Walker，定理 2](https://arxiv.org/pdf/1702.02560) 在包含有理数的局部完全交环上处理具有有限自由分解的非零有限长度模，给出了相应的完全交等号判据。[Zoller 讲义，第 5 节、定理 5.5](https://www.math.ku.dk/english/calendar/events/rank-conjectures/TRC_script.pdf) 解释了形式同伦商时的应用。[VandeBogert，定理 4.15(1)](https://arxiv.org/pdf/2408.02749) 已给出带 $\mathbb Z/2$ 分次的自由旗微分模的 Euler 比值界，可用于多项式环上的极小 Hirsch–Brown 模型（在齐次极大理想处局部化，按生成元的上同调次数组成自由旗）。下面直接用两个纤维化证明这个界在拓扑上的版本。额外的步骤是利用三个因子的复合来分析取等，再由乘法和低次收缩计算余量。本文为工作稿，不主张优先权。
+**已有结果及本文的分工。** [Walker，定理 2](https://arxiv.org/pdf/1702.02560) 在包含有理数的局部完全交环上处理具有有限自由分解的非零有限长度模，给出了相应的完全交等号判据。[Zoller 讲义，第 5 节、定理 5.5](https://www.math.ku.dk/english/calendar/events/rank-conjectures/TRC_script.pdf) 解释了形式同伦商时的应用。[VandeBogert，定理 4.15(1)](https://arxiv.org/pdf/2408.02749) 已给出带 $\mathbb Z/2$ 分次的自由旗微分模的 Euler 比值界，可用于多项式环上的极小 Hirsch–Brown 模型（在齐次极大理想处局部化，按生成元的上同调次数组成自由旗）。[Amann–Zoller，命题 5.7](https://arxiv.org/pdf/1910.04746#page=30) 在 almost MOD-formal 或 formal core 等假设下研究了取等与奇维球面乘积的关系。这里的取等推导使用底空间纯偶和主丛乘法结构，未预设这些形式性条件。[VandeBogert，注 4.16](https://arxiv.org/pdf/2408.02749#page=36) 讨论了一般微分模取等问题的障碍。下面直接用两个纤维化证明这个界在拓扑上的版本。额外的步骤是利用三个因子的复合来分析取等，再由乘法和低次收缩计算余量。本文为工作稿，不主张优先权。
 
 ## 1　同一空间上的两条谱序列
 
