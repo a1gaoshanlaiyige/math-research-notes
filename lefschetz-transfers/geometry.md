@@ -12,9 +12,9 @@ $$
 
 用一个一般的非退化交替形式 $\lambda$ 在 $\mathbf C^4$ 上定义三维簇 $X\subset M$。一对不同点 $\{u,v\}$ 属于 $X$ 当且仅当 $\lambda(u,v)=0$，再取闭包。等价地，$X$ 是张成直线给出的 Grassmann 映射下一个一般 Plücker 超平面的原像。以下在 $X$ 上沿用同样的除子记号。
 
-取任意光滑 $S_m\in|mH|$，$m\ge1$，嵌入记为 $i$。对应从第二因子拉入，推到第一因子。记 $\delta_H$ 为双支配整四维子簇 $Z\subset X\times X$ 中，使 $Z^*(H\cup\omega)\ne0$ 的最小一般纤维 $H$ 次数。记 $\gamma_m$ 为双支配整三维子簇 $\Gamma\subset X\times S_m$ 中，使 $\Gamma^*i^*\omega\ne0$ 的最小第一投影次数。这里 $0\ne\omega\in H^{2,0}(X)$。若改用光滑整覆盖 $p:Y\to X$ 及占优有理映射 $q:Y\dashrightarrow S_m$ 定义 $\gamma_m$，所得极小值相同。取联合像会把迹和次数同时除以联合映射的泛次数，反向则解消联合像。
+取任意光滑 $S_m\in|mH|$，$m\ge1$，嵌入记为 $i$。对应从第二因子拉入，推到第一因子。记 $\delta_H$ 为双支配整四维子簇 $Z\subset X\times X$ 中，使 $Z^*(H\cup\omega)\ne0$ 的最小一般纤维 $H$ 次数。记 $\gamma_m$ 为双支配整三维子簇 $\Gamma\subset X\times S_m$ 中，使 $\Gamma^*i^*\omega\ne0$ 的最小第一投影次数。这里 $0\ne\omega\in H^{2,0}(X)$。若改用从光滑射影整三维簇出发的泛有限占优态射 $p:Y\to X$ 及占优有理映射 $q:Y\dashrightarrow S_m$ 定义 $\gamma_m$，所得极小值相同。取联合像会把迹和次数同时除以联合映射的泛次数，反向则解消联合像。
 
-**命题 G。** 对上述 $X$ 有 $K_X=L$ 丰沛，$h^{2,0}(X)=1$，而且不存在从 $X$ 到几何亏格为正的光滑射影曲面的占优有理映射。尽管如此，对每个 $m\ge1$ 和每个上述 $S_m$，有一张光滑整覆盖及一个占优映射，满足
+**命题 G。** 对上述 $X$ 有 $K_X=L$ 充足，$h^{2,0}(X)=1$，而且不存在从 $X$ 到几何亏格为正的光滑射影曲面的占优有理映射。尽管如此，对每个 $m\ge1$ 和每个上述 $S_m$，存在光滑射影整三维簇 $Y_m$ 和占优态射 $p:Y_m\to X$、$q:Y_m\to S_m$，满足
 
 $$
 \deg p=2m(4N-1),\qquad
@@ -34,7 +34,7 @@ $$
 
 **已知结果与本文计算。** [Beauville，§6、定理 3 和命题 6](https://math.univ-cotedazur.fr/u/beauvill/pubs/jdg.pdf#page=11) 给出 $M$ 的全纯辛几何。[Charles–Markman，定理 1.1](https://www.math.ens.psl.eu/~charles/Lef_Markman.pdf#page=2) 包含 $M$ 的标准猜想。取极化 $L$，弱 Lefschetz 及其对偶把环境的 $H^2$ 和 $H^6$ 分别同 $X$ 的 $H^2$ 和 $H^4$ 联系起来，且 $j_*j^*=L\cup-$，其中 $j:X\hookrightarrow M$。因此 $j^*(L_M^2)^{-1}j_*$ 给出 $L_X$ 的代数逆。这个例子的 $B(X)$ 早已有证明。下文研究具体的函数域图、迹系数、最低次数和达到最低次数的曲线。这里沿用 [Voisin，式 (2)、命题 1.1](https://webusers.imj-prg.fr/~claire.voisin/Articlesweb/triangle12sept.pdf#page=2) 讨论的曲面对应方向。由曲面给出满射这一判据可参照 [Charles，推论 10、注 11](https://www.math.ens.psl.eu/~charles/Lef_cmh_3.pdf#page=7)。未对优先权作判断。
 
-## 2　从标记一个点得到有限覆盖
+## 2　从标记一个点得到泛有限覆盖
 
 令 $\rho:\widetilde M=\operatorname{Bl}_{\Delta}(T\times T)\to T\times T$，例外除子为 $E$，$\pi:\widetilde M\to M$ 是交换两点的商。这也是万有长度二子概形到 $M$ 的有限平坦双覆盖。令 $b_j=\operatorname{pr}_j\rho$，$P=b_1^*h+b_2^*h$，则
 
@@ -45,9 +45,9 @@ $$
 
 这里以双覆盖的反不变直和项定义 $\epsilon$ 的符号。取 $0\ne\eta\in H^{2,0}(T)$，把 $M$ 的辛形式归一化为 $\pi^*\sigma=b_1^*\eta+b_2^*\eta$，置 $\omega=\sigma|_X$。
 
-张成直线的 Plücker 类为 $A-\epsilon$，可在有序对上由二阶行列式沿对角线消失一阶看出。因 $T$ 不含直线，每条直线与 $T$ 相交于有限长度的直线子概形，其长度二子概形只有有限个，故张成直线的态射有限，$L$ 丰沛且无基点。用 $Nh$ 代替 $h$，对应的 Plücker 类为 $H$。对 $N\ge2$，$\mathcal O_{\mathbf P^3}(N)$ 分离任意长度三的子概形，限制到 $T$ 仍如此。由 [Catanese–Göttsche，Main Theorem](https://www.mathe8.uni-bayreuth.de/de/team/prof-fabrizio-catanese-old/pdf/043.pdf#page=2)，$H$ 很丰沛。
+张成直线的 Plücker 类为 $A-\epsilon$，可在有序对上由二阶行列式沿对角线消失一阶看出。因 $T$ 不含直线，每条直线与 $T$ 相交于有限长度的直线子概形，其长度二子概形只有有限个，故张成直线的态射有限，$L$ 充足且无基点。用 $Nh$ 代替 $h$，对应的 Plücker 类为 $H$。对 $N\ge2$，$\mathcal O_{\mathbf P^3}(N)$ 分离任意长度三的子概形，限制到 $T$ 仍如此。由 [Catanese–Göttsche，Main Theorem](https://www.mathe8.uni-bayreuth.de/de/team/prof-fabrizio-catanese-old/pdf/043.pdf#page=2)，$H$ 很充足。
 
-一般 $\lambda$ 使 $X$ 光滑，并使 $B=X\cap(2\epsilon)$ 为光滑整曲面。这里 $(2\epsilon)$ 表示实际例外除子，它是 $T$ 上的射影线丛。在 $M$ 和该除子上分别用 Bertini，连通性来自丰沛性。伴随及弱 Lefschetz 给出 $K_X=L|_X$ 和 $H^{2,0}(X)=\mathbf C\omega$。由 [Abugaliev，定理 1.7](https://arxiv.org/pdf/2102.02799#page=3)，特征叶丛 $F=\ker\omega$ 的很一般叶在 $X$ 中 Zariski 稠密。若有 $X\dashrightarrow U$ 支配 $p_g(U)>0$ 的曲面，则拉回一个非零二形式必为 $\omega$ 的非零倍数。一般纤维在光滑处切于 $F$，其闭包就给出通过一般点的代数积分曲线，与稠密性矛盾。这个论证也排除了带奇点的曲面在解消后具有正几何亏格的情形。
+一般 $\lambda$ 使 $X$ 光滑，并使 $B=X\cap(2\epsilon)$ 为光滑整曲面。这里 $(2\epsilon)$ 表示实际例外除子，它是 $T$ 上的射影线丛。在 $M$ 和该除子上分别用 Bertini，连通性来自充足性。伴随及弱 Lefschetz 给出 $K_X=L|_X$ 和 $H^{2,0}(X)=\mathbf C\omega$。由 [Abugaliev，定理 1.7](https://arxiv.org/pdf/2102.02799#page=3)，特征叶丛 $F=\ker\omega$ 的很一般叶在 $X$ 中 Zariski 稠密。若有 $X\dashrightarrow U$ 支配 $p_g(U)>0$ 的曲面，则拉回一个非零二形式必为 $\omega$ 的非零倍数。一般纤维在光滑处切于 $F$，其闭包就给出通过一般点的代数积分曲线，与稠密性矛盾。这个论证也排除了带奇点的曲面在解消后具有正几何亏格的情形。
 
 定义
 
@@ -62,7 +62,7 @@ $$
 C_u=\overline{\{\{u,v\}\mid v\ne u,\ \lambda(u,v)=0\}}.
 $$
 
-从标记点可恢复另一个点，故一般纤维双有理到 $C_u$。直接在 $\operatorname{Bl}_uT$ 上相交给出
+从点对及标记点可恢复另一个点，故一般纤维双有理到 $C_u$。直接在 $\operatorname{Bl}_uT$ 上相交给出
 
 $$
 A\cdot C_u=4,\qquad \epsilon\cdot C_u=1,\qquad
@@ -70,7 +70,7 @@ L\cdot C_u=3,\qquad H\cdot C_u=4N-1.
 \tag{G3}
 $$
 
-对特殊 $u$，截面可能含例外曲线，但每条纤维仍纯一维。事实上它是在 $\operatorname{Bl}_u T$ 上把非零平面方程减去一次例外除子所得的有效 Cartier 除子。故 $b$ 平坦，几何泛纤维光滑整。
+对特殊 $u$，截面可能含例外曲线，但每条纤维仍纯一维。事实上它是在 $\operatorname{Bl}_u T$ 上把非零平面方程减去一次例外除子所得的有效 Cartier 除子。源与靶光滑且相对维数恒定，由奇迹平坦性定理知 $b$ 平坦，几何泛纤维光滑整。
 
 **为何任意光滑 $S_m$ 上的标点双覆盖仍为整簇。** 在 $\widetilde M$ 上有
 
@@ -94,7 +94,7 @@ $$
 mH-\epsilon=(m(N-1)-1)A+(m+1)L
 $$
 
-丰沛，因 $A$ 为 nef 且 $L$ 丰沛。由 Serre 对偶和 Kodaira 消没，$H^1(X,\mathcal O_X(\epsilon-mH))=0$。故 $H^0(S_m,\mathcal O_{S_m}(\epsilon))=0$。$S_m$ 也不等于 $B$，例如 $\epsilon H\cdot S_m=m(B\cdot H^2)/2>0$。若分歧截面在 $S_m$ 的函数域上有平方根，平方根作为 $\mathcal O_{S_m}(\epsilon)$ 的有理截面没有极点，因而由正规性给出非零全局截面，矛盾。双覆盖有限平坦，泛纤维为域，遂知 $D_m$ 整。此处不要求 $D_m$ 光滑。
+充足，因 $A$ 为 nef 且 $L$ 充足。由 Serre 对偶和 Kodaira 消没，$H^1(X,\mathcal O_X(\epsilon-mH))=0$。故 $H^0(S_m,\mathcal O_{S_m}(\epsilon))=0$。$S_m$ 也不等于 $B$，例如 $\epsilon H\cdot S_m=m(B\cdot H^2)/2>0$。若分歧截面在 $S_m$ 的函数域上有平方根，平方根作为 $\mathcal O_{S_m}(\epsilon)$ 的有理截面没有极点，因而由正规性给出非零全局截面，矛盾。双覆盖有限平坦，泛纤维为域，遂知 $D_m$ 整。此处不要求 $D_m$ 光滑。
 
 由 (G3)，$b_m$ 占优且泛次数为 $m(4N-1)$。取
 
@@ -142,7 +142,7 @@ $$
 
 是域，且 $[E_0:K]=2$、$[F_m:F_0]=m(4N-1)$、$[F_m:K_m]=2$。若 $G_R$ 表示域 $R$ 的绝对 Galois 群，选取相容可分闭包后，$G_{P_m}\to G_K$ 的像是指数 $2m(4N-1)$ 的开子群。$G_{P_m}\to G_{K_m}$ 则分解为到 $G_{F_m}$ 的满射和一个指数二的开嵌入。这里满射利用 $P_m/F_m$ 正则。后一个映射的像不是整个 $G_{K_m}$，寻找覆盖时若只准满射就会漏掉这个例子。
 
-注意 $i^*$ 是在除子赋值处限制正则微分再取剩余域上的微分。它不能解释成整个 $K$ 到 $K_m$ 的域嵌入。上面的迹值由已构造出的代数映射计算，未从抽象群图单独读出。
+注意 $i^*$ 是在除子赋值处限制正则微分再取剩余域上的微分。它不能解释成整个 $K$ 到 $K_m$ 的 $\mathbf C$-域嵌入。上面的迹值由已构造出的代数映射计算，未从抽象群图单独读出。
 
 ## 4　为什么不能把曲线次数降到 $8N-2$ 以下
 
@@ -203,7 +203,7 @@ $$
 
 **没有固定点，但标点曲线重复覆盖其像。** 当 $k\le2$ 时，由 $\operatorname{Pic}(T)=\mathbf Zh$ 和推下的有效性，剩下的可能只有 $k=2$ 且 $r_*[W]=2[J]$，其中 $J=T\cap\Pi$ 是整平面四次曲线。每个 $C$ 决定唯一的 $\Pi$。对固定的 $\Pi$，交替形式在其三维向量空间上秩二，因此一般不同点的配对条件在 $J\times J$ 上是一个非恒零方程。这样的 $C$ 只有有限条，均来自其一维分量。故若 $\dim V\ge3$，相应的平面必为一般平面。
 
-对一般 $\Pi$，令 $o=\mathbf P(\Pi^{\perp_\lambda})\in\Pi$，这里正交补在代表平面的三维向量空间上取。$J$ 光滑、$o\notin J$，并且点对条件等价于连线过 $o$。投影 $J\to\mathbf P^1$ 是四重单分歧覆盖。确实，固定一般平面、改变一般 $\lambda$，其根点可为平面内的一般点，能避开光滑平面四次曲线的有限条拐切线和双切线。由一般参数的开稠密性，对选定的一般 $\lambda$ 和一般 $\Pi$ 同样成立。单值群由换位生成且传递，所以是 $S_4$，对无序二元子集也传递。因而同一投影纤维内的无序不同点对只有一条闭包曲线。标记其中一点时，对一般标记点恰好有另外三个点可选，故 $A$ 次数为 $3\cdot4=12$。这与 $k=2$ 矛盾。由此在这种情形也有 $\dim V\le2$。
+对一般 $\Pi$，令 $o=\mathbf P(\Pi^{\perp_\lambda})\in\Pi$，这里取代表该平面的三维子空间在四维辛空间中的正交补。$J$ 光滑、$o\notin J$，并且点对条件等价于连线过 $o$。投影 $J\to\mathbf P^1$ 是四重单分歧覆盖。确实，固定一般平面、改变一般 $\lambda$，其限制的核对应的点可为平面内的一般点，能避开光滑平面四次曲线的有限条拐切线和双切线。由一般参数的开稠密性，对选定的一般 $\lambda$ 和一般 $\Pi$ 同样成立。单值群由换位生成且传递，所以是 $S_4$，对无序二元子集也传递。因而同一投影纤维内的无序不同点对只有一条闭包曲线。标记其中一点时，对一般标记点恰好有另外三个点可选，故 $A$ 次数为 $3\cdot4=12$。这与 $k=2$ 矛盾。由此在这种情形也有 $\dim V\le2$。
 
 综上，所有 $k=1$ 的覆盖族一般成员都是 $C_u$，所有 $k\le2$ 的覆盖族在 Hilbert 概形中的维数至多二。
 
@@ -269,7 +269,7 @@ $$
 
 $\nu_N(T)$ 由二次式按概形切出。事实上 Veronese 理想由二次二项式生成，可通过交换两个次数 $N$ 单项式的因子把同总指数的任一乘积整理成同一标准分组。设 $T=(\Phi=0)$，在 Veronese 像上再加入 $\Phi$ 乘全部 $2N-4$ 次齐次式。这些 $2N$ 次多项式都可写成 Veronese 坐标的二次式，而 $2N-4$ 次式无公共零点，故切出的概形正是 $\nu_N(T)$。
 
-记这些二次式的线性空间为 $\mathcal Q$。对二维向量子空间 $W\subset V_N$，直线 $\mathbf P(W)$ 张成一个 $T$ 上的长度二子概形，当且仅当 $\mathcal Q\to\operatorname{Sym}^2 W^*$ 的秩至多一。确实，$\nu_N(T)$ 不含直线，故至少有一个限制不为零。若限制皆成比例，其共同零概形正是该二元二次式的长度二零概形。反之，过同一个长度二子概形的二元二次式成比例。
+记这些二次式的线性空间为 $\mathcal Q$。对二维向量子空间 $W\subset V_N$，直线 $\mathbf P(W)$ 由 $\nu_N(T)$ 上的一个长度二子概形张成，当且仅当 $\mathcal Q\to\operatorname{Sym}^2 W^*$ 的秩至多一。确实，$\nu_N(T)$ 不含直线，故至少有一个限制不为零。若限制皆成比例，其共同零概形正是该二元二次式的长度二零概形。反之，过同一个长度二子概形的二元二次式成比例。
 
 为核实这是 Plücker 坐标的三次条件，取 $P=u\wedge v$ 和任意 $\alpha\in V_N^*$，令 $w=\iota_\alpha P=\alpha(u)v-\alpha(v)u$。将 $Q,R\in\mathcal Q$ 视作对称双线性型，要求
 
@@ -331,13 +331,13 @@ $$
 \iota^*L=L,\qquad A'=\iota^*A=4L-A.
 $$
 
-在 $X$ 上，$A$ 与 $A'$ 正好给出 nef 锥的两条边。确实，弱 Lefschetz 和 $T$ 的 Picard 数为一给出 $\mathrm{NS}(X)=\mathbf ZA\oplus\mathbf Z\epsilon$。$A$ 为 nef 但不丰沛，原因是 $\lambda(u,du)$ 给出 $\Omega_T^1(2)$ 的截面，而
+在 $X$ 上，$A$ 与 $A'$ 正好给出 nef 锥的两条边。确实，弱 Lefschetz 和 $T$ 的 Picard 数为一给出 $\mathrm{NS}(X)=\mathbf ZA\oplus\mathbf Z\epsilon$。$A$ 为 nef 但不充足，原因是 $\lambda(u,du)$ 给出 $\Omega_T^1(2)$ 的截面，而
 
 $$
 \int_T c_2(\Omega_T^1(2))=24+16=40.
 $$
 
-故存在零点 $u$。此时所有以 $u$ 为支撑的长度二子概形都满足交替条件，形成 $X$ 中一条被 Hilbert–Chow 收缩的射影直线。应用 $\iota$ 知 $A'$ 同样 nef 且不丰沛，二者线性独立。因此每个整丰沛极化 $J$ 在必要时施以对合后，都可以写成
+故存在零点 $u$。此时所有以 $u$ 为支撑的长度二子概形都满足交替条件，形成 $X$ 中一条被 Hilbert–Chow 收缩的射影直线。应用 $\iota$ 知 $A'$ 同样 nef 且不充足，二者线性独立。因此每个整充足极化 $J$ 在必要时施以对合后，都可以写成
 
 $$
 J=rA+sL,\qquad r\ge0,\quad s>0,\qquad r,s\in\mathbf Z .
@@ -359,4 +359,4 @@ $k,k'$ 都是正整数。若 $k=1$，第 4 节已证 $C=C_u$ 且 $L\cdot C=3$。
 
 ## 8　这个例子给一般问题的限制
 
-全纯二形式只有一个方向，仍可能没有带二形式的曲面商。这里一次二次扩张使一个点对带上标记，标记点投向 $T$，再同标记截面作纤维积。这个做法依赖 $X$ 自带的可识别的标点族。若给定的 $X$ 没有这种结构，任意找一个覆盖和曲面映射并不保证迹留下来。例如从 $X\to\mathbf P^3$ 拉回另一张泛有限覆盖并取全部基变换分支，来自那张覆盖的全纯二形式的总迹会经过 $H^{2,0}(\mathbf P^3)=0$。对于任意 $h^{2,0}=1$ 的三维簇，怎样保证存在一族在二形式上有非零作用的曲线，仍然是待解的一步。
+全纯二形式只有一个方向，仍可能没有带二形式的曲面商。这里通过二次扩张给点对加上标记，标记点投向 $T$，再同标记截面作纤维积。这个做法依赖 $X$ 自带的可识别的标点族。若给定的 $X$ 没有这种结构，任意找一个覆盖和曲面映射并不保证迹留下来。例如从 $X\to\mathbf P^3$ 拉回另一张泛有限覆盖并取全部基变换分支，来自那张覆盖的全纯二形式的总迹会经过 $H^{2,0}(\mathbf P^3)=0$。对于任意 $h^{2,0}=1$ 的三维簇，怎样保证存在一族在二形式上有非零作用的曲线，仍然是待解的一步。
