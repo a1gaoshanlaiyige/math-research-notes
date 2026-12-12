@@ -131,7 +131,7 @@ $$
                     O(k^2),\quad O(k\delta n^2),\quad
                     O(k\delta n),\quad O(k).
 $$
-Thus the dependent joint sum is $O_{J,x,C_0}(k/n)+O_{J,x}(\delta k/\sqrt n)$. On shrinking $\delta$ if necessary, Janson's inequality on untested faces [LP, Theorem 2.5][Janson] gives the first exponential in (7). Applying (6) with the actual budget $M'$ and adding the exceptional fraction proves the lemma. $\square$
+Thus the dependent joint sum is $O_{J,x,C_0}(k/n)+O_{J,x}(\delta k/\sqrt n)$. On shrinking $\delta$ if necessary, Janson's inequality on untested faces [Zhao, Theorem 8.1.2][Janson] (the bound $\exp(-\mu+\Delta/2)$ with ordered pairs in $\Delta$) gives the first exponential in (7). Applying (6) with the actual budget $M'$ and adding the exceptional fraction proves the lemma. $\square$
 
 ## 5. Small cells that can change
 
@@ -233,4 +233,4 @@ by [E, §4][E]. Nonembedded assignments in this fixed range with $m=0$ add at mo
 [E]: edge-injective-disc-threshold.md
 [S]: simple-connectivity-threshold.md
 [LP]: https://arxiv.org/pdf/1806.03351#page=3
-[Janson]: https://arxiv.org/pdf/1806.03351#page=5
+[Janson]: https://yufeizhao.com/pm/8.pdf#page=2
