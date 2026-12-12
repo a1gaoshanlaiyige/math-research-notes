@@ -67,7 +67,15 @@ For completeness, when $k>0$, reveal the selected positions in order. For the re
 The following field construction works for composite n as well. Let
 
 ```math
-(d,a)=\begin{cases}(4,1)&n=2,\$n,2)&n\text{ odd},\end{cases} \quad \theta=\exp(2\pi\mathrm i/d),\quad \Delta=(\mathbf Z/d)^\times,\qquad G^+=((\mathbf Z/d)^a\rtimes\Delta)\times C_m ``` with scalar multiplication action. Thus \(|G^+|=g$, and $\theta^2$ has order n. We realize a Galois CM field K with group $G^+\times\langle\iota\rangle$, where $\iota$ is complex conjugation. The action of $G^+$ on $\theta$ is by the indicated multiplier in $\Delta$, and a chosen decomposition group B over p lies inside $\Delta$. In particular the splitting group is metabelian.
+(d,a)=\begin{cases}
+(4,1)&n=2,\\
+(n,2)&n\text{ odd},
+\end{cases}
+\quad \theta=\exp(2\pi\mathrm i/d),\quad \Delta=(\mathbf Z/d)^\times,
+\qquad G^+=((\mathbf Z/d)^a\rtimes\Delta)\times C_m
+```
+
+with scalar multiplication action. Thus $|G^+|=g$, and $\theta^2$ has order n. We realize a Galois CM field K with group $G^+\times\langle\iota\rangle$, where $\iota$ is complex conjugation. The action of $G^+$ on $\theta$ is by the indicated multiplier in $\Delta$, and a chosen decomposition group B over p lies inside $\Delta$. In particular the splitting group is metabelian.
 
 Take $M=\mathbf Q(\sqrt{-\eta})$ for a prime $\eta\equiv-1\bmod8p$ away from p and d. Then p splits in M and $M\cap\mathbf Q(\theta)=\mathbf Q$. Put $L=M\mathbf Q(\theta)$. Choose a elements $z_i=u_i/\bar u_i$ of M having norm one, as follows. For each i choose a fresh rational prime split completely in L. At the two primes in M above it prescribe valuations one and zero for $u_i$, and zero for the other $u_j$. At both primes over p require every $u_i$ sufficiently close to 1. These conditions follow by weak approximation. At a chosen embedding over p we can thus take $y_i^d=z_i$ with $y_i\in\mathbf Q_p$, even if $p\mid d$, by taking the congruences deep enough.
 
