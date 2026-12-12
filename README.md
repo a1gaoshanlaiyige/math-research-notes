@@ -30,3 +30,13 @@
 - **K₀ 与 Jacobian**：[无穷小探针](k-theory/universal-infinitesimal-probes-and-newton-inversion.md)、[只加一个拉回就区分的曲线例](k-theory/pointwise-k0-and-one-pullback.md)、[亏格 16](k-theory/genus-sixteen-three-point-minimum.md)、[亏格 8 的商曲线](k-theory/genus-eight-after-normalizer-quotients.md)。
 - **Tate 类**：[全维数精确公式](tate/complete-dimension-law.md) · [极值刚性](tate/rigidity-and-minimal-degree.md)。
 - **同余塔**：[完整同余图导读](pro-p/congruence-towers/diagram-guide.md) · [标记整图](pro-p/congruence-towers/marked-integral-diagrams.md) · [有限商看不见的交换对类](pro-p/congruence-towers/finite-quotients-invisible.md)。
+
+## 数论之外 · 探索稿
+
+[八个问题的第一轮实验](beyond-arithmetic/README.md)　·　[统一复算入口](beyond-arithmetic/verify.py)
+
+- [环面秩与七维底空间](beyond-arithmetic/toral-rank/NOTE.md) · [四维 Schoenflies 与外指流](beyond-arithmetic/schoenflies/NOTE.md) · [五维接吻数与第 41 个点](beyond-arithmetic/kissing-5/NOTE.md)
+- [Kaplansky 与非唯一乘积](beyond-arithmetic/kaplansky/NOTE.md) · [Ramsey 与辛配对翻色](beyond-arithmetic/ramsey/NOTE.md) · [Hilbert 16 与四环证书](beyond-arithmetic/hilbert-16/NOTE.md)
+- [图积核的 Farrell–Jones 扩张](beyond-arithmetic/farrell-jones/NOTE.md) · [高维 Borel 刚性与单值化延拓](beyond-arithmetic/borel/NOTE.md)
+
+这些探索稿给出有条件的结论、特例和方法的局限。程序只复核有限计算，八个一般问题均未在此解决。
