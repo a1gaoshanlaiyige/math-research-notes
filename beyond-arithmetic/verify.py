@@ -27,7 +27,24 @@ def programs(name, extended):
         yield ("asymptotic_check.py",)
         yield ("eleven_check.py",)
         yield ("shear_check.py",)
+        yield ("profile_check.py",)
+        yield ("gap_check.py",)
+        yield ("lowslice_check.py",)
+        yield ("highslice_check.py",)
+        yield ("det_check.py",)
+        yield ("active_check.py",)
+        yield ("minors_check.py",)
+        yield ("power_check.py",)
+        yield ("weighted_check.py",)
+        yield ("shadows_check.py",)
+        yield ("six_check.py",)
+        yield ("linear_check.py",)
         if extended:
+            yield ("density_check.py",)
+            yield ("pairs_check.py",)
+            yield ("forty_check.py",)
+            yield ("midpoints_check.py",)
+            yield ("tensor_check.py",)
             yield ("shadow_check.py",)
             yield ("codim_check.py",)
             yield ("codim_check.py", "odd")
@@ -40,6 +57,9 @@ def programs(name, extended):
         if name == "ramsey":
             yield ("higher_check.py",)
             yield ("seven_check.py",)
+            yield ("eight_check.py",)
+            yield ("nine_check.py",)
+            yield ("uniform_check.py",)
 
 
 def main():
@@ -47,7 +67,7 @@ def main():
     parser.add_argument("tracks", nargs="*", help="default: " + " ".join(TRACKS))
     parser.add_argument("-v", "--verbose", action="store_true", help="show all checks")
     parser.add_argument("--extended", action="store_true",
-                        help="include PD10 ranks 26-29 and large PD7 matrices (NumPy, several minutes, >1.5 GiB)")
+                        help="include PD10 certificates through 42 and 55, and large PD7 matrices (NumPy, SciPy, several minutes, >1.5 GiB)")
     args = parser.parse_args()
     names = args.tracks or TRACKS
     if set(names) - set(TRACKS):

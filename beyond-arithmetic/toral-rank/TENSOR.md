@@ -352,3 +352,18 @@ $$
 
 [复算脚本](tensor_check.py) 以小型矩阵核对 (6) 的符号、(8) 的 Gram 分解和 (11) 所用的同调维数不等式。这些检查不承担高斯压缩、低端谱估计或拓扑模型的证明。
 
+
+## 6　补充的定量范围
+
+主命题不需要固定幂次之间的间隙。保留 $\dim R=O(n)$、$\dim H\ge c_0N$、$c>1/\log 2$、(2) 中两个算子范数上界和切片正交、$\max\alpha_i\le\sigma/(c\log n)$。仅将 $\sigma$ 和伴随丛微分秩的幂次条件换成
+
+$$
+ \frac{\sigma}{(\log n)^4}\to\infty,\qquad
+ \frac{\operatorname{rank}d_2(Y\to B)}{N}
+ =o\left(\frac{\sigma}{(\log n)^{12}}\right).
+\tag{14}
+$$
+
+这些条件仍不可能同时成立。特别地，任一固定 $d>0$ 下，$\sigma\ge n/(\log n)^d$ 和 $\operatorname{rank}d_2(Y\to B)/N=o(\sigma/(\log n)^{15})$ 也已经足够导出矛盾。
+
+确实，第一项保证 $k^{-1/4}=o(1/\log n)$，第 1 节的压缩和 (3) 均保持不变。令 $L=\lceil C(\log n)^4\rceil$，其中 $C$ 充分大且固定。第 3.2 节负指数的绝对值至少为正常数乘 $C\log n$，这里的正常数只来自 (3)、$\theta$ 和 $M/\log n$ 的界。故可使其至少为 $12\log n$，(7) 与 (11) 仍成立。记 $R_0=\operatorname{rank}d_2(Y\to B)/N$，将 (12) 的右侧换成 $L R_0/k$。由 (14) 有 $L^3 R_0/k\to0$，故 (13) 的第二个结论保持，最后的矛盾不变。
