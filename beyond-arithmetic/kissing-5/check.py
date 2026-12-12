@@ -100,7 +100,8 @@ def graph_score(edges):
             for u,v in product((h,-h),(k,-k)):
                 a,b,c,d = (tri & adj[w] for w in (u,v,-u,-v))
                 if ((a & b and (c & d or len(c) == 3 or len(d) == 3))
-                    or (len(a) == 3 and (len(c) == 3 or len(d) == 3))):
+                    or (len(a) == 3 and (len(c) == 3 or len(d) == 3))
+                    or len(b) == len(d) == 3):
                     score += 1
                     break
     return score

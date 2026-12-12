@@ -1,4 +1,4 @@
-"""Run the eight self-contained finite checks. Python 3.10+, no dependencies."""
+"""Run finite checks in the research notes. Python 3.10+."""
 import argparse
 from pathlib import Path
 import subprocess
@@ -9,33 +9,54 @@ TRACKS = ("toral-rank", "schoenflies", "kissing-5", "kaplansky",
           "ramsey", "hilbert-16", "farrell-jones", "borel")
 
 
+def programs(name, extended):
+    yield ("check.py",)
+    if name == "toral-rank":
+        yield ("eight_check.py",)
+        yield ("nine_check.py",)
+        yield ("ten_check.py",)
+        yield ("pencil_check.py",)
+        if extended:
+            yield ("codim_check.py",)
+            yield ("codim_check.py", "odd")
+            yield ("codim_check.py", "10", "3")
+            yield ("pencil_check.py", "8")
+    elif name in ("schoenflies", "kissing-5", "kaplansky", "ramsey"):
+        yield ("second_check.py",)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("tracks", nargs="*", help="default: " + " ".join(TRACKS))
     parser.add_argument("-v", "--verbose", action="store_true", help="show all checks")
+    parser.add_argument("--extended", action="store_true",
+                        help="include large PD7 matrices (NumPy, several minutes, >1.5 GiB)")
     args = parser.parse_args()
     names = args.tracks or TRACKS
     if set(names) - set(TRACKS):
         parser.error("unknown track (use --help for the list)")
     if not __debug__:
         parser.error("assertions required: run without -O or PYTHONOPTIMIZE")
+    checks = [(name, cmd) for name in names for cmd in programs(name, args.extended)]
     failed = []
-    for name in names:
-        print(f"Checking {name} ...", flush=True)
+    for name, cmd in checks:
+        label = name + "/" + " ".join(cmd)
+        print(f"Checking {label} ...", flush=True)
+        # Keep the script's own directory on sys.path for local check.py imports.
         result = subprocess.run(
-            [sys.executable, "-I", "-B", str(HERE / name / "check.py")],
-            capture_output=True, text=True, cwd=HERE,
+            [sys.executable, "-E", "-B", str(HERE / name / cmd[0]), *cmd[1:]],
+            capture_output=True, text=True, cwd=HERE / name,
         )
         if args.verbose or result.returncode:
             print(result.stdout, end="")
         if result.stderr:
             print(result.stderr, end="", file=sys.stderr)
         if result.returncode:
-            failed.append(name)
-            print(f"FAIL {name} (exit {result.returncode})")
+            failed.append(label)
+            print(f"FAIL {label} (exit {result.returncode})")
         else:
-            print(f"PASS {name}")
-    print(f"{len(names)-len(failed)}/{len(names)} finite checks passed.")
+            print(f"PASS {label}")
+    print(f"{len(checks)-len(failed)}/{len(checks)} finite checks passed.")
     return 1 if failed else 0
 
 
