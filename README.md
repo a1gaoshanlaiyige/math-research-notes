@@ -24,3 +24,9 @@
 - [只用一个有限 K 理论核恢复 Newton 多边形](k-theory/newton-polygon-from-one-finite-k-kernel.md)
 - [同余塔轮廓中文导读](pro-p/congruence-towers/profile-guide.md)：秩一序列的完整刻画、逐层构造与周期伸缩。
 - **Tate 算术补篇**：[二次范数提升](tate/quadratic-norm-lift.md) · [双二次相位提升](tate/biquadratic-phase-lift.md) · [指定素域同时取等](tate/prime-field-simultaneous.md) · [两条惯性导子](tate/two-inert-conductors.md)
+
+## 2026-12-12 · 第四批
+
+- **K₀ 与 Jacobian**：[无穷小探针](k-theory/universal-infinitesimal-probes-and-newton-inversion.md)、[只加一个拉回就区分的曲线例](k-theory/pointwise-k0-and-one-pullback.md)、[亏格 16](k-theory/genus-sixteen-three-point-minimum.md)、[亏格 8 的商曲线](k-theory/genus-eight-after-normalizer-quotients.md)。
+- **Tate 类**：[全维数精确公式](tate/complete-dimension-law.md) · [极值刚性](tate/rigidity-and-minimal-degree.md)。
+- **同余塔**：[完整同余图导读](pro-p/congruence-towers/diagram-guide.md) · [标记整图](pro-p/congruence-towers/marked-integral-diagrams.md) · [有限商看不见的交换对类](pro-p/congruence-towers/finite-quotients-invisible.md)。
