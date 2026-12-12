@@ -11,3 +11,10 @@
 ## 怎么看更新
 
 看提交记录可追踪正文改动。后续按分支把可读稿和复核结论一起加入；未完成的论证会明确标注，不与已复核的结果混放。绝对 shtuka 的原始定义仍未确定。
+
+## 2026-12-12 · 第二批
+
+- **Tate 类**：[算术阈值](tate/mixed-abelian-characteristic.md) · [几何阈值](tate/geometric-abelian-ordinary.md) · [等型情形四篇，从循环分裂域开始](tate/cyclic-primary-reduction.md)
+- **Gersten 与 K 理论**：[三维的可逆有限系数](gersten/transverse-effacement.md) · [加权 Abel 格与第一层 K₂ 核](k-theory/weighted-abel-lattices-and-first-k2-kernels.md)
+- **圆分整数**：[单位根和的精确导子指数](cyclotomic/exact-conductor-index.md) · [圆分格行列式与临界温度](cyclotomic/primorial-determinant.md)
+- **pro‑p 群**：[指数二与共同幂塔](pro-p/dyadic-index-two-towers.md) · [四篇同余塔手稿导读](pro-p/congruence-towers/README.md)
