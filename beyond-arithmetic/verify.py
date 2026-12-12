@@ -16,6 +16,12 @@ def programs(name, extended):
         yield ("nine_check.py",)
         yield ("ten_check.py",)
         yield ("pencil_check.py",)
+        yield ("modules_check.py",)
+        yield ("spectrum_check.py",)
+        yield ("relaxation_check.py",)
+        yield ("frontier_check.py",)
+        yield ("eleven_check.py",)
+        yield ("shear_check.py",)
         if extended:
             yield ("codim_check.py",)
             yield ("codim_check.py", "odd")
@@ -23,6 +29,10 @@ def programs(name, extended):
             yield ("pencil_check.py", "8")
     elif name in ("schoenflies", "kissing-5", "kaplansky", "ramsey"):
         yield ("second_check.py",)
+        if name == "schoenflies":
+            yield ("cubic_check.py",)
+        if name == "ramsey":
+            yield ("higher_check.py",)
 
 
 def main():
