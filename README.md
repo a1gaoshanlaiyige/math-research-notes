@@ -18,3 +18,9 @@
 - **Gersten 与 K 理论**：[三维的可逆有限系数](gersten/transverse-effacement.md) · [加权 Abel 格与第一层 K₂ 核](k-theory/weighted-abel-lattices-and-first-k2-kernels.md)
 - **圆分整数**：[单位根和的精确导子指数](cyclotomic/exact-conductor-index.md) · [圆分格行列式与临界温度](cyclotomic/primorial-determinant.md)
 - **pro‑p 群**：[指数二与共同幂塔](pro-p/dyadic-index-two-towers.md) · [四篇同余塔手稿导读](pro-p/congruence-towers/README.md)
+
+## 2026-12-12 · 第三批
+
+- [只用一个有限 K 理论核恢复 Newton 多边形](k-theory/newton-polygon-from-one-finite-k-kernel.md)
+- [同余塔轮廓中文导读](pro-p/congruence-towers/profile-guide.md)：秩一序列的完整刻画、逐层构造与周期伸缩。
+- **Tate 算术补篇**：[二次范数提升](tate/quadratic-norm-lift.md) · [双二次相位提升](tate/biquadratic-phase-lift.md) · [指定素域同时取等](tate/prime-field-simultaneous.md) · [两条惯性导子](tate/two-inert-conductors.md)
