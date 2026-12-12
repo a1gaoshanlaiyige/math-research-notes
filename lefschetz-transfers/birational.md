@@ -1,5 +1,7 @@
 # 从双有理 Hom 到三维 Lefschetz 标准猜想
 
+*研究手稿。引理 2 的几何附加条件、各例与探索附录的论证在下文展开。引用的文献用于核对基础定理。*
+
 以下固定有限生成域 $k/\mathbf Q$、嵌入 $k\subset\mathbf C$ 和其中的代数闭包 $\bar k$。设 $X/k$ 是光滑射影几何整三维簇，$i:S\hookrightarrow X$ 是定义在 $k$ 上的光滑几何整超平面截面。记
 
 $$
@@ -7,11 +9,11 @@ K=k(X),\qquad F=k(S),\qquad v=\operatorname{ord}_S,\qquad
 h=[S],\qquad L(\alpha)=h\cup\alpha .
 $$
 
-有理系数的 $B(X)$ 在这里仅剩 $L:H^2(X)\to H^4(X)$ 的逆是否由余维二代数对应给出。次数零由点类处理，次数一的逆的 Künneth 张量是除子型 Hodge 类，可用 Lefschetz $(1,1)$ 定理。下文在 Betti 实现中证明，代数对应的结论由比较同构传到每个 $\ell$ 进实现。对应按作用方向书写。几何子簇 $Z\subset X\times S$ 的两投影为 $p,q$，用它作从 $S$ 到 $X$ 的对应时，作用是 $p_*q^*$。
+有理系数的 $B(X)$ 在这里仅剩 $L:H^2(X)\to H^4(X)$ 的逆是否由余维二代数对应给出。次数零由点类处理，次数一的逆的 Künneth 张量是除子型 Hodge 类，可用 Lefschetz $(1,1)$ 定理。下文在 Betti 实现中证明，代数对应的结论由比较同构传到每个 $\ell$ 进实现。若给定的是有限个代数对应的 $\mathbf Q_\ell$ 线性组合实现逆，则在 Betti 有理基下，求组合系数是一个有理线性方程组。它有 $\mathbf Q_\ell$ 解就有有理解。对应按作用方向书写。几何子簇 $Z\subset X\times S$ 的两投影为 $p,q$，用它作从 $S$ 到 $X$ 的对应时，作用是 $p_*q^*$。
 
 ## 1. 主判据
 
-设 $G_M$ 为域 $M$ 的绝对 Galois 群。记 $K_g=K\bar k$、$F_g=F\bar k$，下标 $g$ 表示扩充常数。令
+设 $G_M$ 为域 $M$ 的绝对 Galois 群，$\pi_K:G_K\to G_k$、$\pi_F:G_F\to G_k$ 为限制到常数的映射。记 $K_g=K\bar k$、$F_g=F\bar k$，下标 $g$ 表示扩充常数。令
 
 $$
 U_\ell(V)=T_\ell\operatorname{Br}(V_{\bar k})\otimes_{\mathbf Z_\ell}\mathbf Q_\ell .
@@ -67,7 +69,7 @@ $$
 \longrightarrow G_{F_g}\longrightarrow1.
 $$
 
-在对应的 Hensel 离散赋值域上，非分歧项恰为膨胀的像，且膨胀单射。因此对 $\partial_{\bar v}\alpha=0$ 可定义
+在对应的 Hensel 离散赋值域上，由 [Witt 正合列，Colliot-Thélène–Skorobogatov 定理 3.6.2](https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/BGgroup_book.pdf#page=90)，非分歧项恰为膨胀的像，且膨胀单射。因此对 $\partial_{\bar v}\alpha=0$ 可定义
 
 $$
 s_v(\alpha)=\operatorname{Inf}^{-1}\!\left(\alpha|_{D_{\bar v}}\right).
@@ -184,7 +186,7 @@ $$
 H^2(P,\mu_{\ell^r})\xrightarrow{\ \mathrm{Inf}\ } H^2(G,\mu_{\ell^r})
 $$
 
-是同构。令 $N=\ker(G\to P)$。若 $H^1(N,\mathbf F_\ell)\ne0$，一个非零向量的有限轨道生成有限维非零 $P$ 模，故存在非零不变向量。相应 $N$ 的指数 $\ell$ 子群正规于 $G$，会给出严格大于 $P$ 的 pro-$\ell$ 商，矛盾。于是 $H^1(N,\mu_{\ell^r})=0$，五项正合列给出单射。满射来自 [Merkurjev–Suslin，定理 11.5](https://doi.org/10.1070/IM1983v021n02ABEH001793)，几何域含全部单位根，二阶类由一次 Kummer 类的杯积生成。这里的余限制仍可经完整的 $H_g\subset G_{K_g}$ 计算。
+是同构。令 $N=\ker(G\to P)$。每个连续特征 $N\to\mathbf F_\ell$ 都经某个 $N/(N\cap U)$ 分解，其中 $U$ 正规开于 $G$，故其共轭轨道有限。若 $H^1(N,\mathbf F_\ell)\ne0$，一个非零向量的轨道生成有限维非零 $P$ 模，故存在非零不变向量。相应 $N$ 的指数 $\ell$ 子群正规于 $G$，会给出严格大于 $P$ 的 pro-$\ell$ 商，矛盾。于是 $H^1(N,\mu_{\ell^r})=0$，五项正合列给出单射。满射来自 [Merkurjev–Suslin，定理 11.5](https://doi.org/10.1070/IM1983v021n02ABEH001793)，几何域含全部单位根，选一个本原 $\ell^r$ 次单位根将 $\mu_{\ell^r}^{\otimes 2}$ 与 $\mu_{\ell^r}$ 识别后，二阶类由一次 Kummer 类的杯积生成。这里的余限制仍可经完整的 $H_g\subset G_{K_g}$ 计算。
 
 要区分另一种限制。若一开始就要求 $H$ 来自固定 $\Pi_{K/k}^{(\ell)}$ 的开子群，则 $H_g$ 必须包含 $G_{K_g}\to G_{K_g}^{(\ell)}$ 的核。等价地，$E\bar k/K_g$ 的正规闭包的群必须是 $\ell$ 群。第 5 节中全对称单值群的覆盖在次数至少三时不满足该条件。故前一段的替换没有证明这种更强限制下的存在性。它也没有证明这种限制下不存在其他见证。
 
@@ -223,11 +225,11 @@ D=\sum_{a,b}(G^{-1})_{ab}D_a\times D_b,\qquad
 \tag{3}
 $$
 
-给出 $L$ 的完整逆。因为 $DL$ 在 $H^2(X)$ 上恰是投到除子部分的投影，式 (3) 分别在两部分上验证即可。若 $T_X=0$ 直接取 $D$。
+给出 $L$ 的完整逆。因为 $DL$ 在 $H^2(X)$ 上恰是投到除子部分的投影，式 (3) 分别在两部分上验证即可。若 $T_X=0$ 直接取 $D$。这个证明只需要曲面对应的像生成超越商，因此一旦有这种生成性，换用 $X$ 上任何其他充足极化重作 (2)–(3)，也能得到相应的逆。
 
 以上是 [Charles，《Remarks on the Lefschetz standard conjecture and hyperkähler varieties》，命题 8、推论 10、注 11](https://arxiv.org/pdf/1002.5011#page=6) 的曲面判据在此处的显式写法。若 $h^{2,0}=1$，任一非零 $A$ 已满射。任一非零 $A j$ 都是 $T_X$ 的 Hodge 自同构。这里没有假设 $\ell$ 进表示绝对不可约。对固定数据的非零性和秩与 $\ell$ 无关，因为式 (1) 在各素数处都来自同一个有理线性映射。
 
-反过来，若 $B(X)$ 成立，取其逆对应 $\Lambda$。复数上定义的有限个循环可在 $\bar k$ 上的整有限型参数空间铺开，缩开后令各分量平坦，取一个 $\bar k$ 值点。常值光滑射影族中平坦循环的上同调类局部常值，故可保持逆对应作用。具体地可在 $\mathbf C$ 上比较同一几何连通参数空间中的原点与特化点。所得循环定义于某有限扩张。$L$ 在 $k$ 上定义，其逆在 $H^4\to H^2$ 上唯一。用 étale 比较可见每个共轭在这一次数上的作用相同，故对该逆对应作归一化 Galois 迹即得到 $k$ 上的有理对应。此处的唯一性是平均有效的原因。
+反过来，若 $B(X)$ 成立，取其逆对应 $\Lambda$。复数上定义的有限个循环可在 $\bar k$ 上的整有限型参数空间铺开，缩到光滑稠密开集后令各分量平坦，取一个 $\bar k$ 值点。常值光滑射影族中平坦循环的上同调类局部常值，故可保持逆对应作用。具体地可在 $\mathbf C$ 上比较同一几何连通参数空间中的原点与特化点。所得循环定义于某有限扩张。$L$ 在 $k$ 上定义，其逆在 $H^4\to H^2$ 上唯一。用 étale 比较可见每个共轭在这一次数上的作用相同，故对该逆对应作归一化 Galois 迹即得到 $k$ 上的有理对应。此处的唯一性是平均有效的原因。
 
 令 $\pi_{S,\mathrm{tr}}$ 为在 $H^2(S)$ 上投到 $T_S$、在其他次数为零的代数对应。只需同调投影性质。构造时先用点类给出次数零与四投影，再用 $H^3(S)\to H^1(S)$ 的逆 Lefschetz 张量。它属于 $H^1(S)\otimes H^1(S)$ 中的有理 $(1,1)$ 部分，故有除子代表。两侧分别与 $L_S$ 复合给出一次及三次投影。由对角线减去这些投影以及相交矩阵给出的除子投影即得所求。其上同调作用规范，故也能在 $k$ 上取有理代表。
 
@@ -321,7 +323,7 @@ $$
 
 对 $q$，先注意 (6) 在 $X\times\{s\}$ 上与一份充足类相交的次数为正，故 $q$ 支配。几何泛纤维在特征零下光滑。在该三维环境上限制 (7)，同样的负扭转消灭给出几何泛纤维连通，因而为整曲线。这可在原投影到 $S$ 上先作相对 Serre 消灭，故 $t$ 仍可统一选取。于是 $k(S)$ 在 $k(Z)$ 中相对代数闭，所给 $\varphi$ 满射。
 
-最后在 $\bar k$ 上令 $G\subset\mathfrak S_d$ 为 $p$ 的正规闭包群，$J$ 为一切余维一惯性群生成的正规子群。正规闭包中 $J$ 的不动域对 $X_{\bar k}$ 处处余维一非分歧，故由 [分支纯性，Stacks Tag 0BMB](https://stacks.math.columbia.edu/tag/0BMB) 给出连通有限 étale 覆盖 $X'\to X_{\bar k}$。上一段保证 $Z'$ 连通且光滑，所以 $J$ 在 $d$ 张上传递。由换位生成的传递置换群必是 $\mathfrak S_d$，可按换位的边画连通图验证。于是 $J=G=\mathfrak S_d$。
+最后在 $\bar k$ 上令 $G\subset\mathfrak S_d$ 为 $p$ 的正规闭包群，$J$ 为一切余维一惯性群生成的正规子群。正规闭包中 $J$ 的不动域对 $X_{\bar k}$ 处处余维一非分歧，故由 [分支纯性，Stacks Tag 0BMB](https://stacks.math.columbia.edu/tag/0BMB) 给出连通有限 étale 覆盖 $X'\to X_{\bar k}$。上一段保证 $Z'$ 连通且光滑，所以 $J$ 在几何泛纤维的 $d$ 个点上传递。由换位生成的传递置换群必是 $\mathfrak S_d$，可按换位的边画连通图验证。于是 $J=G=\mathfrak S_d$。
 
 对 $S\times S$，由 Serre 消灭，全局截面限制到该子簇的映射在高扭转下满射。故可同时对其两投影使用 $b=2$ 的论证，(8) 中第二式在四维环境上也成立。还可要求对角线上的矩阵横截秩降一层。这样就得到引理中的全部附加条件。$\square$
 
@@ -478,15 +480,18 @@ $$
 
 在 $K_0$ 的代数闭包中，通过 $p,q$ 分别放入 $P$ 及 $F_0^{\mathrm{sep}}$。令 $\Omega/K_0$ 为 $P/K_0$ 的正规闭包，$d=[P:K_0]\ge6$。由第 5 节，$\operatorname{Gal}(\Omega/K_0)=\mathfrak S_d$，$G_P$ 在此群中的像为点稳定子 $\mathfrak S_{d-1}$。
 
-**命题 A.** 在上述构造中可同时达到以下结论。
+**命题 A（联合像）.** 在上述构造中可同时达到以下结论。
 
-1. 对**每个**有限 Galois 扩张 $L/K_0$，若 $\Omega\not\subset L$，则
+对**每个**有限 Galois 扩张 $L/K_0$，若 $\Omega\not\subset L$，则
+
 $$
 (\operatorname{res}_L,\varphi_g):
 G_P\twoheadrightarrow\operatorname{Gal}(L/K_0)\times G_{F_0}.
 \tag{A1}
 $$
-2. 令 $\mathcal U$ 是所有这些 $L$ 的合成域。即使把 $\Omega$ 本身加入，也仍有
+
+令 $\mathcal U$ 是所有这些 $L$ 的合成域。即使把 $\Omega$ 本身加入，也仍有
+
 $$
 (\operatorname{res}_{\Omega\mathcal U},\varphi_g):
 G_P\twoheadrightarrow
@@ -598,4 +603,61 @@ $$
 令 $M_L$ 为 $\ker\varphi_g$ 在 $N_L$ 中的像。它正规，由 (A1) 映满 $Q_L$，故投到 $\mathfrak S_{d-1}$ 的像是含奇置换的正规子群，只能是整个 $\mathfrak S_{d-1}$。令 $J=\mathfrak A_{d-1}\times\{1\}$，则 $[M_L,J]\subset M_L\cap J$，且其第一投影是 $[\mathfrak S_{d-1},\mathfrak A_{d-1}]=\mathfrak A_{d-1}$。从而 $J\subset M_L$。由 $N_L/J=Q_L$ 得 $M_L=N_L$。取逆极限，用紧性保证像闭，即得 (A2)。$\square$
 
 **边界。** 判据中的非零性由图式在二阶上同调上的具体作用决定。即使把所有可解几何商和目标完整几何群放在一起，只记录联合像也会丢失这种信息。以上结论没有把两个不同的开子群规范地认同，更没有断言给出实际同态和完整惯性标记后仍不能恢复相应对应。
+
+
+### A.5 两个次数独立增大时的一致性
+
+[双次数构造](degrees.md) 用八个可变线丛补齐两种次数。这里证明命题 A 对这种变化也成立，阈值不依赖两种次数的比值。保持 $V=X_{\bar k}\times S_{\bar k}$、$a,b$ 的含义，令
+
+$$
+\mathcal F=B_0\oplus
+\bigoplus_{i=1}^{8}
+(\mathcal L_X^{m_i}\boxtimes\mathcal L_S^{n_i}),\qquad
+|m_i-m|\le c_0\sqrt m,\qquad |n_i-n|\le c_0\sqrt n .
+$$
+
+$B_0$ 取自预先固定的有限张向量丛表，均满足第 5.2 节所需的有界射流满射条件，$c_0$ 为固定常数。$m,n$ 是两个大整数，分别对应双次数构造中的 $u,v$。这里用 $\mathcal F$ 替代 $E_t$，取 $\operatorname{rank}\mathcal F-1$ 个一般截面。对充分大的 $m,n$，新加线丛也满足同样的射流条件。行列式乘 $\operatorname{pr}_2^*\omega_S$ 充足，因为固定因子只需扭转一个固定的高次外积，其余非负外积全局生成。
+
+先核对连通性的统一性。$\mathcal F\otimes(\det\mathcal F)^{-1}$ 的各项均为有限张固定丛中的一项扭以负外积。来自 $B_0$ 的项，两个负指数的绝对值是全部八项的指数之和。来自第 $i$ 个线丛的项，则是去掉第 $i$ 项后的七项之和。它们在两方向上一律趋向无穷。于是沿 $S$ 的零次、一次直像消失仍由相对 Serre 对偶和消灭保证。在 $q$ 的几何泛纤维的环境 $X_{F_0^{\mathrm{sep}}}$ 上，A.2 中固定丛的两次嵌入只需为有限张表各作一次。于是 (8) 和 A.2 的所有有限 étale 拉回的连通性仍一致成立。
+
+以下 $O$ 在相应数值类空间中取任一固定范数，写 $\epsilon=m^{-1/2}+n^{-1/2}$。沿两轴分别限制 Whitney 公式，得
+
+$$
+\begin{aligned}
+d&=28n^2\int_S b^2+O(n^{3/2}),\\
+p_*[C]&=28m^2a^2+O(m^{3/2}),\\
+R\cdot C&=280m^3\int_X a^3+O(m^{5/2}).
+\end{aligned}
+$$
+
+常数 $28=\binom82$，$280=8\binom82+\binom83$。最后一行用了 A.2 的核线图公式。由 $a\cdot{}-:N^1(X)_{\mathbf R}\to N_1(X)_{\mathbf R}$ 的逆连续可知，$p_*[C]/(28m^2)$ 可写成 $a$ 乘以一个趋于 $a$ 的类。因充足锥开，对所有充分大的 $m$，它在每个有效非零除子上都严格为正。
+
+再计算 $[T_*]=p_*[R]$，要从
+
+$$
+(\operatorname{pr}_2^*K_S+c_1(\mathcal F))c_2(\mathcal F)+c_3(\mathcal F)
+$$
+
+取沿 $S$ 积分的部分。含三个可变一次类的项，在所有 $m_i=m,n_i=n$ 时合为 $280(m\operatorname{pr}_1^*a+n\operatorname{pr}_2^*b)^3$。沿 $S$ 积分只取其中一份 $X$ 类、两份 $S$ 类。因此改回实际指数时，误差为 $O(mn^2\epsilon)$，没有 $m^3$ 或 $m^2n$ 的误差混入。含固定正次数类的其余项最多有两个可变一次类，积分后至多含一个 $m_i$，故其量级为 $O(n^2+mn)$。于是
+
+$$
+\begin{aligned}
+[T_*]&=840mn^2\left(\int_S b^2\right)a+O(mn^2\epsilon),\\
+R'\cdot C
+&=840\cdot28\,m^3n^2
+\left(\int_X a^3\right)\left(\int_S b^2\right)
++O(m^3n^2\epsilon)>0 .
+\end{aligned}
+$$
+
+这里 $2R\cdot C=O(m^3)$ 已被误差吸收。只需 $m,n$ 各自超过同一个阈值，无须规定增长路径。至此 A.2 的两个输入都成立，A.3 与 A.4 原样适用。
+
+因此，在双次数构造中，若三条覆盖的正规闭包 $\Omega_-,\Omega_0,\Omega_+$ 联合线性无交，令 $L_*=\Omega_-\Omega_0\Omega_+$，则对三者各自的 $P_j=\bar k(Y_j)$ 都有
+
+$$
+G_{P_j}\twoheadrightarrow
+\operatorname{Gal}(L_*/P_j)\times G_{F_0}
+$$
+
+作为限制和各自 $\varphi_{j,g}$ 的联合映射。另两个正规闭包的合成不含当前正规闭包，故这是 (A2) 的直接推论。三个联合像都达到各自允许的最大值，超越作用却仍分别为负、零、正三个指定的标量。
 
