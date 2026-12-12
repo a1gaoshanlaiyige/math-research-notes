@@ -1,0 +1,555 @@
+# A square-root jump in odd dimension
+## A nonsolvable obstruction from fourteen projective points
+
+> **导读**　可解分裂群下，普通几何单簇在奇维时，二次扩域不会改变所需的源幂数。去掉可解性，结论彻底逆转：对每个充分大的奇数 m，在维数 819m 有一族例子，原域只要一次幂，二次扩域后却必须用到维数平方根量级。非阿贝尔单因子固定为 PSL₂(13)。本文为研究稿，未经同行评议。
+
+Over a finite field, extending scalars can increase the number of copies of an abelian variety needed to generate its arithmetic Tate classes. For ordinary geometrically simple varieties with **solvable** Frobenius splitting group there is a constraint: [in odd dimension the quadratic extension cannot change that number](coprime-dimension-obstruction.md). We show that removing solvability permits a jump of the largest possible order, still in odd dimension.
+
+Let $J_t(X)$ be the least positive integer j such that on extending the base field by degree t, arithmetic Tate classes on $X,\ldots,X^j$ generate those on all self-powers. Use rational $\ell$-adic cohomology with $\ell$ different from the characteristic, linear combinations, cup products, and homomorphism pullbacks and pushforwards over the indicated field. There is no restriction on intermediate powers and we do not allow arbitrary correspondences as inputs.
+
+**Theorem.** For every sufficiently large odd m let $g=819m$. For a positive-density set of primes p there is a principally polarized ordinary geometrically simple abelian variety $X/\mathbf F_p$ of dimension g with
+
+```math
+J_t(X)=
+          \begin{cases}
+           1& t\text{ odd},\\
+           J_2(X)& t\text{ even},
+          \end{cases}
+        \qquad                 J_2(X)\asymp\sqrt g.                    \tag{1}
+```
+
+The Frobenius splitting group is
+$\operatorname{PSL}_2(\mathbf F_{13})\times C_{3m}\times C_2$.
+Its nonabelian simple factor is fixed as m varies. No pair of distinct roots coalesces under any positive power and no new geometric homomorphisms between self-powers appear.
+
+The implied constants are absolute; the prime set may depend on m. These are assertions on generation of invariant cohomology, not on algebraicity of individual classes. The upper bound is the [general square-root estimate](quadratic-extension-amplification.md), §2. What needs proof is that one copy suffices in the original field but order $\sqrt g$ copies become necessary in the quadratic extension.
+
+### Why a nonabelian simple factor enters
+
+The arithmetic sign we use is not a common quadratic twist of the roots. A point stabilizer on a projective line has a quadratic character. Multiplying over two points makes the stabilizer character disappear on the subgroup indexing our Frobenius roots, but leaves a detectable sign on integer relations. One row has 273 labels. A short finite certificate shows that even after reduction modulo two a scalar survives on their relations. Locally this scalar is invisible to a naïve count of labels, which is odd.
+
+We link this sign across rows using two incidence equations. The nonzero sign forces all rows to have odd entries in a chosen channel, on which a flat polynomial acts. In the zero-sign case the vectors have elementary lifts of width one. The arithmetic part explains why the formal sign in the incidence model occurs for actual ordinary Frobenius roots. It uses a specific totally real field of Karabıyık, not an inverse Galois assumption.
+
+## 1. Labels and one row of integer counts
+
+Put $G=\operatorname{PSL}_2(\mathbf F_{13})$ in its action on $\Omega=\mathbf P^1(\mathbf F_{13})$. In the formulas below order the points as $0,1,\ldots,12,\infty$. Write $H=\{x\mapsto x,-x,1/x,-1/x\}$, a subgroup of order four, and $\Lambda=G/H$, of cardinality 273. Use the three H-orbits
+
+```math
+A=\{0,\infty\},\qquad B=\{5,8\},\qquad C=\{2,6,7,11\}.
+```
+
+The remaining orbits are $\{1,12\}$ and $\{3,4,9,10\}$.
+
+Choose column vectors $w_i=(i,1)^{\rm t}$ at finite points and $w_\infty=(1,0)^{\rm t}$. For $a\in G$ let $s(a,i)$ be the quadratic character modulo 13 of the scalar taking $w_{ai}$ to $a w_i$, using a determinant-one lift. This is independent of the lift because $-1$ is a square, and
+
+```math
+s(ab,i)=s(a,bi)s(b,i).
+```
+
+For each of the above three orbits S, $\prod_{i\in S}s(h,i)=1$ for $h\in H$, by evaluating the four elements. Thus
+
+```math
+(-1)^{\epsilon_S(aH)}=\prod_{i\in S}s(a,i)                \tag{2}
+```
+
+defines a sign on labels. We use especially $\epsilon_A$, written as an element of $\mathbf F_2$.
+
+A row of counts is a vector $z\in\mathbf Z^\Lambda$ of total zero. Define its three margins $u,w,x$ by
+
+```math
+u=\sum_{aH}z_{aH}\mathbf1_{aA},\qquad
+       w=\sum_{aH}z_{aH}\mathbf1_{aB},\qquad
+       x=\sum_{aH}z_{aH}\mathbf1_{aC} .
+```
+
+Each belongs to $I=\{y\in\mathbf Z^\Omega:\sum y_i=0\}$. Width is maximum absolute coordinate on the original labels.
+
+**Row lemma.** The following facts hold.
+
+1. If u has all coordinates even, then $w+x$ is constant modulo two on $\Omega$, and the common bit is $\sum_{aH}z_{aH}\epsilon_A(aH)$.
+2. The kernel of the three margins in the total-zero lattice is generated by elements of width one.
+3. Let d be any elementary difference of two unit vectors, and let b be $+1$ on $0,\ldots,6$ and $-1$ on the remaining seven points. Each following triple has a lift of width one:
+
+```math
+\begin{array}{lll}
+ (0,d,d),&(0,d,-d),&(2d,0,0),\\
+ (4d,0,0),&(0,2d,0),&(0,0,2d),\\
+ (0,b,0),&(0,0,b),&(2b,0,0).
+ \end{array}                                                        \tag{3}
+```
+
+The executable certificate in the appendix proves the lemma by small finite calculations. Briefly, after subtracting a reference label, the margin map has rank 39. The mod-two row reduction gives assertion 1, and explicit signed vectors verify (3); double transitivity supplies the remaining differences. For assertion 2 use differences of equal-sized orbits with equal margin sums, and their G-translates. In rank $273-40=233$ the certified maximal minors have greatest common divisor one. Thus their span is **saturated**, not just of full rational rank.
+
+## 2. The signs and the two equations
+
+Let $N=3m$ and write $Z a_j=a_{j+1}$ on cyclic arrays with indices in $\mathbf Z/N$; let $T=Z^m$. Choose
+
+```math
+P(Z)=\sum_{e=3}^{m-1}\sigma_e Z^e,\qquad \sigma_e=\pm1,
+     \qquad |P(\rho)|\ge c\sqrt m\quad(|\rho|=1)                        \tag{4}
+```
+
+for an absolute $c>0$, by the [flat Littlewood theorem of Balister et al.](https://annals.math.princeton.edu/2020/192-3/p06). Its length is even. The choice $N=3m$ leaves room to separate two terms of opposite sign without introducing an even factor into the dimension.
+
+On labels $(aH,j)$ use a sign table $\mathcal S$ specified as follows. An instruction $(i,S,\tau)$ in row e means the sign function
+
+```math
+\tau(2\mathbf1_{i\in aS}-1)
+```
+
+where $\tau\in\{+1,-1\}$. Give the following instructions, one per listed row:
+
+```math
+\begin{array}{c|ccc}
+  \text{row}&i&S&\tau\\\hline
+  0&\infty&A&+1\\
+  e,\quad 3\le e<m&\infty&B&-\sigma_e\\
+  e+m,\quad 3\le e<m&\infty&C&\sigma_e\\
+  1&0&B&+1\\
+  2&0&B&-1\\
+  m+1&0&C&+1\\
+  m+2&0&C&-1
+ \end{array}                                                        \tag{5}
+```
+
+Use constant $+1$ elsewhere, except for a constant $-1$ in row $2m+2$ and in rows $2m+e$ for $3\le e<m,\ \sigma_e=+1$.
+
+For an array of signed counts $z=(z_{aH,j})$, consider the equations
+
+```math
+\sum_{aH,j}z_{aH,j}\,\mathcal S(c^{-1}aH,j-k)=0
+                    \qquad(c\in G,\ k\in\mathbf Z/N).                  \tag{6}
+```
+
+**Scalar part.** All row totals must vanish. Average (6) over c and multiply by seven. An instruction gives the coefficient $\tau(|S|-7)$, while constant signs give $\pm7$. We check that the resulting scalar polynomial does not vanish at any N-th root $\rho$.
+
+For $\rho^m=1$, direct summation gives the value $9-\rho+\rho^2-5P(\rho)$. Indeed start with every entry 7 and subtract the contributions required by (5) and the constant changes. The terms $-21\sum_{e=3}^{m-1}\rho^e$ and $7\sum_{e=0}^{3m-1}\rho^e$ together give $21(1+\rho+\rho^2)$, including at $\rho=1$. Now use (4).
+
+For $\rho^m\ne1$, subtract the constant list of sevens and divide the coefficient list by two. This does not affect vanishing. Reduce at any prime over two; the N-th roots remain distinct as N is odd. Writing $t_0=\rho^m$ and $A_+=\sum_{\sigma_e=1}\rho^e$ in the residue field, the result is
+
+```math
+(A_++\rho^2)+t_0(A_++\rho)+t_0^2(A_++\rho^2)
+                         =t_0(\rho+\rho^2)\ne0 .
+```
+
+This proves the scalar assertion by cyclic Fourier inversion.
+
+**Remaining equations.** Use the row margins of §1, now arrays in j. After the scalar part vanishes, (6) becomes
+
+```math
+u=P(Z)(w-Tx),\qquad D=w+Tx
+                      \text{ is constant in j}.                       \tag{7}
+```
+
+Indeed the first vector equation, moved to the left, is evaluated at $c\infty$, and $(Z-Z^2)(w+Tx)$ at $c0$. Their sum must vanish for every ordered pair of distinct points by double transitivity of G. Both vectors have coordinate sum zero. Thus both are zero. The converse follows by substitution.
+
+In particular no two distinct columns of (6) are equal or opposite. The scalar assertion reduces any such relation to a difference in one row. In (7), $w+Tx$ would then be supported on two different rows, so $w=x=0$ and hence $u=0$. A label is already determined by $aA,aB$, since the common stabilizer of A and B is H: among $x\mapsto kx,k/x$ preserving the first pair, precisely $k=\pm1$ preserve the second.
+
+## 3. The width of the two lattices
+
+Let W be the lattice (6). Define its bit by
+
+```math
+\delta_j=\sum_{aH}z_{aH,j}\epsilon_A(aH),\qquad
+         \delta=\sum_j\delta_j\pmod2.
+```
+
+Put $Y=w-Tx$. Then $Y\equiv D\bmod 2$, constant modulo two in j. Since $P(1)$ is even, u has all coordinates even. By the row lemma $w_j+x_j\equiv\delta_j\mathbf1\bmod2$. Sum over j and use oddness of N to get
+
+```math
+D\equiv\delta\mathbf1\pmod2,\qquad
+             w_{j+m}-w_j\in I_0,\quad
+             I_0=\{b'\in I:b'\text{ is constant modulo two}\}.         \tag{8}
+```
+
+The second assertion follows by writing $w_{j+m}+x_{j+m}=w_{j+m}+D-w_j$.
+
+If $\delta=1$, then every entry of Y is odd. In any one of the fourteen coordinates, Parseval and (4) imply that the mean square over j of u is at least $c^2m$. But each point belongs to only $273\cdot2/14=39$ of the pairs $aA$. The width of z is therefore at least $c\sqrt m/39$. The bit occurs: take constant $w=b,x=0,u=P(1)b$ using (3) additively. Thus **every generating set of W** contains an element of at least the indicated width.
+
+In contrast, $W^+=\ker\delta$ is generated in width one. For $\delta=0$, write
+
+```math
+D=2a,\qquad w=a+B',\qquad Tx=a-B',\qquad u=2P(Z)B'
+```
+
+with $a\in I$ constant in j. The three values of $B'$ on each triple $j,j+m,j+2m$ agree modulo $I_0$. It suffices to lift these operations:
+
+* For $a=d$ and $B'=0$, use $(0,d,d)$ in each row.
+* For $a=0$ and $B'=d$ on a single triple, zero elsewhere, use $(0,d,-d)$ there. Each nonzero output row of u requires only $(\pm2d,0,0)$. Indeed the shifts $3,\ldots,m-1$ have distinct nonzero residues modulo m.
+* The remaining single-row inputs $B'\in I_0$ are generated by $2d$ and b. Each uses $(0,B',0)$ and $(0,0,-B')$ in two rows separated by m, and $(\pm2B',0,0)$ in disjoint output rows.
+
+Each operation has width one by (3) and has bit zero by (8). These operations generate every possible set of margins for $W^+$, by first taking the common value on each triple and then correcting the single rows. What is left is generated in width one by the row kernels. This proves the assertion over the integers.
+
+## 4. A real field and the choice of its imaginary companion
+
+We must realize exactly the bit in §3, not merely obtain the desired signs of the valuations by taking some large power. Let $E/\mathbf Q$ be the totally real G-extension given by [Karabıyık, Example 1.3, Proposition 3.1, Lemma 3.2 and Table 1](https://arxiv.org/pdf/2609.03946#page=7). Put
+
+```math
+B_\infty=G_\infty,\quad \chi(h)=s(h,\infty),\quad
+      L=E^{B_\infty},\quad M=E^{\ker\chi}=L(\sqrt d).
+```
+
+Here $\chi$ is a character of $B_\infty$, d is totally positive, and $B_\infty$ is the affine group $C_{13}\rtimes C_6$ with abelianization $C_6$. In particular it contains no Klein four group and its unique quadratic character is $\chi$.
+
+We will choose an imaginary quadratic field F ramified at every ramified rational prime of E and one extra prime $\eta$ split in E. Complex conjugation is denoted by a bar. We need the following properties:
+
+1. $MF/LF$ is unramified at finite primes and d is a norm from $LF/L$.
+2. There exist $v\in MF$ and a fractional ideal $\mathfrak D$ of LF such that
+
+```math
+v\bar v=1,\qquad h(v)=\chi(h)v\ \ (h\in B_\infty),\qquad
+       (v)=\mathfrak D/\bar{\mathfrak D},\qquad
+       N_{LF/F}\mathfrak D\text{ is principal}.                       \tag{9}
+```
+
+Ideals are extended to a common overfield when necessary. The last property is important because we want to work over prime fields.
+
+Write $p_1=1854089821344611,\ p_2=2086114950053051$. The required input from Karabıyık is the list below, where $D_q,I_q$ denote decomposition and inertia at a chosen place of E. Pairs are ramification index and residue degree in L; superscripts count repetition. $D_{12}$ denotes the dihedral group of order twelve.
+
+```math
+\begin{array}{c|c|c|c}
+ q & L & I_q & D_q\\\hline
+ 2 &(1,2),(6,1)^2&C_6&D_{12}\\
+ 3 &(2,1),(3,2),(6,1)&S_3&D_{12}\\
+ 13&(1,1)^2,(2,3)^2&C_2&C_6\\
+ 5119,p_1,p_2&(1,2),(2,1)^2,(2,2)^2&C_2&C_2^2
+\end{array}
+```
+
+There are no other ramified primes. The last two entries of the first row are inferred as follows. The decomposition group preserves a two-point set, hence lies in its order-twelve stabilizer and has order divisible by both its ramification index (a multiple of six) and that index times two, since the residue degree is even. Thus it is the full dihedral group, with inertia of order six. This inertia must be cyclic: it has a nontrivial normal wild 2-subgroup, which $S_3$ does not.
+
+Choose a quadratic character $\beta$ of each $D_q$ as follows; the local field $F_q$ is its fixed quadratic field, i.e. the field fixed by the kernel. At 2 let it be nontrivial on the rotations; at 3 let it be the sign on $I_3=S_3$; at $5119,p_1,p_2$ let it be nontrivial on inertia. At each of these five primes there are two choices, interchanged by unramified twist. We will specify the choice in §§5–6. At 13 take the unique quadratic character of $C_6$, nontrivial on inertia.
+
+At primes other than 13 every local degree of L in the table is even. The character of the point stabilizer in $D_q$ defining the corresponding conjugate of M extends to $D_q$. For $D_{12}$ the stabilizers have order six or two; an order-six stabilizer must be cyclic by the structure of $B_\infty$, and a character on the rotations or on any involution extends. For $C_2^2$ extension is automatic. Consequently each local square class d descends from $\mathbf Q_q$; pairing with the class of $F_q$ gives trivial Hilbert symbol by even local degree. At 13, over the two fixed points M gives precisely the class of $F_{13}$, which is a norm from itself in the square-class sense since $-1$ is a square. On both other orbits the stabilizers are trivial. At every listed place $I_q\cap\ker\beta$ has odd order, proving the desired unramified assertion after the quadratic base change.
+
+Once these choices are made, take $F=\mathbf Q(\sqrt{-\eta P_0})$ for $P_0=2\cdot3\cdot13\cdot5119p_1p_2$. At 2 the two allowed quadratic fields have discriminant exponent three as verified in §6, hence have defining elements of odd valuation. A unit congruence on the new prime $\eta$ modulo eight and modulo each odd prime of $P_0$ therefore gives all prescribed local fields. We can also require that $\eta$ split completely in E: the perfect group G has no nontrivial abelian quotient, so E is disjoint from the corresponding cyclotomic field, and Chebotarev applies. At $\eta$ the class d is locally square; away from the listed primes and $\eta$ both quadratic extensions are unramified or split. At real places use positivity of d. By the [Hasse norm theorem](https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=243) there exists $a_0\in LF$ with $a_0\bar a_0=d$.
+
+## 5. The product of the fourteen local signs
+
+Set $v=\sqrt d/a_0$, so $v\bar v=1$ and $h(v)=\chi(h)v$. Choose $h_i\in G$ with first column $w_i$ in a lift, $h_\infty=1$ and $h_0:x\mapsto-1/x$. Put
+
+```math
+v_i=h_i(v),\qquad \Pi=\prod_{i\in\Omega}v_i .
+```
+
+Then $c(v_i)=s(c,i)v_{ci}$ for $c\in G$. The sign product over all points is a character of G, hence trivial. Thus $\Pi\in F$ and $\Pi\bar\Pi=1$. Write $\Pi=\tau/\bar\tau$ by Hilbert 90. At any ramified prime of F set
+
+```math
+\partial_q(\Pi)=\operatorname{ord}_{F_q}(\tau)\bmod2.
+```
+
+This does not depend on the choice of $\tau$, even if computed locally, because every rational local element has even valuation. At odd q the residue of $\Pi$ is $(-1)^{\partial_q(\Pi)}$, by taking a trace-zero uniformizer.
+
+We arrange unit values of the $v_i$ at the specified ramified places. At a nonsplit place of $LF/L$ this follows already from the norm equation. At a split place the unramified assertion for $MF/LF$ makes the valuation of d even; locally prescribe half that valuation in each component of $a_0$. More generally any choices satisfying the local norm equations can be approximated simultaneously by multiplying $a_0$ by $b_0/\bar b_0$ and using local Hilbert 90 and weak approximation. The invariant $\partial_q$ of a local norm-one element is locally constant: near 1 the expression $y=(1+y)/(1+\bar y)$ provides a continuous local section.
+
+At the five places with a choice of $\beta$, compute inside the completion of E, since $F_q$ is already there. The local law is
+
+```math
+c(v_i)=s(c,i)v_{ci}^{\,\beta(c)}\quad(c\in D_q).             \tag{10}
+```
+
+Conversely, on each $D_q$-orbit any unit at one representative satisfying (10) on its stabilizer arises from a local solution. Indeed put $a_i=h_i(\sqrt d)/v_i$. For the stabilizer elements in $\ker\beta$ this value is fixed; any other stabilizer element sends it to $h_i(d)/a_i$. These are exactly the norm conditions, with the second component supplied by the norm if the place splits.
+
+For $q=3,5119,p_1,p_2$ let $\sigma$ be an inertia involution and z a commuting lift of residue Frobenius of order two: at 3 take the central half-turn in $D_{12}$, and at the remaining three places use any element outside inertia. The involution $\sigma$ fixes two points i and j and exchanges the other twelve in pairs. At each fixed point its sign is $-1$: an order-two element of a point stabilizer maps to the involution in its quotient $C_6$. The element z interchanges i and j, since no point stabilizer contains a Klein four group.
+
+Reduce (10) on units. For each exchanged pair its product is the sign of $\sigma$ on either member, independent of $\beta(z)$. On the two fixed points
+
+```math
+v_i^2=v_j^2=-1,\qquad
+                      v_i^q=s(z,i)v_j^{\beta(z)}
+```
+
+in the residue field. Since $q\equiv3\bmod4$, the product $v_i v_j$ changes sign when $\beta(z)$ changes sign, independently of the choice of square root. Hence at each such place exactly one choice makes the residue of $\Pi$ equal to 1. Take that choice, giving $\partial_q(\Pi)=0$.
+
+## 6. The dyadic sign and the ideal norm
+
+At 2 identify the orbit of size two with $0,\infty$. We may use this identification when labeling the whole projective line. Write
+
+```math
+D_2=\langle r,s_0\rangle,\qquad r(x)=4x,\quad s_0(x)=-1/x.
+```
+
+Here r generates inertia. The lift $\operatorname{diag}(2,7)$ gives $s(r,i)=-1$ for all i, and $s(s_0,0)=s(s_0,\infty)=1$. Let U be the unramified quadratic subfield of the local splitting field, denoted by $\mathcal E$.
+
+First compute the different. By [Karabıyık, (3.1)](https://arxiv.org/pdf/2609.03946#page=6), the discriminant of L has dyadic valuation 22. Each six-point orbit gives a totally ramified degree-six local field with $\mathcal E$ unramified of degree two over it. Thus the different exponent of $\mathcal E/\mathbf Q_2$ is 11. Over $UF_2$ the extension $\mathcal E$ is tame totally ramified of degree three. The tower formula gives $11=2+3d_2$ with $d_2$ the discriminant exponent of $F_2/\mathbf Q_2$, hence $d_2=3$ for either choice.
+
+On either six-point orbit take one representative with stabilizing reflection h. If $\beta(h)=1$, take $v_i=\sqrt5\in U$, sent to its negative by h. Otherwise take a unit of U of norm $-1$ to $\mathbf Q_2$, sent to $-1/v_i$. These choices satisfy (10) and exist by unramified norm surjectivity. The six values then alternate between $v_i$ and $-1/v_i$, since $r$ fixes U and $\beta(r)=-1$. Their product is $-1$ on each orbit and the two products cancel.
+
+For the pair $0,\infty$ take $v_0=Y\in UF_2$ a unit with
+
+```math
+N_{UF_2/U}Y=-1 .
+```
+
+Such a Y exists by even degree restriction of the Hilbert symbol from $\mathbf Q_2$ to U. This is precisely the stabilizer condition for r. Write $N'=N_{UF_2/F_2}$. Formula (10) shows
+
+```math
+v_0v_\infty=
+           \begin{cases}
+              N'Y&\beta(s_0)=1,\\
+             -N'Y&\beta(s_0)=-1 .
+           \end{cases}                                                \tag{11}
+```
+
+For the second line use $rs_0$ to represent the nontrivial automorphism over $F_2$, and $r(Y)=-1/Y$.
+
+Here the local field $F_2$ itself varies with $\beta$; it is not enough to compare a sign in one fixed field. We verify
+
+```math
+\partial_2(-N'Y)=0
+       \quad\Longleftrightarrow\quad
+             -1\in N_{F_2/\mathbf Q_2}F_2^\times .                     \tag{12}
+```
+
+The left side does not depend on the choice of Y. A change of Y is multiplication by $B/\bar B$ where the bar fixes U and conjugates $F_2$; the valuation of $N'B$ is even since $UF_2/F_2$ is unramified quadratic. If $-1$ is a norm from $F_2$, take $Y\in F_2$ with that norm. Then $-N'Y=-Y^2=Y/\bar Y$, with Y a unit. Conversely write $-N'Y=b/\bar b$ with b a unit of $F_2$, as is possible when the left side vanishes. Choose a unit B with $N'B=b$. Now $Y'=Y\bar B/B$ has norm $-1$ down to **both** U and $F_2$. The two conjugations send $Y'$ to $-1/Y'$, so $Y'$ lies in the third quadratic subfield and has norm $-1$ to $\mathbf Q_2$. Its field is the unramified twist of $F_2$; the norm characters agree on units. This proves (12).
+
+In particular (12) has the same truth value for the two choices of $\beta(s_0)$. But $\partial_2(-1)=1$ in either field, using a trace-zero uniformizer since $d_2=3$. Equation (11) now gives exactly one choice with $\partial_2(\Pi)=0$. This completes the prescriptions for §4. The indicated local choices of v may be made to sufficient accuracy simultaneously, as explained in §5.
+
+**The ideal.** The divisor of v descends to LF since it is invariant under $MF/LF$ and this extension is unramified at finite primes. It is anti-invariant under the bar, so is of the form $\mathfrak D/\bar{\mathfrak D}$. Initially choose $\mathfrak D$ supported away from all ramified primes of F, where we arranged units. The product over the fourteen embeddings gives, for $\mathfrak n=N_{LF/F}\mathfrak D$,
+
+```math
+\mathfrak n/\bar{\mathfrak n}=(\Pi),
+                 \qquad \mathfrak n/(\tau)
+                     \text{ is invariant under conjugation}.
+```
+
+Consequently its valuations at the ramified primes of F are even except possibly at 13 and $\eta$. At either exceptional prime take a degree-one place of L with completion $\mathbf Q_q$, which exists by the table and the choice of $\eta$. The unique prime of LF above this place is fixed by the bar and has relative norm the prime of F. Multiplying $\mathfrak D$ by either of these primes as needed therefore makes all ramified valuations even, without changing the divisor of v. An invariant ideal of F with this property is extended from $\mathbf Q$, so $\mathfrak n$ is principal. This proves (9).
+
+Finally replace $v,\mathfrak D$ by their cubes. This preserves (9) and $\chi$, and kills any image of the ideal class in a quotient of order three.
+
+## 7. Choosing a split branch with two prescribed vertices
+
+The next step passes from the single ideal in (9) to a prime of the desired class. Write $h=1$ if the Artin symbol of $\mathfrak D$ in $MF/LF$ is trivial, and otherwise take $h:x\mapsto-x$. In the second case h is an involution in $B_\infty$ with $\chi(h)=-1$. It fixes both 0 and $\infty$, and commutes with $h_0$. Put $W_0=(EF)^{\langle h\rangle}$, which contains LF.
+
+**Class norm.** There is a class $\mathfrak c\in\operatorname{Cl}(W_0)$ whose ideal norm to LF is the class of $\mathfrak D$. Indeed the image of the class norm is the kernel of restriction to $H_{LF}\cap W_0$ under the Artin identification, where $H_{LF}$ is the Hilbert class field. To see surjectivity onto that kernel, extend the indicated automorphism to $H_{LF}W_0$ over $W_0$, choose a prime by Chebotarev there, and use norm compatibility of Frobenius. See also [Milne, Class Field Theory](https://www.jmilne.org/math/CourseNotes/CFT.pdf), chapters V and VII. This intersection gives an abelian quotient of $B_\infty$ trivial on h. Its order divides six. The 3-part has already been killed by cubing, and the 2-part either vanishes or has trivial Artin symbol by the definition of h. This proves the claim.
+
+Take a real cyclic field R of degree N disjoint from EF, for instance the degree-N subfield of a cyclotomic field of fresh prime conductor $1\bmod 2N$ not ramified in EF, in particular avoiding $\eta$. Let $\lambda$ generate its cyclic group. In $W_0R$ take a degree-one prime $\mathfrak P_0$ in the extension of the class $\mathfrak c$, over a rational prime p unramified in EFR. The possible p contain a positive-density Chebotarev set: lift the class automorphism of the Hilbert class field of $W_0R$ to the normal closure over $\mathbf Q$ together with EFR and take the conjugacy class of that lift. Choosing the appropriate prime above p realizes the lift itself; since it fixes $W_0R$, the prime there has degree one.
+
+Choose $\mathfrak P$ over $\mathfrak P_0$ in EFR. Its decomposition group lies in $\langle h\rangle$; thus p splits completely in FR and the decomposition group fixes 0 and $\infty$. Write
+
+```math
+\mathfrak p_i=(h_i^{-1}\mathfrak P)\cap LFR
+           \quad (i=0,\infty),\qquad
+    \mathfrak p_*=\mathfrak P\cap FR,\qquad
+    \mathfrak p_F=\mathfrak P\cap F .
+```
+
+Then
+
+```math
+[\mathfrak p_\infty]=[\mathfrak D\mathcal O_{LFR}],\qquad
+ [\mathfrak p_0]=[\mathfrak D_0\mathcal O_{LFR}],\qquad
+ [\mathfrak p_F]=1,\qquad [\mathfrak p_*]=1.                          \tag{13}
+```
+
+Here $\mathfrak D_0$ represents the class norm of $h_0^{-1}\mathfrak c$ to LF, which is defined since $h_0$ normalizes $\langle h\rangle$. To check the first two identities, take the norms of $\mathfrak P_0$ and $h_0^{-1}\mathfrak P_0$ respectively: each yields the contracted prime once, by degree one. The ideal class norm commutes with the linearly disjoint extension of the base by R, as can be seen on representatives away from ramified primes by base change of the finite étale residue algebras. The same argument to F and FR, using the principal norm in (9), gives the last two identities. For the assertion to F one can also take the norm of $[\mathfrak p_*]$.
+
+## 8. Frobenius roots and exact phases
+
+Choose generators
+
+```math
+(\pi_F)=\mathfrak p_F,\qquad (b_*)=\mathfrak p_*,\qquad
+ (b_i)=\mathfrak p_i/\mathfrak D_i\quad(i=0,\infty),
+       \qquad\mathfrak D_\infty=\mathfrak D
+```
+
+in F, FR and LFR respectively, extending ideals as necessary. Put
+
+```math
+y_*=\frac{b_*}{\bar b_*},\qquad
+    y_0=\frac{b_0}{\bar b_0},\qquad
+    y_\infty=v\,\frac{b_\infty}{\bar b_\infty}.
+```
+
+All have norm one under the bar, and $\pi_F\bar\pi_F=p$. The first and last y have divisors $\mathfrak p_i/\bar{\mathfrak p}_i$ with $i=*,\infty$. For $y_0$ there is an additional divisor extended from LF, independent of the cyclic row. It will cancel. For $c\in G$ we have
+
+```math
+c h_l y_\infty=s(c,l)h_{cl} y_\infty,\qquad
+       c h_l y_0=h_{cl} y_0,                                           \tag{14}
+```
+
+with group elements acting as automorphisms. In the first formula the scalar follows from the first-column normalization in §5.
+
+Let $\mathcal B$ consist of the rows with constant $+1$ and the instruction rows with $\tau=-1$. Denote the instruction rows by $\mathcal I$, with entries $i_e,S_e,\tau_e$ from (5). Define
+
+```math
+\alpha_{aH,j}=(-1)^{\epsilon_A(aH)}\bar\pi_F
+       \prod_{e\in\mathcal B}\lambda^{j-e}(y_*)
+       \prod_{e\in\mathcal I}
+       \left(\prod_{l\in aS_e}\lambda^{j-e}h_l(y_{i_e})\right)^{\tau_e}.
+                                                                         \tag{15}
+```
+
+The use of a **single** y for each vertex, shifted by $\lambda^{j-e}$, is essential.
+
+The roots are permuted exactly as their labels by G and $\lambda$. In fact the signs in (14) for B and C at $\infty$ occur an even number of times. The single A product contributes $\prod_{l\in aA}s(c,l)$, exactly the sign change in (2). The bar acts by $\alpha\mapsto p/\alpha$.
+
+**Valuations.** The extra divisors from $y_0$ cancel pairwise: for each of B and C at vertex 0 the same set $aS$ has one positive and one negative occurrence, and the extra divisor is fixed by $\lambda$. For $i=0,\infty$ the part of the divisor coming from $\lambda^{j-e}h_l\mathfrak p_i$ contains $\mathfrak P$ precisely when $j=e,\ l=i$. Indeed p splits in R, and equality at the projective coordinate is tested up to the decomposition group of $\mathfrak P$, which fixes i. More explicitly one needs $h_l b h_i^{-1}$ in that group for some $b\in B_\infty$; this is equivalent to $l=i$. The scalar part from $y_*$ occurs at $j=e$ with no point restriction. The conjugate divisors are on the opposite F-branch. Consequently
+
+```math
+2\operatorname{ord}_{\mathfrak P}(\alpha_{aH,j})-1
+                          =\mathcal S(aH,j).
+```
+
+All other p-adic valuations follow by symmetry and are 0 or 1, and the divisors have no other support. Thus (15) gives integral ordinary p-Weil numbers.
+
+**No collisions and polarization.** The final assertion of §2 proves that all roots in (15) and their conjugates remain pairwise distinct after every positive power, by their valuation columns. Each root therefore generates $E^H FR$ up to conjugacy, of degree $2g$, in every positive power. The full splitting field is EFR, because the core of H in G is trivial. By [ordinary Honda–Tate theory, Theorem 2.1](https://math.mit.edu/~poonen/papers/allorders.pdf#page=5) these are the simple roots of an ordinary geometrically simple isogeny class of dimension g. The imaginary quadratic part is ramified at $\eta$ over the real part $E^H R$, since E and R are unramified there. [Howe, Theorem (1.1)](https://arxiv.org/pdf/2001.05111#page=2) supplies a principally polarized representative over $\mathbf F_p$. By [Tate's homomorphism theorem](https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf#page=1), the rational homomorphism spaces between self-powers do not grow after any finite extension: the Frobenius centralizers are unchanged. The integral assertion follows as well, since a geometric homomorphism fixed after tensoring with the rationals is fixed before tensoring by torsion-freeness.
+
+**The phase.** The valuation relations on one orientation of each conjugate pair are exactly (6). For $z\in W$ the normalized product is
+
+```math
+p^{-\sum z_{aH,j}/2}\prod_{aH,j}\alpha_{aH,j}^{z_{aH,j}}
+                     =(-1)^\delta .                                    \tag{16}
+```
+
+Indeed row totals vanish, removing the scalar terms. In the product the formal exponent of $\lambda^k h_l(y_\infty)$ is the l-entry of row k of $u-P(Z)(w-Tx)$; the corresponding exponent for $y_0$ is that of $(Z-Z^2)(w+Tx)$. All are zero by (7). This verifies exact cancellation, not merely cancellation of the ideals.
+
+The [signed-count criterion](quadratic-extension-amplification.md), §1, now applies with unit multiplicities. It identifies $J_t$ with the least positive width sufficient to generate the lattice of signed counts whose normalized product to the t-th power is 1. This lattice is $W^+$ for odd t and W for even t by (16). Section 3 proves the lower bound and $J_1=1$; [the general upper bound](quadratic-extension-amplification.md), §2, proves (1).
+
+## 9. Reproducible integer certificate for §1
+
+The following is standalone JavaScript with BigInt. It enumerates determinant-one matrices modulo sign in lexicographic order; the extra point 13 denotes infinity. The nine lift witnesses are integers in hexadecimal, read in base three with least significant digit first, digits $0,1,2$ meaning $0,1,-1$. All comparisons are exact.
+
+For the kernel test take orbits of subgroups of orders 7, 14 and 13. Subtract the first orbit with equal size and equal three margins, then translate by G. The program selects rows and columns of full-rank minors by elimination modulo small primes, but computes their absolute determinants over the integers by fraction-free elimination. Modular elimination only chooses minors; it is the gcd over the integers that proves saturation. The small-prime arithmetic is within exact integer range (reduce each pivot row before using it).
+
+```js
+const check=x=>{if(!x)throw Error("certificate failed")};
+const mod=(x,p=13)=>(x%p+p)%p;
+const X=Array.from({length:14},(_,i)=>i), fin=X.slice(0,13);
+const inv=fin.map(x=>fin.find(y=>x*y%13===1));
+const sort=a=>a.sort((i,j)=>i-j);
+const G=[], signs=[], labels=[], keys=new Map();
+const sets=[[0,13],[5,8],[2,6,7,11]];
+const act=(g,ss)=>ss.map(S=>sort(S.map(x=>g[x])));
+const key=ss=>JSON.stringify(ss);
+for(let a=0;a<13;a++)for(let b=0;b<13;b++){
+  if((a||b)<1||(a||b)>6)continue;
+  for(let c=0;c<13;c++)for(let d=0;d<13;d++){
+    if(mod(a*d-b*c)!==1)continue;
+    const y=X.map(x=>x===13?[a,c]:[mod(a*x+b),mod(c*x+d)]);
+    const g=y.map(([u,v])=>v?u*inv[v]%13:13);
+    const bits=y.map(([u,v])=>+((v||u)**6%13!==1));
+    G.push(g);
+    const ss=act(g,sets), k=key(ss);
+    const s=sets.map(S=>S.reduce((e,x)=>e^bits[x],0));
+    if(keys.has(k)){check(signs[keys.get(k)].join()===s.join());continue}
+    keys.set(k,labels.length);labels.push(ss);signs.push(s);
+  }
+}
+check(G.length===1092&&labels.length===273);
+const action=g=>labels.map(ss=>keys.get(key(act(g,ss))));
+const margins=labels.map(ss=>ss.flatMap(S=>fin.map(x=>+S.includes(x))));
+const aug=margins.map((r,i)=>r.concat(signs[i][0]));
+const rows=aug.slice(1).map(r=>r.map((x,i)=>x-aug[0][i]));
+function inverse(x,p){let a=1;while(a*x%p!==1)a++;return a}
+function rref(rows,p){
+  const M=rows.map(r=>r.map(x=>mod(x,p)));
+  let k=0;
+  for(let j=0;j<M[0].length;j++){
+    const i=M.findIndex((v,t)=>t>=k&&v[j]);if(i<0)continue;
+    [M[i],M[k]]=[M[k],M[i]];
+    const a=inverse(M[k][j],p);
+    M[k]=M[k].map(x=>x*a%p);
+    for(let t=0;t<M.length;t++)if(t!==k&&M[t][j]){
+      const b=M[t][j];
+      M[t]=M[t].map((x,u)=>mod(x-b*M[k][u],p));
+    }
+    k++;
+  }
+  return M.slice(0,k);
+}
+const rank=rref(rows.map(r=>r.slice(0,39)),101).length;
+check(rank===39);
+const R=rref(rows,2);
+check(R.length===27);
+for(let j=0;j<13;j++)check(R[j][j]===1);
+for(const v of R.slice(13))for(let j=0;j<13;j++)
+  check(v[j]===0&&(v[13+j]^v[26+j])===v[39]);
+// The missing fourteenth entry is minus the sum, 13 is odd.
+const cert=[
+  "fd27ce7934231ef37eed543d9811e03eb39cdeb1527b9a3492ed4f3fe96c2ed72cef7ef3bc4b2d8610a4688a0c2f2e1d8baf9a1ae502",
+  "f822fb45b53553af3bcc7a4eef5e618de4eb95c92e704272117fb507ecdeef01195e29ba0f8f68f79addcbe6b83c85aa91614b6e1513",
+  "e59fffd0210bc8378ba5133d43f925a87b07a7ddda0da889ab77a007d987d6418cc11f1886293e7661ad6052ccefd9e237f4d29a873a",
+  "c781cb314388353746cdb2b9a9d9ab0f3eca6e314230f4e5f644b120fc107227d6cb905dad094fb459b021ad765d035552ebf6c55bbd",
+  "db1c51a3dac108b942a9875dca0cba516a85b7e77a58918508e81984667c07ae9c785991d7520f1b75d87f416ec9d333e27c2d6aa09c",
+  "d3fc848682f22556a86f939c8ac3e0a6d2438ff617f23053fb4f43b649272aff26fca56d3603b86180348b3018c7656843682639eaea",
+  "1325c1e569459330d843e2d383ac576247d1aa17e7ee03d98fcee0b9d6ed037d600f07d9e66defb4e64625efe8a93c0bdb991b2ac7bc8",
+  "1654e11381a026168392fa4f9fd066de94122a39239f6992f4f5e104e84b07ded0976187d5dc0a7df836b27f88a7170b1fe06746dcd30",
+  "19c877ded11fbb7edf79b6c465029f4d027e37e19ca777612eeca10570390b2279fcf38b6b63e2ae67fd13e4cd0ee6bb38739895f8d02"
+];
+const o=X.map(()=>0), d=X.map(i=>+(i===0)-(i===1));
+const b=X.map(i=>i<7?1:-1), mulv=(a,y)=>y.map(x=>a*x);
+const target=[[o,d,d],[o,d,mulv(-1,d)],[mulv(2,d),o,o],
+              [mulv(4,d),o,o],[o,mulv(2,d),o],[o,o,mulv(2,d)],
+              [o,b,o],[o,o,b],[mulv(2,b),o,o]];
+cert.forEach((hex,k)=>{
+  let x=BigInt("0x"+hex);
+  const z=labels.map(()=>{let v=[0,1,-1][Number(x%3n)];x/=3n;return v});
+  check(x===0n&&z.reduce((a,b)=>a+b,0)===0);
+  const M=sets.map((_,j)=>X.map(i=>
+    z.reduce((a,b,t)=>a+b*labels[t][j].includes(i),0)));
+  check(key(M)===key(target[k]));
+});
+const comp=(g,h)=>h.map(x=>g[x]), eq=(a,b)=>a.join()===b.join();
+function power(g,n){let a=X;while(n--)a=comp(a,g);return a}
+const elt=n=>G.find(g=>!eq(g,X)&&eq(power(g,n),X));
+const r=elt(7), s=G.find(g=>eq(power(g,2),X)&&
+                               eq(comp(comp(g,r),g),power(r,6)));
+const seed=[];
+for(const subgroup of [[r],[r,s],[elt(13)]]){
+  const gens=subgroup.map(action), seen=new Set(), first=new Map();
+  for(let i=0;i<273;i++)if(!seen.has(i)){
+    let J=[i];seen.add(i);
+    for(let j=0;j<J.length;j++)for(const g of gens){
+      const y=g[J[j]];if(!seen.has(y)){seen.add(y);J.push(y)}
+    }
+    const k=[J.length,...margins[0].map((_,t)=>
+      J.reduce((a,i)=>a+margins[i][t],0))].join();
+    if(first.has(k))seed.push([J,first.get(k)]);else first.set(k,J);
+  }
+}
+const actions=G.slice(0,40).map(action);
+function select(p,shift){
+  const pairs=seed.slice(shift).concat(seed.slice(0,shift));
+  const basis=[], rows=[], cols=[];
+  for(const g of actions)for(const [S,T] of pairs){
+    const v=Array(273).fill(0);
+    for(const i of S)v[g[i]]=1;
+    for(const i of T)v[g[i]]=-1;
+    const w=v.map(x=>mod(x,p));
+    for(let k=0;k<273;k++)if(w[k]){
+      if(basis[k]){
+        const b=w[k];
+        for(let j=k;j<273;j++)w[j]=mod(w[j]-b*basis[k][j],p);
+      }else{
+        const q=inverse(w[k],p);
+        basis[k]=w.map(x=>x*q%p);rows.push(v);cols.push(k);break;
+      }
+    }
+    if(rows.length===233)return rows.map(v=>cols.map(j=>BigInt(v[j])));
+  }
+  throw Error("too few pivots");
+}
+function absdet(A){
+  let den=1n;
+  for(let i=0;i<A.length-1;i++){
+    // Selected rows and pivot columns in their discovery order.
+    const v=A[i][i];check(v!==0n);
+    for(let j=i+1;j<A.length;j++)for(let k=i+1;k<A.length;k++)
+      A[j][k]=(v*A[j][k]-A[j][i]*A[i][k])/den;
+    den=v;
+  }
+  const z=A.at(-1).at(-1);
+  return z<0n?-z:z;
+}
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+let h=0n;
+for(const [p,shift] of [[2,0],[3,7],[7,26],[13,35],[79,9]]){
+  h=gcd(h,absdet(select(p,shift)));
+}
+check(h===1n);
+console.log(rank,R.length,cert.length,seed.length,233,Number(h));
+```
+
+The output is `39 27 9 44 233 1`: rational margin rank, mod-two augmented rank, number of verified lifts, number of seed differences, minor size and final gcd.
