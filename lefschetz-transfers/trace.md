@@ -1,5 +1,7 @@
 # 怎样用有限数据判定全纯二形式的迹
 
+*研究手稿。下述范数界、有限判据及提升检验是本文推导，尚未经同行审阅。所附文献用于核对证明中采用的已有结果。*
+
 设 $X/k$ 是光滑射影几何整三维簇，$k\subset\mathbb C$，$h^{2,0}(X)=1$。设 $i:S\hookrightarrow X$ 是光滑超平面截面，$h=[S]$，$\nu=\int_Xh^3$。给定一个几何对应
 
 $$
@@ -9,7 +11,7 @@ A=p_*q^*i^*,\qquad
 A\omega=a\omega,\quad 0\ne\omega\in H^{2,0}(X).
 $$
 
-这里先在特征零消解不定点，使 $Y$ 光滑射影，$p$ 支配且泛有限，$q$ 支配。$p_*$ 在全纯形式上等于函数域的迹，可在有限 étale 开集上核对。我们要判定 $a\ne0$。以下用到两个可从交数读出的正整数
+假设 $p$ 支配且泛有限，$q$ 支配。先在特征零消解不定点，使 $Y$ 光滑射影，两映射均为态射。$p_*$ 在全纯形式上等于函数域的迹，可在有限 étale 开集上核对。我们要判定 $a\ne0$。以下用到两个可从交数读出的正整数
 
 $$
 d=\deg p,\qquad e=\int_Y p^*h\,q^*[\mathrm{pt}_S].
@@ -38,7 +40,7 @@ T&=L_{\mathbb Q}^{\perp_{Q_h}}\subset B_{\mathbb Q} .
 \end{aligned}
 $$
 
-由指数正合列和 Lefschetz $(1,1)$ 定理，$L$ 是饱和子格。由硬 Lefschetz 与 Hodge–Riemann 双线性关系，$Q_h$ 在 $L_{\mathbb Q}$ 上非退化，$B_{\mathbb Q}=L_{\mathbb Q}\oplus T$。特别有 $M_{\mathbb Q}\simeq T$。下文不使用 $M\simeq T\cap B$ 这样的整分裂。
+由指数正合列和 Lefschetz $(1,1)$ 定理，$L$ 是饱和子格。由硬 Lefschetz 与 Hodge–Riemann 双线性关系，$Q_h$ 在 $L_{\mathbb Q}$ 上非退化，$B_{\mathbb Q}=L_{\mathbb Q}\oplus T$。特别有 $M_{\mathbb Q}\simeq T$。一般不能把 $T\cap B\to M$ 当作整格同构。
 
 **引理 1.** $T$ 中的类与 $X$ 上每条代数曲线的类配对为零。$A$ 保持 $L$ 和 $T$。在 $T$ 上，$A$ 或为零，或可逆。后一种情形等价于 $a\ne0$。
 
@@ -135,6 +137,19 @@ $$
 
 如在 $M/\ell^n M$ 上作用为零，则矩阵每项均可被 $\ell^n$ 整除，从而 $\ell^{nr}\mid\det(A|_M)$，矛盾。反向由引理 1 立即得到。$\square$
 
+这是一条关于有限系数上同调的判据。仅给出抽象 profinite 群某个预先固定的有限商，通常没有同时给出非分歧子群、可除部分及转移后的类在绝对上同调中是否非零。特别地，在一个有限商的二次群上同调里非零的类，膨胀到绝对 Galois 群后可能消失。第 4 节的有限检验使用代数模型和候选循环的方程。
+
+**若已知分解群的全部次数。** 对 $p^*S$ 中支配 $S$ 的各分量 $w$，记重数 $e_w$，沿 $p$ 和 $q$ 到 $S$ 的次数为 $f_w,d_w$，后一映射不支配时令 $d_w=0$。由限制到 $S$ 的精细相交公式，$i^*A$ 是各分量上的拉回、推出之和，系数为 $e_w$。$i^*$ 在 $T$ 上为等距嵌入，因其像在曲面的超越部分，且交叉配对恰给出 $Q_h$。在各分量的曲面消解上重做逐型的 Cauchy–Schwarz，得到
+
+$$
+\|A|_T\|_{\mathrm{op}}\le\sum_w e_w\sqrt{f_wd_w}
+\le\sqrt{d\sum_w e_wd_w}\le\sqrt{de}.
+$$
+
+最后一步允许 $p^*S$ 中还有沿 $p$ 不支配 $S$、沿 $q$ 却支配 $S$ 的分量。这些分量对 $i^*A|_T$ 的贡献为零，但可能增大 $e$。因此，掌握局部次数时可以把 (3) 的阈值换成第一项上界。
+
+**去掉一维假设的代价。** 若暂时允许 $h^{2,0}$ 任意，式 (2) 的证明仍有效。式 (3) 也有一个较弱版本，只须 $\ell^n>\Delta_h de$，其中 $\Delta_h=|\det Q_h|$ 在 $B$ 的整基下计算。事实上 $A$ 在 $T$ 上消失仍等价于它在 $H^{2,0}$ 上消失，但非零时可能有核。取 $Q_h$ 的伴随 $A^\dagger$。它保持 Hodge 型、除子空间与 $T$，在 $T$ 上也是正定 Hodge 度量的伴随。由整矩阵的伴随矩阵公式，$\Delta_h A^\dagger$ 保持 $B$，故也保持 $L$ 并作用于 $M$。若 $A$ 在 $M/\ell^n M$ 上消失，则 $(\Delta_h/\ell^n)A^\dagger A$ 在 $M$ 上整，在 $T$ 上半正且范数小于 $1$。若它非零，全部非零特征值的乘积既为正整数又小于 $1$，矛盾。此论证不要求伴随算子由代数对应实现。以下仍设 $h^{2,0}=1$。
+
 ### 2.2 等号与核叶层
 
 若 $\ell^n=\sqrt{de}$，$a\ne0$ 且这一层作用为零，则行列式上界取等号，所有奇异值都等于 $\sqrt{de}$，故 $|a|=\sqrt{de}$。对全纯二形式直接计算
@@ -144,7 +159,7 @@ $$
 =\left(e-\frac{|a|^2}{d}\right)\|\omega\|_h^2 .
 $$
 
-$u$ 可用拉回的半正 Kähler 形式表示，且在 $p$ 为局部同构的稠密开集上正定。全纯二形式的这个半范数为零蕴含该形式恒为零。于是 $q$ 的一般纤维经 $p$ 映出的曲线族覆盖 $X$，并在一般点切于 $\ker\omega$。
+$u$ 可用 Kähler 形式的半正拉回表示，且在 $p$ 为局部同构的稠密开集上正定。全纯二形式的这个半范数为零蕴含该形式恒为零。于是 $q$ 的一般纤维经 $p$ 映出的曲线族覆盖 $X$，并在一般点切于 $\ker\omega$。
 
 反过来，若有这样的覆盖曲线族，先在参数空间中取一般二维截面，使总族仍支配 $X$，再消解并作 Stein 分解，得到 $u_0:U\to X$ 泛有限、$\pi:U\to B_0$ 一般纤维为光滑几何连通射影曲线。缩小曲面 $B_0$ 后，$u_0^*\omega$ 与每个垂直切向量收缩均为零，故它是 $\pi^*\Omega^2_{B_0}$ 的截面。因 $\pi_*\mathcal O_U=\mathcal O_{B_0}$，可写为 $\pi^*\eta$，其中 $\eta$ 是非零有理二形式。充足性保证 $u_0^{-1}S$ 有支配 $B_0$ 的分量 $D_0$。其上 $\pi^*\eta$ 非零，迫使 $u_0|_{D_0}$ 支配 $S$。取 $U\times_{B_0}D_0$ 的支配分量并消解，两投影给出 $p,q$，且
 
@@ -152,7 +167,36 @@ $$
 q^*i^*\omega=p^*\omega,\qquad a=d=e.
 $$
 
-因此，能取到 $|a|=\sqrt{de}$ 的对应，恰与核方向有覆盖代数曲线族相联系。此处只刻画最大绝对值的情形。
+因此，存在取到 $|a|=\sqrt{de}$ 的对应，当且仅当核方向有覆盖代数曲线族。此处只刻画最大绝对值的情形。
+
+### 2.3 同一开子群上，一个有限商能分辨多大的对应
+
+固定 $X,S,k,\ell,n$。记 $K=k(X)$，$F=k(S)$。存在一个可在选定候选之前固定的连续有限商 $\chi_n:G_F\twoheadrightarrow Q_n$，具有下列性质。设同一个开子群 $H=G_{k(Y)}\subset G_K$ 上的两个几何来源同态 $\varphi_j:H\to G_F$ 在 $G_k$ 上相容，给出作用 $A_j$、标量 $a_j$ 与次数 $d,e_j$。则
+
+$$
+\chi_n\varphi_1=\chi_n\varphi_2
+\quad\Longrightarrow\quad
+A_1\equiv A_2\pmod{\ell^n}\ \text{于 }M.
+$$
+
+在此前提下，
+
+$$
+\begin{aligned}
+a_1\ne a_2 &\ \Longrightarrow\ 
+  \ell^n\le\sqrt{de_1}+\sqrt{de_2},\\
+a_1=0,\ a_2\ne0 &\ \Longrightarrow\ 
+  \ell^{2n}\le de_2 .
+\end{aligned}
+$$
+
+**证明。** 取有限群 $D_\ell(X)[\ell^n]$ 的一组生成元。将它们限制到 $\bar k(S)$，用 Kummer 同构写成 $H^2(G_{\bar k(S)},\mu_{\ell^n})$ 的类。每个类选一个连续二余循环。因系数有限、定义域紧，每个余循环都经几何群某有限商的两个变量分解。几何群闭嵌入 $G_F$，故存在开正规子群 $U_n\triangleleft G_F$，其与几何群的交包含于这些有限商所有核的交。取 $Q_n=G_F/U_n$。
+
+在 $H\cap G_{\bar k(X)}$ 上，两个拉回的余循环逐项相同。若有额外常数，对其他几何分支作同一共轭变换，因 $U_n$ 正规，同余仍成立。对同一源作几何转移并相加，由 (1) 得所需同余。在 $A_1-A_2$ 上应用引理 1 和行列式论证，利用范数的三角不等式得到第一界。若 $a_1=0$，则 $A_1|_T=0$，故只需第二个算子的上界。$\square$
+
+所以对于指定的 $de_j$ 上界，预先固定一个合适的有限商，就能阻止同一 $H$ 上出现模该商相同却一零一非零的配对。这里仍须知道上同调类及开子群上的转移。命题没有把非零性化为读取抽象有限群的阶，也没有声称对不同 $H$ 的两个映射可以直接比较。
+
+**可进一步只保留一列兼容的类。** 在 $M$ 中固定非零本原向量 $v_0$。令 $R$ 为保持 $M$ 的有理 Hodge 自同态所成的环。由引理 1 对 $M_{\mathbb Q}\simeq T$ 的证明，任一非零元在有理数上可逆。故求值映射 $R\to M,\ u\mapsto u(v_0)$ 是有限秩自由阿贝尔群之间的单射。令 $b$ 为余核中各有限阶元素的阶的最小公倍数，无挠时取 $b=1$。由 Smith 标准形，对任意 $\ell$，只要在 $M/\ell^{n+v_\ell(b)}M$ 中知道 $A(v_0)$，就能唯一确定 $A$ 在 $R/\ell^nR$ 中的像。因此上面的构造也可只用这一个较高层的几何 Brauer 类。除有限多个素数外，无须增加层数。求出 $R$ 本身可能很难，故这项简化主要说明理论上所需类的数量。
 
 ## 3. 选择一个能检出泛纤维非零作用的好点
 
@@ -187,7 +231,7 @@ $$
 
 两个端点的维数均为一，因为 $h^{2,0}=h^{0,2}=1$。比较在这里用的是局部域 $E$ 上的光滑真簇，无需 $w$ 处好约化。不能把任意子域 $k\subset\mathbb C$ 直接当作这样的局部域。
 
-在 $\mathbb C_\ell(t)$ 型分量上以 $z^t$ 作用，得到余特征 $\mu$。下面说明 $\mu$ 落在 $G_{\mathbb C_\ell}$ 内。由 [Chevalley 的线稳定子定理，Milne《Algebraic Groups》定理 4.27 及命题 4.14](https://www.jmilne.org/math/Books/iAG2017.pdf#page=106)，$G$ 是 $\mathrm{GL}(V)$ 某个有理表示中一条直线的稳定子。特征零下 $\mathrm{GL}(V)$ 的有理表示完全可约，可把这个表示嵌入 $V,V^\vee$ 的有限个混合张量幂的直和。这里未对 $G$ 假设完全可约性。
+在 $\mathbb C_\ell(t)$ 型分量上以 $z^t$ 作用，得到余特征 $\mu$。下面说明 $\mu$ 落在 $G_{\mathbb C_\ell}$ 内。由 [Chevalley 的线稳定子定理，Milne《Algebraic Groups》定理 4.27 及 4.14](https://www.jmilne.org/math/Books/iAG2017.pdf#page=106)，$G$ 是 $\mathrm{GL}(V)$ 某个有理表示中一条直线的稳定子。特征零下 $\mathrm{GL}(V)$ 的有理表示完全可约，可把这个表示嵌入 $V,V^\vee$ 的有限个混合张量幂的直和。这里未对 $G$ 假设完全可约性。
 
 那条直线扩标量后是 $G_E$ 稳定的半线性直线。若它在两个异权的一维坐标上投影均非零，就会得到 $\mathbb C_\ell(t)\simeq\mathbb C_\ell(t')$，$t\ne t'$，与 [Tate，《p-Divisible Groups》，§3 定理 2](https://www.math.purdue.edu/~tongliu/teaching/598/p-divisible.pdf) 矛盾。因此该线只落在一个权上，必被 $\mu$ 保持。这就证明了所需包含关系。
 
@@ -197,7 +241,7 @@ $$
 m_0=\operatorname{lcm}\{r\ge1:\varphi(r)\le b_2^2\},
 $$
 
-其中 $\varphi$ 为 Euler 函数。条件「$g^{m_0}$ 至少有一个单重且异于 $1$ 的特征值」在 $G$ 上是 Zariski 开条件。具体地，把特征多项式的根有序排列，坏集由有限个闭条件组成，即每个根要么为 $1$，要么等于某个其他位置的根。有序根到系数空间是有限态射，坏集的像闭。这个开集非空，因为 $\mu(z)$ 的特征值为 $z,1,\ldots,1,z^{-1}$，取 $z$ 非单位根即可。
+其中 $\varphi$ 为 Euler 函数。由素因子分解可得 $\varphi(r)^2\ge r/2$，所以该最小公倍数只涉及有限多个整数。条件「$g^{m_0}$ 至少有一个单重且异于 $1$ 的特征值」在 $G$ 上是 Zariski 开条件。具体地，把特征多项式的根有序排列，坏集由有限个闭条件组成，即每个根要么为 $1$，要么等于某个其他位置的根。有序根到系数空间是有限态射，坏集的像闭。这个开集非空，因为 $\mu(z)$ 的特征值为 $z,1,\ldots,1,z^{-1}$，取 $z$ 非单位根即可。
 
 Galois 像 Zariski 稠密，故与该开集相交。其原像是非空、共轭稳定的 profinite 开集，包含某个有限商中一个共轭类的完整原像。由 [Chebotarev 密度定理，Milne《Class Field Theory》定理 3.23](https://jmilne.org/math/CourseNotes/CFT.pdf#page=173)，可取避开所有已排除素位及 $\ell$ 的几何 Frobenius 落在其中。
 
@@ -254,7 +298,7 @@ N_j=\sum_{r=0}^6(-1)^r\operatorname{Tr}\big((F^*)^j A_v\mid H^r\big).
 \tag{7}
 $$
 
-可直接把 $W_v$ 的类拆成张量再沿 $(\mathrm{id},F^j)$ 拉回核对。等价地，在对角线上取 $\Gamma_{F^j}^{\,t}\circ W_v$ 的迹。故 (7) 左边用正向图。关于以 Frobenius 多项式分离上同调次数的方法，见 [Katz–Messing，定理 2(1)，第 76–77 页](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=83)。
+为核对符号，把 $W_v$ 的类拆成 $u\otimes z$，其中 $u$ 次数为 $6-r$，$z$ 次数为 $r$，略去扭转。该项给出的算子是 $x\mapsto(\int_X x\,u)z$。其在 (7) 右边的贡献为 $(-1)^r\int_X (F^*)^jz\,u=\int_X u\,(F^*)^jz$，正是沿正向图的拉回积分。关于以 Frobenius 多项式分离上同调次数的方法，见 [Katz–Messing，定理 2(1)，第 76–77 页](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=83)。
 
 取一个 $E_\lambda\hookrightarrow\overline{\mathbb Q}_\ell$。多项式
 
@@ -268,13 +312,13 @@ $$
 
 循环类与特化相容，故该标量是泛纤维 $A_Z|_T$ 的特征值。引理 1 给出 (5)。这里并未把 $\Theta_v(Z_v)$ 与指定复嵌入下的 $a$ 直接等同。由于 $A_Z$ 保持满格 $T\cap B$，特征值为代数整数。若 $Z$ 来自 $p,q$，由 (2) 它的每个复共轭的绝对值均至多 $\sqrt{de}$。非零代数整数的所有复共轭不可能都小于 $1$，否则其绝对范数是介于 $0$ 与 $1$ 之间的整数。应用于 $\Theta_v(Z_v)/\ell^n$ 即得 (6)。$\square$
 
-**共轭性与下降。** 还可以精确说明 $\Theta_v(Z_v)$ 和 $a$ 的关系。对每个 $g\in\mathbb Q[T]$，$g(A_Z)$ 保持 $T$，在全纯线上按 $g(a)$ 作用。由引理 1 的同一证明，
+**共轭性与下降。** 还可以精确说明 $\Theta_v(Z_v)$ 和 $a$ 的关系。对每个 $g\in\mathbb Q[t]$，$g(A_Z)$ 保持 $T$，在全纯线上按 $g(a)$ 作用。由引理 1 的同一证明，
 
 $$
 g(a)=0\quad\Longleftrightarrow\quad g(A_Z|_T)=0.
 $$
 
-故 $A_Z|_T$ 的最小多项式恰为 $a$ 在 $\mathbb Q$ 上的不可约最小多项式，$\Theta_v(Z_v)$ 与 $a$ 代数共轭。其次数整除 $\dim T$。特别地，若 $p,q$ 定义在 $k$ 上，函数域迹在 $k$ 上的一维全纯形式空间作用，所以 $a\in k\cap\overline{\mathbb Q}$。当 $k\cap\overline{\mathbb Q}=\mathbb Q$ 时，$a\in\mathbb Z$ 且 $A|_M=a\,\mathrm{id}$。此时在式 (3) 中只需取任意一个**精确阶**为 $\ell^n$ 的可除 Brauer 类作检验。
+故 $A_Z|_T$ 的最小多项式恰为 $a$ 在 $\mathbb Q$ 上的不可约最小多项式，$\Theta_v(Z_v)$ 与 $a$ 代数共轭。其次数整除 $\dim T$。特别地，若 $p,q$ 定义在 $k$ 上，函数域迹给出 $H^0(X,\Omega^2_{X/k})$ 上的 $k$-线性自同态，所以 $a\in k\cap\overline{\mathbb Q}$。当 $k\cap\overline{\mathbb Q}=\mathbb Q$ 时，$a\in\mathbb Z$ 且 $A|_M=a\,\mathrm{id}$。此时在式 (3) 中只需取任意一个**精确阶**为 $\ell^n$ 的可除 Brauer 类作检验。
 
 还有一个对提升有用的必要条件。若特殊循环的检验值来自同一个特征零几何对应，则 $\mathbb Q(\Theta_v)$ 必能嵌入每一个可用好点 $v'$ 的 $\mathbb Q(\lambda_{v'})$。这是因为这个对应也可在 $v'$ 处特化，所得检验值与原来的检验值都与 $a$ 共轭。第 6.2 节给出该条件失败的实例。
 
