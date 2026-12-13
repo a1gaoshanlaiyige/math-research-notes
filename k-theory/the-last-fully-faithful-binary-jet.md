@@ -69,7 +69,7 @@ h\in S\quad\Longleftrightarrow\quad w(t)\le j .
                                                                \tag{3}
 ```
 
-Indeed, using $j+b$ summands $d-2^i$ requires writing $t+bd$ as $j+b$ powers of two no greater than $d/2$, with $b\ge0$. The minimum number of such powers is $w(t)+2b$, by ordinary carrying up to the imposed ceiling. Every count from this minimum up to the integer being represented occurs, by splitting. Thus the inequality is necessary, and if it holds one takes $b=0$ when $t\ge j$. For $t<j$, take $b=1$: then $w(t)+2\le j+1$.
+Indeed, using $j+b$ summands $d-2^i$ requires writing $t+bd$ as $j+b$ powers of two no greater than $d/2$, with $b\ge0$. The minimum number of such powers is $w(t)+2b$, by ordinary carrying up to the imposed ceiling. Hence $w(t)+2b\le j+b$, so $w(t)\le j$. Conversely, if $w(t)\le j$, take $b=j-w(t)$. The binary expansion of $t$ together with $2b$ copies of $d/2$ gives the required sum $t+bd$ with exactly $w(t)+2b=j+b$ powers.
 
 For $h>D$, subtracting $2^i,\ i<n$, adds $2^i$ to $t$, possibly with a carry beyond $n$ bits. That carry lowers both the new $j$ and the computed digit count by one. Before discarding it the least digit count is $w(t)+1-\ell(t)$, by choosing the bottom of a longest run. Subtracting larger powers cannot help if all the smaller ones fail: such powers are multiples of $d$, which itself belongs to $S$, and for $h>D$ condition (3) already implies $w(t)+1-\ell(t)\le j$, including $t=0$. Therefore
 
