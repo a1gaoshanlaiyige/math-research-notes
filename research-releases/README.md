@@ -33,5 +33,8 @@
 | [Pratt 树：扩大最重路径尾窗](../number-theory/sifting-a-whole-word-before-the-first-large-multiplier.md) | 单侧尾窗扩至平方根尺度，带对数损失。 | 双内审；未外审、未形式化 |
 | [最低桶负载的定制电路](../combinatorics/how-many-keys-in-every-bin.md) | 最坏键表的门数与达标概率关联；非统一算法。 | 三人内审；未外审、未形式化 |
 | [完美散列与最高桶负载的定制电路](../combinatorics/circuits-for-perfect-and-bounded-load-hashing.md) | 给出定制电路的最坏门数估计；一项零门阈值仍开放。 | 三人内审；未外审、未形式化 |
+| [Pratt 证书全树串行工作量的远上尾](../number-theory/a-large-deviation-for-the-full-work-of-a-pratt-certificate.md) | 四种抽样下给出远上尾与高阶矩上界；不是分解用时。 | 双内审；未外审、未形式化 |
+| [双端桶负载与局部独立电路](../combinatorics/an-interval-for-every-load-and-a-circuit-for-local-independence.md) | 同时限制桶负载上限和下限，线性门数阈值仍未定。 | 三人内审；未外审、未形式化 |
+| [Pratt 证书的去重收益集中在哪里](../number-theory/where-repeated-work-ends-in-a-pratt-certificate.md) | 确定和逼近按素数名去重的节省；未定主常数。 | 双内审；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
