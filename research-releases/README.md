@@ -21,5 +21,6 @@
 | [固定读数的周期上界](../logic/faces-of-a-projected-monoid-and-shared-exponent-periods.md) | 投影幺半群与指数谱共用周期 | 全文内部独审；非形式化 |
 | [固定读数的周期下界](../logic/a-sparse-family-of-moduli-and-the-cost-of-pure-powers.md) | 稀疏模数构造，补齐固定数量级 | 全文内部独审；非形式化 |
 | [Pratt 树的加权跨度](../number-theory/the-weighted-span-of-a-pratt-tree.md) | 充分并行模型中的加权关键路径与固定矩 | 双内审；不等同分解时间或总工作 |
+| [纯幂测试可选多少条乘法斜率](../logic/how-many-slopes-can-power-tests-select.md) | 固定底正合取中的资源界与构造 | 三人内审；网络有限复算，非完整 Lean |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
