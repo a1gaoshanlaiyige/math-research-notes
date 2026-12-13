@@ -17,5 +17,9 @@
 | [一次取值的指数谱](../logic/the-exponents-of-a-single-valuation.md) | 固定句的指数成员、谱非空与首周期计数 | Lean 核算术与双射；复杂度结论是纸面证明 |
 | [遗传素数集的对数窗筛法](../number-theory/dyadic-log-windows-for-hereditary-prime-sets.md) | Pratt 高度与 Carmichael 迭代的逆坐标双指数左尾 | 双人内审；不确定显式中心或正常阶 |
 | [遗传素数集的全尺度一致幂次界](../number-theory/a-uniform-exponent-for-every-hereditary-prime-set.md) | 相对自身欧拉积的统一节约，不限对数壳链长 | 双人内审；依已归档的对数窗稿，不是高度正常阶 |
+| [两个取值关系共用一个幂](../logic/two-valuations-and-one-shared-power.md) | 固定底指数谱的双指数周期 | Lean 核具体算术构造；增长率分析是纸面证明 |
+| [固定读数的周期上界](../logic/faces-of-a-projected-monoid-and-shared-exponent-periods.md) | 投影幺半群与指数谱共用周期 | 全文内部独审；非形式化 |
+| [固定读数的周期下界](../logic/a-sparse-family-of-moduli-and-the-cost-of-pure-powers.md) | 稀疏模数构造，补齐固定数量级 | 全文内部独审；非形式化 |
+| [Pratt 树的加权跨度](../number-theory/the-weighted-span-of-a-pratt-tree.md) | 充分并行模型中的加权关键路径与固定矩 | 双内审；不等同分解时间或总工作 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
