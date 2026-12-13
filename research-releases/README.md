@@ -24,5 +24,8 @@
 | [纯幂测试可选多少条乘法斜率](../logic/how-many-slopes-can-power-tests-select.md) | 固定底正合取中的资源界与构造 | 三人内审；网络有限复算，非完整 Lean |
 | [指定素数何时进入 Pratt 图](../number-theory/when-a-named-prime-enters-a-pratt-graph.md) | 跨四类抽样的命中概率与同一例外集 | 双内审；不确定精确临界窗 |
 | [排列码的连续斜率表](../logic/a-consecutive-table-from-a-permutation-code.md) | 随测试次数增长的斜率与指数周期下界 | 三份逐段内审；纸面证明，阶乘级差距仍在 |
+| [几乎所有起点的素数链](../number-theory/prime-chains-from-almost-every-starting-prime.md) | 在同一密度一起点集对全部倍率控制链数 | 双人内审；不解决每个起点的猜想 |
+| [Pratt 树的串行成本与去重收益](../number-theory/serial-work-and-the-savings-from-merging-a-pratt-tree.md) | 区分总工作、关键路径及去重节省 | 双人内审；模型计费不是分解耗时 |
+| [排列码产生独立开关](../logic/independent-switches-from-a-permutation.md) | 固定底正合取的多位读取及唯一扩展 | 三人内审；纸面且仍有阶乘差距 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
