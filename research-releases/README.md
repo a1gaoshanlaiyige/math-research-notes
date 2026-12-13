@@ -7,5 +7,8 @@
 | [二元 jet](../k-theory/binary-jets/README.md) | 计数 v2、误收位置、真峰 v2、四位结构与精确搜索 | 纸面证明经内部独立审读，附复算；无 Lean 或外审 |
 | [BCK 八位擦除](../combinatorics/bck-erasure-lean/README.md) | G31（保留 G40） | Lean 4.26.0 空目录独立复跑；11–30 未解决 |
 | [PA／Goodstein](../logic/pa-goodstein/README.md) | v0.21–v0.23，保留 v0.10 | v0.21 的二进制算法过 Lean；v0.22–23 是纸面证明与 Python |
+| [105 阶圆分：次数 13](../cyclotomic/formalization/degree-13-105/README.md) | 整数张量与真实圆分整数格，两版均保留 | Lean 4.26.0；不证明最小次数 |
+| [Pratt：沿最大子素数往下筛](../number-theory/pratt-largest-child/README.md) | n304，冻结正文和中文导读 | 双人内审，不是正常阶 |
+| [参数 Büchi 空间分层](../logic/buchi-spectrum/v0.25/README.md) | v0.25，正文和可直接浏览的源码 | 纸面定理，有限测试独立复跑 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。

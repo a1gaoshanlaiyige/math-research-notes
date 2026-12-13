@@ -1,0 +1,18 @@
+{"blocks": [12, 397], "charged": 1, "negative": 1, "nodes": 1738, "opposite": 0, "positive": 0, "r": 2, "unshared_matrix": 3321}
+{"blocks": [8, 112], "charged": 0, "negative": 0, "nodes": 519, "opposite": 1, "positive": 1, "r": 2, "unshared_matrix": 1320}
+{"blocks": [15, 561, 98], "charged": 2, "negative": 0, "nodes": 2887, "opposite": 0, "positive": 2, "r": 3, "unshared_matrix": 5651}
+{"blocks": [15, 561, 98, 2], "charged": 0, "negative": 0, "nodes": 2896, "opposite": 1, "positive": 1, "r": 4, "unshared_matrix": 5670}
+windows: first-only, last-only, both, empty, overlap and conflict OK
+binary pair words: 4369 accepted: 3805
+nondeterministic instances: 3500 accepted: 922
+positive D: tested B=2..257; even binary weight: 128
+prefix conversions to one opposite atom: 15
+shared selector: 12288 tuples OK
+test table: r=2 m=1 c=1 B=5 cells=8 columns=8 changes=bad-marker,bad-tracks,endpoints-0,step-0,bad-tracks
+test table: r=2 m=2 c=2 B=4 cells=36 columns=36 changes=bad-marker,bad-tracks,endpoints-0,step-0,bad-tracks
+test table: r=2 m=3 c=1 B=3 cells=16 columns=16 changes=bad-marker,bad-tracks,endpoints-0,step-0,bad-tracks
+test table: r=3 m=1 c=1 B=3 cells=8 columns=16 changes=bad-marker,bad-tracks,endpoints-0,step-1,bad-tracks
+test table: r=3 m=1 c=2 B=3 cells=32 columns=128 changes=bad-marker,bad-tracks,endpoints-0,step-1,bad-tracks
+test table: r=4 m=1 c=1 B=3 cells=32 columns=256 changes=bad-marker,bad-tracks,endpoints-0,step-1,step-2,bad-tracks
+compiled probes: {"challenge_nodes": 94383, "compiled": 39, "exported_assignments": 866, "matrix_tests": 83958, "rejected_syntax": 5, "remainder_tuples": 83958, "tables": 339}
+OK: all selected tests passed
