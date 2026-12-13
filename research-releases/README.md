@@ -27,5 +27,7 @@
 | [几乎所有起点的素数链](../number-theory/prime-chains-from-almost-every-starting-prime.md) | 在同一密度一起点集对全部倍率控制链数 | 双人内审；不解决每个起点的猜想 |
 | [Pratt 树的串行成本与去重收益](../number-theory/serial-work-and-the-savings-from-merging-a-pratt-tree.md) | 区分总工作、关键路径及去重节省 | 双人内审；模型计费不是分解耗时 |
 | [排列码产生独立开关](../logic/independent-switches-from-a-permutation.md) | 固定底正合取的多位读取及唯一扩展 | 三人内审；纸面且仍有阶乘差距 |
+| [取值合取式有限列的位长](../logic/when-valuation-witnesses-are-finite.md) | 紧量级界及合数底依赖 | 三份内部审读；纸面证明 |
+| [Pratt 加权跨度的增长窗上界](../number-theory/a-growing-window-for-the-weighted-span-of-a-pratt-tree.md) | 上尾和增长阶矩界，不假分布猜想 | 双人内审；非精确双侧或实际分解时间 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。

@@ -61,3 +61,5 @@ dc56b8415e47f6c0e6b43a85c3a09c7d0203a86d26c8f869c05fcd26c1208327  logic/independ
 74f2fd3b20a023edb6a3350e10dc1988e45fccf40f47c878a019b018ad8f00b8  combinatorics/bck-erasure-lean/all/README.md
 3bb8ad326fb3f16a562f7bf65e3c3d10446c9546615b564a393f45398f360e8f  combinatorics/bck-erasure-lean/all/verify.py
 3463931a8708584df771ffa1085526fd50bbe54bee6d7c4d43b0b9599c4ca024  combinatorics/bck-erasure-lean/all/PrivateAll.lean
+df03f82c0113875b043e074f457ef55714eaa2acf736d2c72ff3860a07d7b9dd  logic/when-valuation-witnesses-are-finite.md
+ff2d3d0bc4b4938bcc48adac1c5322235b9dde390551ebe817f6f1006d598598  number-theory/a-growing-window-for-the-weighted-span-of-a-pratt-tree.md
