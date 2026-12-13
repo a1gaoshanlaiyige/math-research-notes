@@ -40,3 +40,6 @@ dcb55439b485d211e6a638b055855c96de581edd01e87e52f5117679fcdc7427  logic/buchi-sp
 d11b888fcbce69ede0a80fec43395e3fb5c9d7232d09f106f818a4a98a2929d1  logic/buchi-spectrum/v0.25/source/tests.sh
 5b13cb477424a510b04d242539d2ed72c3ddf0885fa08ef57c4f2e08ed0a4db8  logic/buchi-spectrum/v0.25/source/tiles.json
 7cb62a8a674a4a66c7ed7a1bf98a4da6e69b33105f397c9965fb1c6b5edf3085  logic/buchi-spectrum/v0.25/source/windows.py
+d296b213e90c3ef238f4986b202b4722053171539b286a9ebd0119f19d0cc167  cyclotomic/signed-210-degree-thirteen.md
+5c2acfff0d69c4c7f82669baab4b2463126ea75b838a7e492daeefd461a890ab  probability/analyticity-through-the-critical-fredholm-pfaffian.md
+9b38a31e589d0543b1175721f9efd4e925908b7788826cd4cc30fda3b83c33f9  logic/one-valuation-and-a-product-table.md

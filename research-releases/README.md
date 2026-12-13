@@ -1,6 +1,6 @@
 # 可复算研究归档
 
-本目录索引本次归档的三个系列。原研究稿与旧版本保留在原位。
+这里索引近期归档的论文、可浏览源码和复算入口。原研究稿与旧版本保留在原位。
 
 | 系列 | 当前可复算版本 | 核验范围 |
 |---|---|---|
@@ -10,5 +10,8 @@
 | [105 阶圆分：次数 13](../cyclotomic/formalization/degree-13-105/README.md) | 整数张量与真实圆分整数格，两版均保留 | Lean 4.26.0；不证明最小次数 |
 | [Pratt：沿最大子素数往下筛](../number-theory/pratt-largest-child/README.md) | n304，冻结正文和中文导读 | 双人内审，不是正常阶 |
 | [参数 Büchi 空间分层](../logic/buchi-spectrum/v0.25/README.md) | v0.25，正文和可直接浏览的源码 | 纸面定理，有限测试独立复跑 |
+| [210 阶圆分：次数 13](../cyclotomic/signed-210-degree-thirteen.md) | 有符号圆分的不可分解见证；正文附整数复算 | Lean 主结果已复跑；此条为正文，未判最小次数 |
+| [Fredholm Pfaffian：临界解析性](../probability/analyticity-through-the-critical-fredholm-pfaffian.md) | 指数矩的单侧充要条件、内点根下的解析延拓 | 纸面证明、双人内审；具体适用范围见导读 |
+| [一次取值验证整张乘法表](../logic/one-valuation-and-a-product-table.md) | 正合取变底 Büchi：乘法表、跨底存在与全称 | Lean 只核局部乘法表；跨底归约是纸面证明 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
