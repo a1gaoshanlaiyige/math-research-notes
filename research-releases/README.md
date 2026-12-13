@@ -16,5 +16,6 @@
 | [105 与 210：次数 12](../cyclotomic/two-degree-twelve-witnesses.md) | 两种圆分整数格的不同不可分解见证，及换模型的对照 | 真实整数格 Lean 已过；不声称次数最小 |
 | [一次取值的指数谱](../logic/the-exponents-of-a-single-valuation.md) | 固定句的指数成员、谱非空与首周期计数 | Lean 核算术与双射；复杂度结论是纸面证明 |
 | [遗传素数集的对数窗筛法](../number-theory/dyadic-log-windows-for-hereditary-prime-sets.md) | Pratt 高度与 Carmichael 迭代的逆坐标双指数左尾 | 双人内审；不确定显式中心或正常阶 |
+| [遗传素数集的全尺度一致幂次界](../number-theory/a-uniform-exponent-for-every-hereditary-prime-set.md) | 相对自身欧拉积的统一节约，不限对数壳链长 | 双人内审；依已归档的对数窗稿，不是高度正常阶 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
