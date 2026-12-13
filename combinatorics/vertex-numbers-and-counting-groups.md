@@ -30,7 +30,7 @@ For an abelian group $`G=\mathbb Z^r\oplus T`$ with T finite, let a be its minim
  \le v(G)\le C\left(1+a+\sqrt{\log |T|}\right).                       \tag{2}
 ```
 
-In particular $`c a^{4/5}\le v(\mathbb Z^a)\le C a`$ for $`a\ge1`$, and the same bounds, with upper constant allowed to depend on k, hold for $`(\mathbb Z/k)^a`$ for **every** $`k\ge2`$. This improves the exponent $`3/4`$ in [Frick–Superdock, Theorem 1.1](https://arxiv.org/pdf/2109.11952#page=1) and gives an affirmative answer to their [Question 1.2](https://arxiv.org/pdf/2109.11952#page=2). The conjectured linear lower bound for free abelian groups is not proved here.
+In particular $`c a^{4/5}\le v(\mathbb Z^a)\le C a`$ for $`a\ge1`$, and the same bounds, with upper constant allowed to depend on k, hold for $`(\mathbb Z/k)^a`$ for **every** $`k\ge2`$. This improves the exponent $`3/4`$ in [Frick and Superdock, Theorem 1.1](https://refubium.fu-berlin.de/bitstream/handle/fub188/47261/AMC_3089.pdf?isAllowed=y&sequence=1#page=2) and answers their question about powers of finite cyclic groups affirmatively ([2025 journal version, Question 1.3](https://refubium.fu-berlin.de/bitstream/handle/fub188/47261/AMC_3089.pdf?isAllowed=y&sequence=1#page=2); [arXiv v1, Question 1.2](https://arxiv.org/pdf/2109.11952v1#page=2)). This is distinct from the question of closing the gap for free abelian groups ([journal version, Question 1.2](https://refubium.fu-berlin.de/bitstream/handle/fub188/47261/AMC_3089.pdf?isAllowed=y&sequence=1#page=2)), which remains open here.
 
 **Theorem 2.** Let $`N(n)`$ count isomorphism types of groups with $`v(G)\le n`$. For sufficiently large n,
 
