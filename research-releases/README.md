@@ -29,5 +29,9 @@
 | [排列码产生独立开关](../logic/independent-switches-from-a-permutation.md) | 固定底正合取的多位读取及唯一扩展 | 三人内审；纸面且仍有阶乘差距 |
 | [取值合取式有限列的位长](../logic/when-valuation-witnesses-are-finite.md) | 紧量级界及合数底依赖 | 三份内部审读；纸面证明 |
 | [Pratt 加权跨度的增长窗上界](../number-theory/a-growing-window-for-the-weighted-span-of-a-pratt-tree.md) | 上尾和增长阶矩界，不假分布猜想 | 双人内审；非精确双侧或实际分解时间 |
+| [Pratt 树：统一立方根尾窗](../number-theory/a-common-power-window-for-all-positive-costs.md) | 固定正权重下，最重路径单侧尾与未截矩。 | 双内审；未外审、未形式化 |
+| [Pratt 树：扩大最重路径尾窗](../number-theory/sifting-a-whole-word-before-the-first-large-multiplier.md) | 单侧尾窗扩至平方根尺度，带对数损失。 | 双内审；未外审、未形式化 |
+| [最低桶负载的定制电路](../combinatorics/how-many-keys-in-every-bin.md) | 最坏键表的门数与达标概率关联；非统一算法。 | 三人内审；未外审、未形式化 |
+| [完美散列与最高桶负载的定制电路](../combinatorics/circuits-for-perfect-and-bounded-load-hashing.md) | 给出定制电路的最坏门数估计；一项零门阈值仍开放。 | 三人内审；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。

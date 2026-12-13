@@ -63,3 +63,7 @@ dc56b8415e47f6c0e6b43a85c3a09c7d0203a86d26c8f869c05fcd26c1208327  logic/independ
 3463931a8708584df771ffa1085526fd50bbe54bee6d7c4d43b0b9599c4ca024  combinatorics/bck-erasure-lean/all/PrivateAll.lean
 df03f82c0113875b043e074f457ef55714eaa2acf736d2c72ff3860a07d7b9dd  logic/when-valuation-witnesses-are-finite.md
 ff2d3d0bc4b4938bcc48adac1c5322235b9dde390551ebe817f6f1006d598598  number-theory/a-growing-window-for-the-weighted-span-of-a-pratt-tree.md
+f17e8a0a0ab7c2479381fe99afe7c9fc7f0aa95813b7a4a1ab79a052db5b2120  number-theory/a-common-power-window-for-all-positive-costs.md
+f1ee80e08b5ba9240736cff64955cd4d8481bfe8c3bdb442c42de77a6f3bc2c7  number-theory/sifting-a-whole-word-before-the-first-large-multiplier.md
+a5ee3b2fe5a526bff6521fdfedd743e8f94f9513d430b08fccf989f6c529ddfd  combinatorics/how-many-keys-in-every-bin.md
+ed62a310fa6fe9c17974519eed6a5bde97fe93554e8932895854aedf2cd569fb  combinatorics/circuits-for-perfect-and-bounded-load-hashing.md
