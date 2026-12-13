@@ -57,3 +57,7 @@ bab7444b90711e6cd44f4c57042c4b78b88684c51023b8902dbb892b6933e454  number-theory/
 32f76a2e7d263c184e6a713fa8c36132081bfa8792a70b8f2153bb19d9a5fe3e  number-theory/prime-chains-from-almost-every-starting-prime.md
 c3f257202df9773e7ab67ddc28327b8be270668a85ffc46e1ac15b60f868c64f  number-theory/serial-work-and-the-savings-from-merging-a-pratt-tree.md
 dc56b8415e47f6c0e6b43a85c3a09c7d0203a86d26c8f869c05fcd26c1208327  logic/independent-switches-from-a-permutation.md
+1dcaa921303658e6c5d407de8e7bdf3dd145ba6fa1ade0c002e8a4cba1204e94  combinatorics/bck-erasure-lean/all/SHA256SUMS
+74f2fd3b20a023edb6a3350e10dc1988e45fccf40f47c878a019b018ad8f00b8  combinatorics/bck-erasure-lean/all/README.md
+3bb8ad326fb3f16a562f7bf65e3c3d10446c9546615b564a393f45398f360e8f  combinatorics/bck-erasure-lean/all/verify.py
+3463931a8708584df771ffa1085526fd50bbe54bee6d7c4d43b0b9599c4ca024  combinatorics/bck-erasure-lean/all/PrivateAll.lean
