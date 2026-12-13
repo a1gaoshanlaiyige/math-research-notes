@@ -13,5 +13,8 @@
 | [210 阶圆分：次数 13](../cyclotomic/signed-210-degree-thirteen.md) | 有符号圆分的不可分解见证；正文附整数复算 | Lean 主结果已复跑；此条为正文，未判最小次数 |
 | [Fredholm Pfaffian：临界解析性](../probability/analyticity-through-the-critical-fredholm-pfaffian.md) | 指数矩的单侧充要条件、内点根下的解析延拓 | 纸面证明、双人内审；具体适用范围见导读 |
 | [一次取值验证整张乘法表](../logic/one-valuation-and-a-product-table.md) | 正合取变底 Büchi：乘法表、跨底存在与全称 | Lean 只核局部乘法表；跨底归约是纸面证明 |
+| [105 与 210：次数 12](../cyclotomic/two-degree-twelve-witnesses.md) | 两种圆分整数格的不同不可分解见证，及换模型的对照 | 真实整数格 Lean 已过；不声称次数最小 |
+| [一次取值的指数谱](../logic/the-exponents-of-a-single-valuation.md) | 固定句的指数成员、谱非空与首周期计数 | Lean 核算术与双射；复杂度结论是纸面证明 |
+| [遗传素数集的对数窗筛法](../number-theory/dyadic-log-windows-for-hereditary-prime-sets.md) | Pratt 高度与 Carmichael 迭代的逆坐标双指数左尾 | 双人内审；不确定显式中心或正常阶 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
