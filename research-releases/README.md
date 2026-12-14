@@ -36,5 +36,8 @@
 | [Pratt 证书全树串行工作量的远上尾](../number-theory/a-large-deviation-for-the-full-work-of-a-pratt-certificate.md) | 四种抽样下给出远上尾与高阶矩上界；不是分解用时。 | 双内审；未外审、未形式化 |
 | [双端桶负载与局部独立电路](../combinatorics/an-interval-for-every-load-and-a-circuit-for-local-independence.md) | 同时限制桶负载上限和下限，线性门数阈值仍未定。 | 三人内审；未外审、未形式化 |
 | [Pratt 证书的去重收益集中在哪里](../number-theory/where-repeated-work-ends-in-a-pratt-certificate.md) | 确定和逼近按素数名去重的节省；未定主常数。 | 双内审；未外审、未形式化 |
+| [短标签重名与局部独立散列](../combinatorics/short-labels-temporary-collisions-and-locally-independent-hashing.md) | 改进双端桶负载电路上界，额外项降至 r log log r。 | 三人内审；未外审、未形式化 |
+| [多棵 Pratt 树能看到多少标签分布](../number-theory/how-much-of-a-pratt-label-law-can-one-see.md) | 总变差、不同标签占比与末窗占有；不估显式尾常数。 | 双内审；未外审、未形式化 |
+| [从置换码构造精确独立函数](../combinatorics/linear-and-nonlinear-independence-from-a-permuted-code.md) | 小阶 k 的线性与非线性精确独立，控制每个成员的电路门数。 | 三人内审；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
