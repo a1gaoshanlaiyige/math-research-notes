@@ -102,5 +102,11 @@
 | [决定反馈四次代价的输出方向](../information-theory/which-output-directions-determine-the-fourth-order-feedback-cost.md) | 指定同方差信道族；先取码长极限再缩放。 | 两人内审候选；未外审、未形式化 |
 | [哪些列会发生碰撞](../combinatorics/which-columns-collide.md) | 少查一行可刻画原点过程；多行只给辅助过程等约束。 | 三人内审候选；未外审、未形式化 |
 | [多查一位的稀疏 Walsh 采样](../combinatorics/one-extra-coordinate-in-a-walsh-sampling-set.md) | 事前固定查询；缩小查询数不等于高效解码。 | 三人内审候选；未外审、未形式化 |
+| [少量奇列打破全偶平台](../combinatorics/escaping-the-parity-plateau-by-changing-one-label.md) | 一般表已能超过全偶列终点；未定普适终点。 | 三人内审候选；未外审、未形式化 |
+| [反馈对数收益的五阶尖点](../information-theory/a-fifth-order-cusp-in-the-logarithmic-feedback-gain.md) | 固定信道先取码长极限；特定正解析信道例。 | 两人内审候选；未外审、未形式化 |
+| [稀疏 Walsh 采样的中点跳跃](../combinatorics/the-midpoint-jump-in-sparse-walsh-sampling.md) | 固定 d、查询重量增长；上半档另有修正因子。 | 三人内审候选；未外审、未形式化 |
+| [用随机装包得到紧的 Walsh 查询数](../combinatorics/tight-walsh-sampling-from-randomized-packings.md) | 给定重量窗口内有首项与误差；不含高效解码。 | 三人内审候选；未外审、未形式化 |
+| [Walsh 采样的成对剥叶](../combinatorics/peeling-the-links-of-a-walsh-sampling-set.md) | 多翻一位时扩展 d 的范围，给出相对误差。 | 三人内审候选；未外审、未形式化 |
+| [预定差值下的生日碰撞极限](../combinatorics/birthday-laws-at-prescribed-differences.md) | 只隐一行；对指定目标的补全充要性，不含事后选靶。 | 三人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
