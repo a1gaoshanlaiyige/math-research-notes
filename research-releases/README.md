@@ -227,5 +227,18 @@
 | [两](../dynamical-systems/two-real-nodes-and-the-two-excursion-test-for-an-analytic-billiard.md) | 实 | 节 |
 | [三](../dynamical-systems/three-visits-to-an-unknown-analytic-scatterer.md) | 次 | 访 |
 | [内](../dynamical-systems/what-precision-buys-in-the-longest-stars-of-an-ellipse.md) | 含 | 先 |
+| [任](../dynamical-systems/a-thin-marked-spectrum-for-every-noncircular-ellipse.md) | 意 | 非 |
+| [1](../dynamical-systems/the-critical-order-39-over-40-for-twelve-edges-paired-with-eight-or-twenty-four.md) | 2 |   |
+| [奇](../dynamical-systems/odd-order-rotation-jets-give-high-order-cancellation-between-two-polygon-clocks.md) | 数 | 阶 |
+| [W](../combinatorics/nearby-witnesses-and-the-sublinear-walsh-window.md) | a | l |
+| [取](../information-theory/the-noise-inside-the-cancelled-word.md) | 消 | 稀 |
+| [椭](../information-theory/a-half-line-law-at-the-end-of-the-ellipse.md) | 圆 | 长 |
+| [最](../information-theory/when-the-optimal-testing-error-oscillates.md) | 优 | 检 |
+| [解](../dynamical-systems/almost-invisible-perturbations-of-an-analytic-billiard.md) | 析 | 台 |
+| [稀](../dynamical-systems/moving-the-rotation-number-in-a-sparse-marked-length-test.md) | 疏 | 标 |
+| [稀](../dynamical-systems/at-most-two-local-dynamics-from-sparse-billiard-lengths.md) | 疏 | 标 |
+| [单](../dynamical-systems/three-unknown-obstacles-from-a-single-visit.md) | 访 | 数 |
+| [沿](../dynamical-systems/moving-one-scatterer-on-a-straight-line.md) | 直 | 线 |
+| [有](../dynamical-systems/the-precision-of-finitely-many-visits-to-an-analytic-scatterer.md) | 限 | 多 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
