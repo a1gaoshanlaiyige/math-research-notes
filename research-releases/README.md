@@ -170,5 +170,11 @@
 | [用](../dynamical-systems/two-real-rotation-numbers-single-out-a-noncircular-ellipse.md) | 两 | 个 |
 | [单](../dynamical-systems/a-single-list-and-the-first-interaction-between-excursions.md) | 列 | 标 |
 | [网](../information-theory/a-cubic-offset-inside-the-phase-locking-window.md) | 格 | 锁 |
+| [择](../information-theory/why-a-timed-pulse-can-beat-an-appointed-packet.md) | 时 | 空 |
+| [W](../combinatorics/iterated-folds-for-a-walsh-sum-and-its-zero-set.md) | a | l |
+| [双](../dynamical-systems/near-first-order-stability-from-two-real-billiard-marks.md) | 台 | 球 |
+| [非](../dynamical-systems/one-sparse-sequence-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
+| [半](../information-theory/alternating-strains-at-a-half-integer-grid-resonance.md) | 整 | 数 |
+| [共](../number-theory/a-common-set-of-inputs-for-exact-mahler-types.md) | 同 | 输 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
