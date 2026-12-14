@@ -121,3 +121,10 @@ f8a9d88a682ec884ed717372c288bb07fefbd6f1aa69e592e5fa4a7bade00161  information-th
 285128d89aa9358fcab01f3b657280b69d56432efb12ccf9964d0d43eec4d245  information-theory/when-logarithmic-averaging-erases-the-lattice-and-when-the-limit-jumps.md
 735d7dc087dd33ba8612f5f8e525e5359e06cb77ff06d7c7b39a6817c26eba4a  information-theory/the-width-of-a-jump-in-minimum-success-coding.md
 6562c348db432b3dc86a6bef4e231ff754afd35cc8cb2ec41b4dfa901f600cfb  combinatorics/poisson-faces-and-the-number-of-distinct-truth-columns.md
+eafe6b883b58594695891c5eaea363935e354dc8e22459d2571e32e99020a263  information-theory/the-two-scales-at-a-lattice-jump-in-minimum-success-coding.md
+9f41d9ab36c3b0307b589fbec89c89577ac6d5f3515f6932249110d75d5d4bc5  information-theory/hiding-a-threshold-in-a-brownian-signal.md
+663c80d41f49cba3be3ffbf40a73d2f6eecdf5c9293c8613deb65b860152d623  information-theory/when-variance-feedback-pays-for-a-weak-output-leak.md
+d9261dc2133c1926229f5a92abe90a83309b066f9523debb8eeeeb09ca72dc0c  information-theory/a-middle-input-can-change-the-sixth-order-price-of-feedback.md
+d2f92f94c340d5092c867e5357c38be5aaf5e741e47c16086b404582823e25e3  combinatorics/a-queue-of-shared-wires-for-exponentially-many-outputs.md
+6d8293f73ff2290c150947435bd072f8de451be9b5bf48de89de64899f1ef408  combinatorics/repairing-rare-projections-at-the-last-orders-of-independence.md
+8dde9793b751843fc4a10035d9b354a6db95137aaecb5e9a7e4f0e1ec2c1a316  combinatorics/birthday-collisions-with-almost-all-rows-independent.md

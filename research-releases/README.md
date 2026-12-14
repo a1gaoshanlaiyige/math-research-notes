@@ -87,5 +87,12 @@
 | [对数平均何时消去格相](../information-theory/when-logarithmic-averaging-erases-the-lattice-and-when-the-limit-jumps.md) | 高率确定性名单，保留有理共振例外与不连续点。 | 三人内审候选；未外审、未形式化 |
 | [名单最小成功跳变的宽度](../information-theory/the-width-of-a-jump-in-minimum-success-coding.md) | 不交支撑非格模型；两端等价式限于极限函数。 | 三人内审候选；未外审、未形式化 |
 | [泊松面和不同真值列数](../combinatorics/poisson-faces-and-the-number-of-distinct-truth-columns.md) | 区分占比极限分布及最坏电路；固定 r≥2 大 c 未闭。 | 三人内审候选；未外审、未形式化 |
+| [格相跳变的两个尺度](../information-theory/the-two-scales-at-a-lattice-jump-in-minimum-success-coding.md) | 不交支撑模型下，典型相位与极端相位的量级不同。 | 三人内审候选；未外审、未形式化 |
+| [在布朗信号中隐藏门槛](../information-theory/hiding-a-threshold-in-a-brownian-signal.md) | 因果信号最优代价严格优于联合高斯策略。 | 两人内审候选；未外审、未形式化 |
+| [方差反馈何时抵消弱输出线索](../information-theory/when-variance-feedback-pays-for-a-weak-output-leak.md) | 指定线段模型的变号点；先固定信道取码长极限。 | 两人内审候选；未外审、未形式化 |
+| [中档输入改变反馈代价的六次项](../information-theory/a-middle-input-can-change-the-sixth-order-price-of-feedback.md) | 两张正信道表；六次指信道扰动参数，不是码长项。 | 两人内审候选；未外审、未形式化 |
+| [指数多输出的共享接线](../combinatorics/a-queue-of-shared-wires-for-exponentially-many-outputs.md) | 指定门模型下的最坏门数首项；不计采样。 | 两人内审候选；未外审、未形式化 |
+| [近满阶独立的罕见投影修复](../combinatorics/repairing-rare-projections-at-the-last-orders-of-independence.md) | 少查两行时最优门数平台延到至少 11/36；更大比例未定。 | 三人内审候选；未外审、未形式化 |
+| [几乎全行独立时的生日碰撞](../combinatorics/birthday-collisions-with-almost-all-rows-independent.md) | 无碰撞概率范围精确；原碰撞数未必是混合泊松。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
