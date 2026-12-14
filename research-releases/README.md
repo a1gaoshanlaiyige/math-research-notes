@@ -120,5 +120,10 @@
 | [反馈代价的确定性树判据](../information-theory/a-deterministic-tree-test-for-the-price-of-feedback.md) | 固定宽度的指数夹逼；至多可数例外。 | 两人内审候选；未外审、未形式化 |
 | [凸台球标长谱中的绕行因子](../dynamical-systems/the-winding-factor-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 按两份公开作者稿的归一化比对；正式刊本未核。 | 两人内审候选；未外审、未形式化 |
 | [恰一次生日碰撞的第二系数](../combinatorics/the-second-coefficient-at-one-birthday-collision.md) | 先取生日极限再稀释，两色各半及小偏置范围。 | 两人内审候选；未外审、未形式化 |
+| [反馈稀事件预算的斜率](../information-theory/the-slope-of-a-rare-event-budget-for-feedback-coding.md) | 充分小正宽度下的指数极限，不宣称普遍可微。 | 两人内审候选；未外审、未形式化 |
+| [十五项 Walsh 采样的切片碰撞](../combinatorics/colliding-flats-in-fifteen-term-walsh-sampling.md) | 稠密端由碰撞而非仅遗漏控制，低密度给首项。 | 三人内审候选；未外审、未形式化 |
+| [二十三项以内 Walsh 采样的四个概率窗](../combinatorics/four-windows-for-walsh-sampling-through-twenty-three-terms.md) | 平衡随机表；确定性只给低密度首项。 | 三人内审候选；未外审、未形式化 |
+| [凸台球标长谱的前因子](../dynamical-systems/the-prefactor-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 极大轨须双曲；折线式另须最小连接唯一。 | 两人内审候选；未外审、未形式化 |
+| [生日碰撞的镜像约束](../combinatorics/a-mirror-at-the-second-birthday-collision.md) | 饱和所需偏置是必要条件，不等同可构造。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
