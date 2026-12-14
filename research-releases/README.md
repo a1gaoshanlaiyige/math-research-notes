@@ -125,5 +125,7 @@
 | [二十三项以内 Walsh 采样的四个概率窗](../combinatorics/four-windows-for-walsh-sampling-through-twenty-three-terms.md) | 平衡随机表；确定性只给低密度首项。 | 三人内审候选；未外审、未形式化 |
 | [凸台球标长谱的前因子](../dynamical-systems/the-prefactor-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 极大轨须双曲；折线式另须最小连接唯一。 | 两人内审候选；未外审、未形式化 |
 | [生日碰撞的镜像约束](../combinatorics/a-mirror-at-the-second-birthday-collision.md) | 饱和所需偏置是必要条件，不等同可构造。 | 两人内审候选；未外审、未形式化 |
+| [反馈预算中最昂贵扰动的形状](../information-theory/the-shape-of-the-most-expensive-perturbation-in-a-feedback-budget.md) | 稀事件指数展开至四次；先定信道后取码长极限。 | 两人内审候选；未外审、未形式化 |
+| [从单侧 Farey 标长恢复凸台球局部正规形](../dynamical-systems/a-single-farey-sequence-and-the-local-normal-form-of-a-convex-billiard.md) | 唯一双曲极大轨；推到桌形还须额外对称及非退化。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
