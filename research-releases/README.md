@@ -149,5 +149,14 @@
 | [W](../combinatorics/the-midpoint-jump-with-growing-walsh-sparsity.md) | a | l |
 | [宽](../dynamical-systems/recognizing-an-ellipse-from-arbitrarily-sparse-stars-in-a-wide-analytic-strip.md) | 解 | 析 |
 | [双](../dynamical-systems/the-one-short-wait-inside-a-double-farey-test.md) | 层 |   |
+| [需](../information-theory/how-many-times-must-the-receiver-speak.md) | 要 | 多 |
+| [不](../dynamical-systems/the-short-wait-at-a-tangent-connection-of-unequal-slopes.md) | 等 | 斜 |
+| [最](../combinatorics/crossings-and-five-windows-for-walsh-sampling-up-to-sixty-three-terms.md) | 多 |   |
+| [用](../combinatorics/counting-walsh-supports-by-random-projections.md) | 随 | 机 |
+| [两](../dynamical-systems/two-polygon-deficits-characterize-ellipses.md) | 个 | 多 |
+| [例](../dynamical-systems/the-exceptional-ellipses-have-transcendental-axis-ratios.md) | 外 | 椭 |
+| [内](../dynamical-systems/the-resonance-branches-of-inscribed-stars.md) | 接 | 星 |
+| [网](../information-theory/independent-phases-on-a-network-of-grids.md) | 格 | 网 |
+| [台](../dynamical-systems/a-four-excursion-test-for-the-marked-germ-of-a-convex-billiard.md) | 球 | 接 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
