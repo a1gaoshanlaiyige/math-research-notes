@@ -116,5 +116,9 @@
 | [七项 Walsh 采样的最大交与二次型](../combinatorics/the-pair-maximum-and-the-split-quadric-in-seven-term-walsh-sampling.md) | 随机窗与低密度确定性首项分开。 | 三人内审候选；未外审、未形式化 |
 | [十一项以内 Walsh 采样的三类障碍](../combinatorics/three-obstructions-to-walsh-sampling-through-eleven-terms.md) | 八至十一项的平衡随机清单；不声称确定性次项。 | 三人内审候选；未外审、未形式化 |
 | [全奇差方向下的生日碰撞约束](../combinatorics/when-all-odd-differences-can-be-hidden.md) | 两色各半，先生日极限再稀释；未定修正常数。 | 两人内审候选；未外审、未形式化 |
+| [十三项 Walsh 采样的三个障碍](../combinatorics/a-pivot-a-pair-and-a-quadric-in-thirteen-term-walsh-sampling.md) | 随机概率窗与低密度确定性首项分开。 | 三人内审候选；未外审、未形式化 |
+| [反馈代价的确定性树判据](../information-theory/a-deterministic-tree-test-for-the-price-of-feedback.md) | 固定宽度的指数夹逼；至多可数例外。 | 两人内审候选；未外审、未形式化 |
+| [凸台球标长谱中的绕行因子](../dynamical-systems/the-winding-factor-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 按两份公开作者稿的归一化比对；正式刊本未核。 | 两人内审候选；未外审、未形式化 |
+| [恰一次生日碰撞的第二系数](../combinatorics/the-second-coefficient-at-one-birthday-collision.md) | 先取生日极限再稀释，两色各半及小偏置范围。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
