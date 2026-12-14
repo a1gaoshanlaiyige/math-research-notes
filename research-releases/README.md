@@ -56,5 +56,11 @@
 | [两张同分布信道的反馈三阶收益可以不同](../information-theory/rearranging-rows-changes-the-value-of-feedback.md) | 两张全正有理矩阵；一张系数精确，另一张是严格界。 | 双内审候选；未外审、未形式化 |
 | [固定超容量速率的三类前因子](../information-theory/three-prefactors-above-capacity.md) | 无反馈固定速率窗口下的常数倍界及三个例子。 | 三人内审候选；未外审、未形式化 |
 | [信道编码正态近似的三种对数项](../information-theory/three-logarithmic-terms-in-the-normal-approximation-for-channel-coding.md) | 无反馈、正色散；给出四分之一项的非对称有理例。 | 三人内审候选；未外审、未形式化 |
+| [同矩信道反馈增益的线性判据](../information-theory/a-linear-test-for-a-logarithmic-feedback-gain.md) | 可用行非奇异；未涵盖部分奇异边界。 | 双内审候选；未外审、未形式化 |
+| [无反馈熵门槛的错配计数](../information-theory/counting-mismatches-at-the-entropy-threshold.md) | 确定性名单；分别给出平均与最小成功。 | 三内审候选；未外审、未形式化 |
+| [无反馈临界速率的两种阶梯积分](../information-theory/two-staircases-at-the-critical-rate-above-capacity.md) | 正匹配方差且匹配门槛严格低于熵门槛。 | 三内审候选；未外审、未形式化 |
+| [等长精确独立的全阶门数量级](../combinatorics/linear-size-through-logarithmic-independence.md) | 逐个支持成员计费；不计采样电路或均匀构造。 | 三内审候选；未外审、未形式化 |
+| [共享最大行与译码名额不可分割](../information-theory/one-shared-row-and-the-indivisibility-of-decoding-slots.md) | 区分异值与等值共行、格距例外和高率同阶界。 | 三内审候选；未外审、未形式化 |
+| [反馈收益的高斯桥与相对熵变分](../information-theory/the-entropy-price-of-a-logarithmic-feedback-gain.md) | 全行可用、非奇异且同均值方差；余项小于对数阶。 | 双内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。

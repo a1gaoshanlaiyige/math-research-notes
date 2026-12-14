@@ -90,3 +90,9 @@ d298b9050d769da6efaad71b421dccb9676c8e1a5b86718670a84908d8b0f550  information-th
 2ab27b4a1e720a8e1351a12f8a4e16164eb0aa0f25a4f160311c5ec282e02329  information-theory/rearranging-rows-changes-the-value-of-feedback.md
 72a5263c7896bf2b4c30f3d04c969753a5d497339186d406919bd865d0e808ad  information-theory/three-prefactors-above-capacity.md
 8e691e42a6619bfc0fe0d67dae01724c0f7952d5252e4966b0311b475ae7f1d3  information-theory/three-logarithmic-terms-in-the-normal-approximation-for-channel-coding.md
+894de315df0dfb2baa68b48c31f6946ebe90d39bf95790b8c86aa7b902da21c1  information-theory/a-linear-test-for-a-logarithmic-feedback-gain.md
+249470bb0affe466d1f19048253ad6b023714f8b9ba8ad79756a897d7655864c  information-theory/counting-mismatches-at-the-entropy-threshold.md
+3d0f7b3f569b1d768d567960d11261a28d4a47b810b9b9d35ce1667df87e063c  information-theory/two-staircases-at-the-critical-rate-above-capacity.md
+39aed92226ab009032da0cd548904f23b244892b075a8230a7e9a90835748a5f  combinatorics/linear-size-through-logarithmic-independence.md
+64e9681f41b49546704ea7d1b0e7d0a726fdd68609189264cb83f587a5eb9a72  information-theory/one-shared-row-and-the-indivisibility-of-decoding-slots.md
+3ddb4b2851131c6e38a5ffa6ce1716fd2cf278ac18d5b3f7e85485c711a1f3d3  information-theory/the-entropy-price-of-a-logarithmic-feedback-gain.md
