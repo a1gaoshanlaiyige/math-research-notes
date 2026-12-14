@@ -134,5 +134,12 @@
 | [两](../dynamical-systems/a-double-farey-test-for-analytic-billiards-even-at-a-linear-saddle.md) | 条 |   |
 | [台](../dynamical-systems/an-inverse-test-at-a-tangent-billiard-connection.md) | 球 | 相 |
 | [生](../combinatorics/how-far-the-mirror-bound-is-sharp-at-a-birthday-collision.md) | 日 | 碰 |
+| [W](../combinatorics/directions-outside-the-odd-frequencies-of-a-walsh-sum.md) | a | l |
+| [共](../information-theory/a-phase-gain-for-shared-score-grids.md) | 用 | 分 |
+| [相](../dynamical-systems/sparse-marked-lengths-at-a-chain-of-tangent-billiard-orbits.md) | 切 | 台 |
+| [相](../dynamical-systems/two-regular-rays-at-a-tangent-billiard-connection.md) | 切 | 接 |
+| [奇](../information-theory/the-price-of-row-variance-in-a-singular-channel.md) | 异 | 信 |
+| [稀](../dynamical-systems/a-sparse-star-spectrum-detects-analytic-deformations-of-an-ellipse.md) | 疏 | 星 |
+| [哪](../dynamical-systems/which-inscribed-stars-single-out-an-ellipse.md) | 些 | 内 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
