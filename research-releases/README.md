@@ -192,5 +192,17 @@
 | [台](../dynamical-systems/splitting-a-wait-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 球 | 标 |
 | [双](../information-theory/a-three-parameter-transition-in-the-locking-of-two-grids.md) | 网 | 格 |
 | [等](../dynamical-systems/matching-two-normal-charts-at-a-tangency-of-equal-slopes.md) | 斜 | 率 |
+| [开](../dynamical-systems/analytic-conjugacy-near-the-whole-trapped-set-of-an-open-billiard.md) | 放 | 台 |
+| [六](../dynamical-systems/a-six-bounce-response-determines-three-analytic-scatterers.md) | 碰 | 轨 |
+| [用](../information-theory/cancel-the-rare-word.md) | 一 | 次 |
+| [W](../combinatorics/the-falling-factorial-window-for-sparse-walsh-sampling.md) | a | l |
+| [两](../dynamical-systems/two-elliptic-billiard-steps-approximate-arbitrary-motions-on-a-short-arc.md) | 种 | 椭 |
+| [奇](../dynamical-systems/an-odd-prime-changes-the-sharp-polygon-stability-exponent.md) | 素 | 数 |
+| [双](../dynamical-systems/the-outer-sheets-of-a-double-farey-test.md) | 层 |   |
+| [双](../dynamical-systems/a-transverse-connection-from-the-two-excursion-list-alone.md) | 远 | 行 |
+| [各](../information-theory/a-common-strip-for-anisotropic-gaussian-deconvolution.md) | 向 | 异 |
+| [隐](../information-theory/the-logarithmic-power-in-a-hidden-gaussian-tail.md) | 藏 | 高 |
+| [双](../information-theory/a-reciprocal-phase-in-the-fourth-order-cost-of-two-grids.md) | 网 | 格 |
+| [由](../dynamical-systems/a-complex-annulus-from-the-diameter-germ-of-an-elliptic-billiard.md) | 椭 | 圆 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
