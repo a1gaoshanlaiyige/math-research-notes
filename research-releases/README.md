@@ -39,5 +39,11 @@
 | [短标签重名与局部独立散列](../combinatorics/short-labels-temporary-collisions-and-locally-independent-hashing.md) | 改进双端桶负载电路上界，额外项降至 r log log r。 | 三人内审；未外审、未形式化 |
 | [多棵 Pratt 树能看到多少标签分布](../number-theory/how-much-of-a-pratt-label-law-can-one-see.md) | 总变差、不同标签占比与末窗占有；不估显式尾常数。 | 双内审；未外审、未形式化 |
 | [从置换码构造精确独立函数](../combinatorics/linear-and-nonlinear-independence-from-a-permuted-code.md) | 小阶 k 的线性与非线性精确独立，控制每个成员的电路门数。 | 三人内审；未外审、未形式化 |
+| [两轮图揭露与精确独立的电路门数](../combinatorics/two-passes-over-a-graph-and-the-cost-of-exact-independence.md) | 改善小阶的门数；区分线性无关输入与任意互异输入。 | 同版双内审及统筹复审；未外审、未形式化 |
+| [坐标切分与精确独立的非线性电路](../combinatorics/a-cut-of-coordinates-and-a-quadratic-update.md) | 任意互异键的小阶精确独立，给出每成员门数上界。 | 三人内审；未外审、未形式化 |
+| [反馈传输的两种方差](../information-theory/the-two-variances-for-channel-coding-with-feedback.md) | 固定码长的候选二阶反向界，按达容量输入的方差两端。 | 双内审候选；未外审、未形式化 |
+| [双端桶负载的门数与线性阈值](../combinatorics/a-shared-sum-and-the-cost-of-exact-independence.md) | 给定键表的两端负载上下界同阶；另讨论全域精确独立。 | 三人内审；未外审、未形式化 |
+| [反馈传输二阶公式的对数余项](../information-theory/a-logarithmic-remainder-for-channel-coding-with-feedback.md) | 固定无约束信道、最大色散为正；不确定三阶系数。 | 双内审候选；未外审、未形式化 |
+| [零最大色散信道的立方根曲线](../information-theory/the-cube-root-profile-of-a-zero-dispersion-channel.md) | 正方差活跃行这类信道的候选反馈曲线，与无反馈比较。 | 三人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。

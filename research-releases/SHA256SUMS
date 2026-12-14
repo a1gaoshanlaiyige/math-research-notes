@@ -73,3 +73,9 @@ c3eb1191b86b55ad97cd395076c6fc585c758374b50963a014daa65b2bbe81f8  number-theory/
 38cb74ac63f727db5d61947f334de359577a9666061589ab82a72881e5998ec8  combinatorics/short-labels-temporary-collisions-and-locally-independent-hashing.md
 4ff2ee1e1dc1249412e64d1b9ffe06c51509079d970f6f075003d6a0bb359869  number-theory/how-much-of-a-pratt-label-law-can-one-see.md
 b255428d231991c622d081dd024bb32f5890ebf52c148507b98c2e7891709444  combinatorics/linear-and-nonlinear-independence-from-a-permuted-code.md
+5189c67e16073b1e0976efdf8a5da5d7ed5ce07c6f16ba46ef5ef3b1471845eb  combinatorics/two-passes-over-a-graph-and-the-cost-of-exact-independence.md
+6b5c555639f651331d68cdbd504e4fb6fa493a25266872b00f856529c3fc1489  combinatorics/a-cut-of-coordinates-and-a-quadratic-update.md
+c8000a5a7cafbcacbdb99a924baec8e5ff3a028b5cd5b22cf755e89e87b2c284  information-theory/the-two-variances-for-channel-coding-with-feedback.md
+6dde913a6b7a2033d0fb0edae764df81f1e678e20c15dc5a55e7e950da7a0372  combinatorics/a-shared-sum-and-the-cost-of-exact-independence.md
+e7f236c6901f70551e0fbb54aa75527b10ec0f38355bcfdd9c8facacaf80388b  information-theory/a-logarithmic-remainder-for-channel-coding-with-feedback.md
+152b23b735e0f385493787cc34e4c33a7b5364ec37adf29d38f054a2153e6331  information-theory/the-cube-root-profile-of-a-zero-dispersion-channel.md
