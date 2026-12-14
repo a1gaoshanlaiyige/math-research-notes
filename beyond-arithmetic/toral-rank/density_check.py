@@ -71,7 +71,7 @@ def extra_knots(names, ge, r):
 
 
 def branches(r):
-    """Include m+k=1 up to 35. The companion pairs_check handles 36..48."""
+    """Include m+k=1 up to 35. The companion pairs_check handles 36 and higher."""
     from flag_check import contraction_sum
     from pairs_check import small, support
     from shadow_check import top_image

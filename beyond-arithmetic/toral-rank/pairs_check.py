@@ -6,7 +6,7 @@ dual_check provides candidate multipliers, never a numerical acceptance test.
 import argparse
 from math import comb
 
-from density_check import strengthen
+from density_check import extra_knots, strengthen
 from dual_check import certify
 from flag_check import add, check, contraction_sum, deficient, model
 from shadow_check import top_image
@@ -45,14 +45,21 @@ def small(names, ge, r, t, alpha, beta):
                 ge.append({0: (r-t)*N, n0: N, ell: comb(r, q)-M, a: M, index: -1})
 
 
-def check_rank(r):
+def base_model(r):
     names, ge, obj = model(r, through_d3=True)
     strengthen(names, ge, r)
-    n0, m, s = (names.index(p) for p in (2, 3, 5))
+    if r >= 49:
+        extra_knots(names, ge, r)
+    m, s = (names.index(p) for p in (3, 5))
     ge.extend([{0: 2, m: -2, s: -1}, {0: -2, m: 2, s: 1}])
     # The third and fifth columns cannot both be nonzero in the base.
     ge.extend([{names.index((3, q, 2)): -1} for q in range(1, r+1)])
+    return names, ge, obj
 
+
+def check_rank(r):
+    names, ge, obj = base_model(r)
+    n0, m = names.index(2), names.index(3)
     Q = 2**r
     alpha, beta = 12, 9*r-83
     F = contraction_sum(names, r)
@@ -90,13 +97,64 @@ def check_rank(r):
     return count
 
 
+def check_products(r):
+    """Maximal-rank multipliers in R^2, R^4, R^6. See PAIRS section 4."""
+    names, ge, obj = base_model(r)
+    n0, m = names.index(2), names.index(3)
+    Q = 2**r
+    F = contraction_sum(names, r)
+    A = add(obj, {0: Q}, 2*r+2, 4-(2*r+2))
+    A = add(A, top_image(names, r), 50, -4)
+    A = add(A, F, 1, -200)
+    values = []
+
+    def test(label, ranks, excluded=None):
+        row = A
+        for d in ranks:
+            if d == 8:
+                cap = support(names, r, r-d, 20)
+            else:
+                cap = {0: r*2**(r-d), n0: 2**(r-d), m: 2**(r-d)}
+            row = add(row, add(F, cap, 1, -1), 1, -200)
+        ext, more = names[:], ge+[row]
+        if excluded:
+            p, d, bound = excluded
+            t = r+1-d
+            pos = len(more)
+            small(ext, more, r, t, 2, 0)
+            # Replace the sum constraint with a cap on a single image.
+            a, b, c = (ext.index(k) for k in ("VU", "H4U", "H6U"))
+            check(more[pos] == {0: t-1, a: -1, b: -1, c: -1}, "sum constraint")
+            more[pos] = {0: bound, {2: a, 4: b, 6: c}[p]: -1}
+        value = certify(ext, more, obj, r)
+        check(value > Q, ("multipliers", r, label, value))
+        values.append((value, label))
+
+    proven = {}
+    for p, j, d in [(2, 1, 24), (2, 2, 9), (4, 1, 12), (6, 1, 10),
+                    (2, 2, 14), (4, 1, 16), (6, 1, 11)]:
+        test(f"p{p} i{j} d{d}", proven.values(), (p, d, (j-1)*r+d-1))
+        proven[p, j] = d
+    if r <= 51:
+        test("final", proven.values())
+    else:
+        test("large first", [24, 14, 16, 13])
+        test("small second", proven.values(), (6, 8, 12+7))
+        test("large second", [*proven.values(), 8])
+    value, label = min(values)
+    print("rank", r, "count", len(values), "multipliers", (10000*value//Q, label),
+          flush=True)
+    return len(values)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ranks", nargs="*", type=int)
-    ranks = parser.parse_args().ranks or list(range(36, 49))
-    if not all(36 <= r <= 48 for r in ranks):
-        parser.error("expected ranks from 36 through 48")
-    print("Rational lower bounds certified:", sum(map(check_rank, ranks)))
+    ranks = parser.parse_args().ranks or list(range(36, 53))
+    if not all(36 <= r <= 52 for r in ranks):
+        parser.error("expected ranks from 36 through 52")
+    count = sum(check_rank(r) if r <= 48 else check_products(r) for r in ranks)
+    print("Rational lower bounds certified:", count)
 
 
 if __name__ == "__main__":
