@@ -98,5 +98,9 @@
 | [小于任意幂但为正的反馈损失](../information-theory/a-positive-feedback-cost-smaller-than-every-power.md) | 先固定信道取码长极限；不意味着不连续。 | 两人内审候选；未外审、未形式化 |
 | [少查两行时的奇偶平台](../combinatorics/two-hidden-rows-and-a-sharp-parity-plateau.md) | 一般表做到 5/16；右端锐性只对全偶列成立。 | 三人内审候选；未外审、未形式化 |
 | [隐藏一行时哪些生日碰撞极限可实现](../combinatorics/which-birthday-laws-occur-with-one-hidden-row.md) | 先给固定遗漏参数的必要条件，再用一行实现各弱极限。 | 两人内审候选；未外审、未形式化 |
+| [奇偶平台后的首个上升段](../combinatorics/the-first-rising-segment-after-the-parity-plateau.md) | 全偶列分布达到精确首项；一般表这里只给上界。 | 三人内审候选；未外审、未形式化 |
+| [决定反馈四次代价的输出方向](../information-theory/which-output-directions-determine-the-fourth-order-feedback-cost.md) | 指定同方差信道族；先取码长极限再缩放。 | 两人内审候选；未外审、未形式化 |
+| [哪些列会发生碰撞](../combinatorics/which-columns-collide.md) | 少查一行可刻画原点过程；多行只给辅助过程等约束。 | 三人内审候选；未外审、未形式化 |
+| [多查一位的稀疏 Walsh 采样](../combinatorics/one-extra-coordinate-in-a-walsh-sampling-set.md) | 事前固定查询；缩小查询数不等于高效解码。 | 三人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
