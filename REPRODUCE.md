@@ -81,3 +81,10 @@ node k-theory/binary-jets/location/check-binary-jet-location.js
 - [二元 jet](k-theory/binary-jets/README.md)的计数和位置脚本均通过。解开两个源包后分别运行 `node run.cjs` 和 `node run.cjs --full`，完整搜索包的 11 份峰值证书全部通过，最大位长 1024。
 
 另在[旧选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)上复跑了颜色表、抛物线两种规模的 Python 枚举、两条 Lean 构建入口和 Ingleton 七组计数。旧选集自身的 BCK 规模范围见[历史说明](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/main/FORMALIZATION.md)。
+
+## 原稿中两处需要核对的转写
+
+以下仅供读者对照。原始文件和配套校验和均予保留。
+
+- [第五个约数，第 5 节式 (9)](number-theory/the-fifth-divisor.md#L192)的求和下标中有一个转义美元符号。依同节引理，疑为条件 $q\le Q$ 与 $(q,D)=1$ 之间的换行和左括号。紧接着的[区间计数](number-theory/the-fifth-divisor.md#L195)也混用了两种行内公式定界符。
+- [半秩处的四次特征，矩阵 H](tate/quartic-characters-at-half-rank.md#L132)在第一行末出现同样的符号。可对照[五次情形的矩阵](tate/the-fifth-root-power-law-at-half-rank.md#L126)。若按这一路径复原，左下项应为 $(-i-1)^{-1}$。后面[交替字的说明](tate/quartic-characters-at-half-rank.md#L135)也有定界符不配对的现象。这一读法待核。

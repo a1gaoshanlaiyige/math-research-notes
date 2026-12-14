@@ -22,6 +22,8 @@ AREAS = {
 }
 EDITORIAL = {"lefschetz-transfers/projection.md"}
 CAUTION = {
+    "number-theory/the-fifth-divisor.md": "式 (9) 的转写待核，见复算记录末节",
+    "tate/quartic-characters-at-half-rank.md": "矩阵 H 的换行待核，见复算记录末节",
     "lefschetz-transfers/threshold.md": "条件加强，点集前提未附",
     "information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md": "最小类 4 属于纸面论证",
     "information-theory/finite-p-groups-violating-the-ingleton-inequality.md": "部分结论另附 Lean",

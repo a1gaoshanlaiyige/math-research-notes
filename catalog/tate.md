@@ -49,7 +49,7 @@
 - [One more lift: an odd augmentation and two real square roots](../tate/biquadratic-phase-lift.md)
 - [Ordinary examples for every extension degree](../tate/ordinary-extension-degree.md)
 - [Prescribing a complete extension profile on one geometrically simple variety](../tate/exact-extension-profiles.md)
-- [Quartic characters at half rank](../tate/quartic-characters-at-half-rank.md)
+- [Quartic characters at half rank](../tate/quartic-characters-at-half-rank.md) · 矩阵 H 的换行待核，见复算记录末节
 - [Reconstructing transitive lattices from few labelled cuts](../tate/reconstructing-transitive-lattices-from-few-labelled-cuts.md)
 - [Recovering a projection from cuts, one residue defect at a time](../tate/recovering-projections-by-residue-defect.md)
 - [Repairing a clipped Gaussian in a transitive Fourier lattice](../tate/clipped-gaussian-repair.md)

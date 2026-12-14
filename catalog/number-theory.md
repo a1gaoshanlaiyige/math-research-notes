@@ -72,7 +72,7 @@
 - [The error of the prime-count clock](../number-theory/the-error-of-the-prime-count-clock.md)
 - [The extreme crown of a Pratt tree](../number-theory/the-extreme-crown-of-a-pratt-tree.md)
 - [The factor two in noisy residue decoding](../number-theory/the-factor-two-in-noisy-residue-decoding.md)
-- [The fifth divisor](../number-theory/the-fifth-divisor.md)
+- [The fifth divisor](../number-theory/the-fifth-divisor.md) · 式 (9) 的转写待核，见复算记录末节
 - [The harmonic bias of a long gap](../number-theory/the-harmonic-bias-of-a-long-gap.md)
 - [The label law of a Pratt tree](../number-theory/the-label-law-of-a-pratt-tree.md)
 - [The last logarithm for one divisor against a sum](../number-theory/the-last-logarithm-for-one-divisor.md)
