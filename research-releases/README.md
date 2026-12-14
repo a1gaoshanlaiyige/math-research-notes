@@ -127,5 +127,7 @@
 | [生日碰撞的镜像约束](../combinatorics/a-mirror-at-the-second-birthday-collision.md) | 饱和所需偏置是必要条件，不等同可构造。 | 两人内审候选；未外审、未形式化 |
 | [反馈预算中最昂贵扰动的形状](../information-theory/the-shape-of-the-most-expensive-perturbation-in-a-feedback-budget.md) | 稀事件指数展开至四次；先定信道后取码长极限。 | 两人内审候选；未外审、未形式化 |
 | [从单侧 Farey 标长恢复凸台球局部正规形](../dynamical-systems/a-single-farey-sequence-and-the-local-normal-form-of-a-convex-billiard.md) | 唯一双曲极大轨；推到桌形还须额外对称及非退化。 | 两人内审候选；未外审、未形式化 |
+| [罕见反馈控制的单切与双切](../information-theory/one-cut-or-two-in-a-rare-feedback-event.md) | 连续模型中单切损失出现在三次；不外推有限码。 | 两人内审候选；未外审、未形式化 |
+| [从稀疏标长恢复凸台球的接轨链](../dynamical-systems/recovering-a-whole-chain-of-saddle-connections-from-maximal-marked-lengths.md) | 唯一横截接轨与双曲条件；不是一般整桌形状刚性。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
