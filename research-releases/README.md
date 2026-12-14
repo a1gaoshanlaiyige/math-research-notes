@@ -129,5 +129,10 @@
 | [从单侧 Farey 标长恢复凸台球局部正规形](../dynamical-systems/a-single-farey-sequence-and-the-local-normal-form-of-a-convex-billiard.md) | 唯一双曲极大轨；推到桌形还须额外对称及非退化。 | 两人内审候选；未外审、未形式化 |
 | [罕见反馈控制的单切与双切](../information-theory/one-cut-or-two-in-a-rare-feedback-event.md) | 连续模型中单切损失出现在三次；不外推有限码。 | 两人内审候选；未外审、未形式化 |
 | [从稀疏标长恢复凸台球的接轨链](../dynamical-systems/recovering-a-whole-chain-of-saddle-connections-from-maximal-marked-lengths.md) | 唯一横截接轨与双曲条件；不是一般整桌形状刚性。 | 两人内审候选；未外审、未形式化 |
+| [二](../combinatorics/two-generic-contractions-of-a-binary-quartic.md) | 元 | 四 |
+| [稀](../information-theory/fixed-score-bins-in-a-rare-feedback-event.md) | 反 | 馈 |
+| [两](../dynamical-systems/a-double-farey-test-for-analytic-billiards-even-at-a-linear-saddle.md) | 条 |   |
+| [台](../dynamical-systems/an-inverse-test-at-a-tangent-billiard-connection.md) | 球 | 相 |
+| [生](../combinatorics/how-far-the-mirror-bound-is-sharp-at-a-birthday-collision.md) | 日 | 碰 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
