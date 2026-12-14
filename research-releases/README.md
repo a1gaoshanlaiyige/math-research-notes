@@ -158,5 +158,11 @@
 | [内](../dynamical-systems/the-resonance-branches-of-inscribed-stars.md) | 接 | 星 |
 | [网](../information-theory/independent-phases-on-a-network-of-grids.md) | 格 | 网 |
 | [台](../dynamical-systems/a-four-excursion-test-for-the-marked-germ-of-a-convex-billiard.md) | 球 | 接 |
+| [整](../information-theory/a-geometric-schedule-for-full-feedback-packets.md) | 包 | 反 |
+| [双](../combinatorics/two-sided-compression-and-superlinear-walsh-sparsity.md) | 侧 | 压 |
+| [共](../dynamical-systems/how-stability-fails-at-a-resonant-ellipse.md) | 振 | 椭 |
+| [椭](../dynamical-systems/a-lame-spectrum-for-elliptic-billiard-comparisons.md) | 圆 | 台 |
+| [整](../information-theory/phase-locking-at-an-integer-grid-resonance.md) | 数 | 网 |
+| [同](../dynamical-systems/two-lists-with-the-same-excursion-count-in-an-analytic-billiard.md) | 一 | 远 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
