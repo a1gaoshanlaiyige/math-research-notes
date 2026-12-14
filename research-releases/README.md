@@ -185,5 +185,12 @@
 | [高](../information-theory/how-much-of-a-gaussian-mixture-can-hide-in-its-tail.md) | 斯 | 混 |
 | [单](../number-theory/one-pole-and-the-field-of-pure-mahler-type.md) | 极 | 点 |
 | [定](../number-theory/projective-degree-as-an-exact-mahler-type.md) | 义 | 在 |
+| [择](../information-theory/a-ceiling-on-the-value-of-a-timed-pulse.md) | 时 | 空 |
+| [W](../combinatorics/a-mask-for-each-minority-in-walsh-sampling.md) | a | l |
+| [有](../dynamical-systems/the-logarithmic-loss-is-sharp-for-two-finite-order-analytic-circle-maps.md) | 限 | 阶 |
+| [二](../dynamical-systems/sharp-two-polygon-stability-at-the-circle-for-dyadic-denominators.md) | 幂 | 分 |
+| [台](../dynamical-systems/splitting-a-wait-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 球 | 标 |
+| [双](../information-theory/a-three-parameter-transition-in-the-locking-of-two-grids.md) | 网 | 格 |
+| [等](../dynamical-systems/matching-two-normal-charts-at-a-tangency-of-equal-slopes.md) | 斜 | 率 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
