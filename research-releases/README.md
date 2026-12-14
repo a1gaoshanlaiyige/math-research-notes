@@ -215,5 +215,17 @@
 | [固](../information-theory/an-unbounded-gap-at-fixed-alphabet-size.md) | 定 | 信 |
 | [一](../information-theory/a-disk-bound-for-one-event.md) | 次 | 择 |
 | [一](../dynamical-systems/one-ray-of-lengths-at-a-billiard-homoclinic-orbit.md) | 条 | 标 |
+| [任](../dynamical-systems/a-sparse-family-of-maximal-stars-identifies-a-slightly-eccentric-ellipse.md) | 稀 | 奇 |
+| [低](../dynamical-systems/when-the-lower-valuation-polygon-has-an-odd-factor.md) | 二 | 赋 |
+| [稀](../combinatorics/deleting-one-bit-in-a-sparse-walsh-sum.md) | 疏 |   |
+| [一](../information-theory/the-exact-value-of-one-ring.md) | 次 | 空 |
+| [重](../information-theory/when-changing-the-entire-mixing-law-no-longer-helps.md) | 排 | 混 |
+| [最](../information-theory/a-periodic-factor-in-the-largest-hidden-gaussian-tail.md) | 大 | 隐 |
+| [隐](../information-theory/sine-and-airy-laws-for-hidden-gaussian-mass.md) | 藏 | 高 |
+| [非](../dynamical-systems/one-mark-per-scale-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
+| [开](../dynamical-systems/exact-coincidences-at-the-logarithmic-offset-of-an-open-billiard.md) | 放 | 台 |
+| [两](../dynamical-systems/two-real-nodes-and-the-two-excursion-test-for-an-analytic-billiard.md) | 实 | 节 |
+| [三](../dynamical-systems/three-visits-to-an-unknown-analytic-scatterer.md) | 次 | 访 |
+| [内](../dynamical-systems/what-precision-buys-in-the-longest-stars-of-an-ellipse.md) | 含 | 先 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
