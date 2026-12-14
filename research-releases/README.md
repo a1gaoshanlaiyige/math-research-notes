@@ -141,5 +141,13 @@
 | [奇](../information-theory/the-price-of-row-variance-in-a-singular-channel.md) | 异 | 信 |
 | [稀](../dynamical-systems/a-sparse-star-spectrum-detects-analytic-deformations-of-an-ellipse.md) | 疏 | 星 |
 | [哪](../dynamical-systems/which-inscribed-stars-single-out-an-ellipse.md) | 些 | 内 |
+| [延](../information-theory/how-late-can-the-feedback-arrive.md) | 迟 | 反 |
+| [第](../combinatorics/the-seven-extremal-forms-of-a-fifth-walsh-layer.md) | 五 | 层 |
+| [奇](../dynamical-systems/odd-and-even-poncelet-spectra.md) | 偶 |   |
+| [独](../information-theory/when-independent-grid-phases-are-optimal.md) | 立 | 网 |
+| [台](../dynamical-systems/passing-through-a-resonant-ray-of-a-billiard-connection.md) | 球 | 接 |
+| [W](../combinatorics/the-midpoint-jump-with-growing-walsh-sparsity.md) | a | l |
+| [宽](../dynamical-systems/recognizing-an-ellipse-from-arbitrarily-sparse-stars-in-a-wide-analytic-strip.md) | 解 | 析 |
+| [双](../dynamical-systems/the-one-short-wait-inside-a-double-farey-test.md) | 层 |   |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
