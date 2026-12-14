@@ -71,5 +71,9 @@
 | [熵门槛附近的取整损失](../information-theory/the-harmonic-rounding-term-at-the-entropy-threshold.md) | 非格归一化上限为 1−欧拉常数，格型单列。 | 三内审候选；未外审、未形式化 |
 | [从有限高斯网格到反馈编码](../information-theory/from-gaussian-cells-to-feedback-codes.md) | 有界连续策略转成名单最小成功下界，不宣称最优。 | 双内审候选；未外审、未形式化 |
 | [逐行方差不同时的反馈第三项](../information-theory/a-third-term-from-unequal-row-variances.md) | 正简单色散及投影恒定条件；含二元 Z 信道例。 | 双内审候选；未外审、未形式化 |
+| [弱输出标志造成的反馈损失首项](../information-theory/the-exact-weak-flag-penalty-for-feedback.md) | 先固定信道取码长极限，再减弱标志；可出现四次量级。 | 双内审候选；未外审、未形式化 |
+| [固定基础相关时的反馈标志响应](../information-theory/the-reverse-flag-response-of-a-feedback-channel.md) | 基础相关固定，再令两档差趋零；不确定固定差的系数。 | 双内审候选；未外审、未形式化 |
+| [熵门槛附近非极值行也有用](../information-theory/the-value-of-nonmaximizing-rows-at-the-entropy-threshold.md) | 等值共行下的取整亏变分首项；例中首项降 1/120。 | 三内审候选；未外审、未形式化 |
+| [反馈编码第三项的可观测信号变分](../information-theory/a-free-signal-in-the-third-term-of-a-feedback-code.md) | 全可用非奇异与同一正色散、行方差不齐；非闭式。 | 双内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
