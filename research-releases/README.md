@@ -176,5 +176,14 @@
 | [非](../dynamical-systems/one-sparse-sequence-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
 | [半](../information-theory/alternating-strains-at-a-half-integer-grid-resonance.md) | 整 | 数 |
 | [共](../number-theory/a-common-set-of-inputs-for-exact-mahler-types.md) | 同 | 输 |
+| [一](../information-theory/one-ring-can-be-worth-a-power-of-the-logarithm.md) | 次 | 空 |
+| [平](../combinatorics/weighted-thinning-at-the-square-root-scale-for-walsh-sampling.md) | 方 | 根 |
+| [两](../dynamical-systems/every-distinct-pair-of-elliptic-billiard-clocks-expands-and-acts-minimally.md) | 种 | 椭 |
+| [非](../dynamical-systems/an-odd-number-of-excursions-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
+| [平](../information-theory/a-jump-in-speed-at-a-flat-first-variation.md) | 坦 | 一 |
+| [双](../dynamical-systems/one-trace-splits-the-two-excursions-of-a-marked-billiard-polygon.md) | 远 | 行 |
+| [高](../information-theory/how-much-of-a-gaussian-mixture-can-hide-in-its-tail.md) | 斯 | 混 |
+| [单](../number-theory/one-pole-and-the-field-of-pure-mahler-type.md) | 极 | 点 |
+| [定](../number-theory/projective-degree-as-an-exact-mahler-type.md) | 义 | 在 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
