@@ -1,44 +1,59 @@
-# 数学研究手稿
+# 数学研究手稿 · Mathematical Research Notes
 
-这里收录可独立阅读的阶段性证明稿。稿件经过内部交叉复核，尚未由外部同行评审，不主张发表优先性。
+[检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
 
-## 首批正文
+这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，本次归档的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
 
-- [混特征下的二阶矩阵 pro-2 恒等式](groups/pro-2-identity.md)：自足证明稿。§§2–7 是整系数逐阶逼近，§8 转到一般矩阵，§9 检查非平凡性。
-- [同一幂塔，不同的交换对乘子](groups/index-two-shared-power-tower.md)：两个指数二子群共享闭幂塔，但乘子之差可任意大。
-- [Loxton 的圆分整数长度问题](cyclotomic/loxton-pivot.md)：最大共轭模和平均共轭模平方的匹配上下界。
+*Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
-## 怎么看更新
+## 三个可以从源码核对的问题
 
-从[近期研究归档](research-releases/README.md)可直接浏览新稿、复算入口及验证范围。
+### 1. 一个奇数阶幂零群能违反 Ingleton 不等式吗？
 
-看提交记录可追踪正文改动。后续按分支把可读稿和复核结论一起加入；未完成的论证会明确标注，不与已复核的结果混放。绝对 shtuka 的原始定义仍未确定。
+[构造稿](information-theory/finite-p-groups-violating-the-ingleton-inequality.md)给出一个 $3^{84}$ 阶、幂零类为 54 的群。四个子群的交集计数让两边分别等于 $3^{61}$ 和 $3^{60}$，比值为 3。这个例子同时对应 [Craven 正式刊本第 5 节](https://link.springer.com/article/10.1007/s00013-026-02308-0)关于幂零群和奇数阶群的问题。
 
-## 2026-12-12 · 第二批
+[Lean 声明](information-theory/lean/ingleton-family/IngletonClass.lean#L506)把群阶、幂零类、六个交集的奇偶性及不等式的违反写在同一个命题里。另有一篇[最小幂零类为 4 的候选证明](information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md)，其中压缩构造与全体低类群的下界仍靠纸面论证。
 
-- **Tate 类**：[算术阈值](tate/mixed-abelian-characteristic.md) · [几何阈值](tate/geometric-abelian-ordinary.md) · [等型情形四篇，从循环分裂域开始](tate/cyclic-primary-reduction.md)
-- **Gersten 与 K 理论**：[三维的可逆有限系数](gersten/transverse-effacement.md) · [加权 Abel 格与第一层 K₂ 核](k-theory/weighted-abel-lattices-and-first-k2-kernels.md)
-- **圆分整数**：[单位根和的精确导子指数](cyclotomic/exact-conductor-index.md) · [圆分格行列式与临界温度](cyclotomic/primorial-determinant.md)
-- **pro‑p 群**：[指数二与共同幂塔](pro-p/dyadic-index-two-towers.md) · [四篇同余塔手稿导读](pro-p/congruence-towers/README.md)
+### 2. 13 个变量，为什么有时能保留第 16 行？
 
-## 2026-12-12 · 第三批
+把三阶置换矩阵擦去一个位置，每行选择四种模式中的一种。要求每行都能被单独违反，同时其余各行都通过。13 个变量时，15 行如何混排都可行。增加到 16 行，恰好要求 P₁ 不超过一行。17 行总不行。
 
-- [只用一个有限 K 理论核恢复 Newton 多边形](k-theory/newton-polygon-from-one-finite-k-kernel.md)
-- [同余塔轮廓中文导读](pro-p/congruence-towers/profile-guide.md)：秩一序列的完整刻画、逐层构造与周期伸缩。
-- **Tate 算术补篇**：[二次范数提升](tate/quadratic-norm-lift.md) · [双二次相位提升](tate/biquadratic-phase-lift.md) · [指定素域同时取等](tate/prime-field-simultaneous.md) · [两条惯性导子](tate/two-inert-conductors.md)
+[全规模分类](combinatorics/bck-erasure-lean/all/README.md)给出每个变量数和每个预定模式序列的判据。[主定理](combinatorics/bck-erasure-lean/all/PrivateAll.lean#L68)及其依赖已从 230 个 Lean 源文件重新编译。可对照[早期范围](combinatorics/bck-erasure-lean/README.md)。
 
-## 2026-12-12 · 第四批
+### 3. 105 阶圆分多面体的次数 12 和 13 各说明什么？
 
-- **K₀ 与 Jacobian**：[无穷小探针](k-theory/universal-infinitesimal-probes-and-newton-inversion.md)、[只加一个拉回就区分的曲线例](k-theory/pointwise-k0-and-one-pullback.md)、[亏格 16](k-theory/genus-sixteen-three-point-minimum.md)、[亏格 8 的商曲线](k-theory/genus-eight-after-normalizer-quotients.md)。
-- **Tate 类**：[全维数精确公式](tate/complete-dimension-law.md) · [极值刚性](tate/rigidity-and-minimal-degree.md)。
-- **同余塔**：[完整同余图导读](pro-p/congruence-towers/diagram-guide.md) · [标记整图](pro-p/congruence-towers/marked-integral-diagrams.md) · [有限商看不见的交换对类](pro-p/congruence-towers/finite-quotients-invisible.md)。
+[次数 13 的格点](cyclotomic/formalization/degree-13-105/lean/README.md)可以用 26 个单位根的半和写出，且不能拆成两个正次数的格点。Lean 证明覆盖真实圆分整数格上的这个见证。[次数 12 的两个见证](cyclotomic/two-degree-twelve-witnesses.md)给出更低次数的例子。要主张 105 和 210 阶都在 12 首次失败，还要排除 1 到 11 次，见[另一篇计算辅助证明及其附录](cyclotomic/first-holes-105-and-210.md)。
 
-## 数论之外 · 探索稿
+## 再挑一个问题读
 
-[八个问题的第一轮实验](beyond-arithmetic/README.md)　·　[统一复算入口](beyond-arithmetic/verify.py)
+以下为各稿的研究主张，表中同时标出适用范围。完整推导和前置结果见原文及导读。
 
-- [环面秩与七维底空间](beyond-arithmetic/toral-rank/NOTE.md) · [四维 Schoenflies 与外指流](beyond-arithmetic/schoenflies/NOTE.md) · [五维接吻数与第 41 个点](beyond-arithmetic/kissing-5/NOTE.md)
-- [Kaplansky 与非唯一乘积](beyond-arithmetic/kaplansky/NOTE.md) · [Ramsey 与辛配对翻色](beyond-arithmetic/ramsey/NOTE.md) · [Hilbert 16 与四环证书](beyond-arithmetic/hilbert-16/NOTE.md)
-- [图积核的 Farrell–Jones 扩张](beyond-arithmetic/farrell-jones/NOTE.md) · [高维 Borel 刚性与单值化延拓](beyond-arithmetic/borel/NOTE.md)
+| 问题 | 稿件推进到哪里 | 阅读路线 |
+| --- | --- | --- |
+| [能否同时指定零一行列式与正解分母？](combinatorics/prescribing-a-binary-determinant-and-the-exact-denominator-of-a-positive-solution.md) | 对每个充分大的阶数给出连续整数区间，要求正解的首项正好是行列式的倒数。另有超图平分应用。 | [组合与逻辑](guide/discrete.md) |
+| [一棵 Pratt 树有多高？](number-theory/entropy-loss-on-pratt-links.md) | 令 $T=\log\log X$，几乎所有起点的上界推进到 $o(T\log T)$。正常阶仍待定。 | [数论与圆分](guide/number.md) |
+| [有多少个原始怪数？](number-theory/the-square-tail-among-primitive-weird-numbers.md) | 对恰有两种奇素因子、允许重复的子族，计数量级为 $N^{1/3}/\log N$。[无穷性稿](number-theory/primitive-weird-numbers-in-every-large-dyadic-layer.md)另列。 | [数论与圆分](guide/number.md) |
+| [同容量、同色散的信道，第三项也相同吗？](information-theory/three-logarithmic-terms-in-the-normal-approximation-for-channel-coding.md) | 无反馈、正色散的三张例表给出 0、1/4、1/2 三种对数项系数。 | [信息论](guide/information.md) |
+| [移动一个障碍物能识别三座吗？](dynamical-systems/a-six-bounce-response-determines-three-analytic-scatterers.md) | 利用六次碰撞的长度随小平移变化的函数，在文中的解析几何条件下恢复形状和相对位置。 | [台球与概率](guide/billiards.md) |
+| [四方稳定子态可以怎样拆分？](arithmetic-tensors/arbitrary-pure-factors.md) | 四方及同一素数维的条件下，即使允许任意纯态作因子，能否拆分仍由 Clifford 拆分判定。 | [群与张量](guide/groups.md) |
+| [逐环同构会遗漏什么？](k-theory/genus-five-absolute-k0-minimum.md) | 亏格五的两条曲线逐环给出同构的 $K_0$，要求同构尊重指定拉回就能区分。 | [K 理论与形式群](guide/ktheory.md) |
+| [三维 Gersten 复形何时正合？](gersten/transverse-effacement.md) | 优秀正则局部环、可逆有限系数。消去论证与所引泛点单射结果共同使用。 | [算术几何](guide/geometry.md) |
+| [十维底空间上的环面秩](beyond-arithmetic/toral-rank/MIDPOINTS.md) | 在给定主丛及对偶条件下，独立陈类数覆盖至 42，奇次总维数为 2 时至 55。 | [探索路线](guide/explorations.md) |
 
-这些探索稿给出有条件的结论、特例和方法的局限。程序只复核有限计算，八个一般问题均未在此解决。
+## 怎样复核
+
+下载源码后，第一条命令只检查文件和目录。后两条需要官方 Lean 4.26.0，使用标准库即可。
+
+```sh
+python3 tools/check_archive.py
+python3 tools/check_ingleton.py
+python3 combinatorics/bck-erasure-lean/all/verify.py
+```
+
+[复算记录](REPRODUCE.md)列出完整命令、负例和未覆盖之处。部分附件保留成稿时的“私阅”“内部稿”等字样，以便核对原始散列。它们记录成稿阶段。读到条件性稿件时，请保留前提，例如 [K3 的 50 界](lefschetz-transfers/threshold.md)依赖[未随附的点集命题](lefschetz-transfers/projection.md)。
+
+## 版本和引用
+
+[2026 年 12 月 15 日快照](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15)附可离线检索的单页和两个仓库的源码合集。单页可以按中英文题名、方向、关键词和复算方式筛选，打开原文时会前往对应版本。合集解压后还可直接读取本地稿件。
+
+本次整理保留已有稿件路径、分批记录和两个研究分支。历史首页见[早期手稿索引](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/d850c9c2cc9b2c0418cb0ab7cbbef97ecb54ccd7/README.md)。引用时请写明原题、章节或定理号及对应的 Git 提交，以免把后续稿件的范围归给早期版本。

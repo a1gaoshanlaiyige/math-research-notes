@@ -1,9 +1,13 @@
-# 可复算研究归档
+# 研究归档的分批记录
 
-这里索引近期归档的论文、可浏览源码和复算入口。原研究稿与旧版本保留在原位。
+[全部分科目录](../CATALOG.md) · [八篇导读](../guide/README.md) · [本次复算记录](../REPRODUCE.md) · [旧批次的 302 项校验和](SHA256SUMS)
 
-| 系列 | 当前可复算版本 | 核验范围 |
-|---|---|---|
+这里按最初的顺序保存 262 个入口，跨越几个历史批次。有些条目指向一组文章或一份源码包。后续新增的稿件和另外两个分支收录在分科目录中。
+
+原记录中有 126 行的三个字段只剩单字。本表按所链文件的一级标题恢复题名，为这些行补写中文主题，并以“题名补录”注明。原审读记录缺失之处不推定审读次数。其余行的内审表述沿用当时的记载，形式化范围以实际提供的源码和[复算记录](../REPRODUCE.md)为准。
+
+| 系列或原题 | 主题与版本 | 核验记录 |
+| --- | --- | --- |
 | [二元 jet](../k-theory/binary-jets/README.md) | 计数 v2、误收位置、真峰 v2、四位结构与精确搜索 | 纸面证明经内部独立审读，附复算；无 Lean 或外审 |
 | [BCK 八位擦除：全规模](../combinatorics/bck-erasure-lean/all/README.md) | 任意变量规模与任意预定混合模式；保留 G31、G40 | Lean 4.26.0，230 源、328 项公理检查独立复跑 |
 | [PA／Goodstein](../logic/pa-goodstein/README.md) | v0.21–v0.23，保留 v0.10 | v0.21 的二进制算法过 Lean；v0.22–23 是纸面证明与 Python |
@@ -129,132 +133,132 @@
 | [从单侧 Farey 标长恢复凸台球局部正规形](../dynamical-systems/a-single-farey-sequence-and-the-local-normal-form-of-a-convex-billiard.md) | 唯一双曲极大轨；推到桌形还须额外对称及非退化。 | 两人内审候选；未外审、未形式化 |
 | [罕见反馈控制的单切与双切](../information-theory/one-cut-or-two-in-a-rare-feedback-event.md) | 连续模型中单切损失出现在三次；不外推有限码。 | 两人内审候选；未外审、未形式化 |
 | [从稀疏标长恢复凸台球的接轨链](../dynamical-systems/recovering-a-whole-chain-of-saddle-connections-from-maximal-marked-lengths.md) | 唯一横截接轨与双曲条件；不是一般整桌形状刚性。 | 两人内审候选；未外审、未形式化 |
-| [二](../combinatorics/two-generic-contractions-of-a-binary-quartic.md) | 元 | 四 |
-| [稀](../information-theory/fixed-score-bins-in-a-rare-feedback-event.md) | 反 | 馈 |
-| [两](../dynamical-systems/a-double-farey-test-for-analytic-billiards-even-at-a-linear-saddle.md) | 条 |   |
-| [台](../dynamical-systems/an-inverse-test-at-a-tangent-billiard-connection.md) | 球 | 相 |
-| [生](../combinatorics/how-far-the-mirror-bound-is-sharp-at-a-birthday-collision.md) | 日 | 碰 |
-| [W](../combinatorics/directions-outside-the-odd-frequencies-of-a-walsh-sum.md) | a | l |
-| [共](../information-theory/a-phase-gain-for-shared-score-grids.md) | 用 | 分 |
-| [相](../dynamical-systems/sparse-marked-lengths-at-a-chain-of-tangent-billiard-orbits.md) | 切 | 台 |
-| [相](../dynamical-systems/two-regular-rays-at-a-tangent-billiard-connection.md) | 切 | 接 |
-| [奇](../information-theory/the-price-of-row-variance-in-a-singular-channel.md) | 异 | 信 |
-| [稀](../dynamical-systems/a-sparse-star-spectrum-detects-analytic-deformations-of-an-ellipse.md) | 疏 | 星 |
-| [哪](../dynamical-systems/which-inscribed-stars-single-out-an-ellipse.md) | 些 | 内 |
-| [延](../information-theory/how-late-can-the-feedback-arrive.md) | 迟 | 反 |
-| [第](../combinatorics/the-seven-extremal-forms-of-a-fifth-walsh-layer.md) | 五 | 层 |
-| [奇](../dynamical-systems/odd-and-even-poncelet-spectra.md) | 偶 |   |
-| [独](../information-theory/when-independent-grid-phases-are-optimal.md) | 立 | 网 |
-| [台](../dynamical-systems/passing-through-a-resonant-ray-of-a-billiard-connection.md) | 球 | 接 |
-| [W](../combinatorics/the-midpoint-jump-with-growing-walsh-sparsity.md) | a | l |
-| [宽](../dynamical-systems/recognizing-an-ellipse-from-arbitrarily-sparse-stars-in-a-wide-analytic-strip.md) | 解 | 析 |
-| [双](../dynamical-systems/the-one-short-wait-inside-a-double-farey-test.md) | 层 |   |
-| [需](../information-theory/how-many-times-must-the-receiver-speak.md) | 要 | 多 |
-| [不](../dynamical-systems/the-short-wait-at-a-tangent-connection-of-unequal-slopes.md) | 等 | 斜 |
-| [最](../combinatorics/crossings-and-five-windows-for-walsh-sampling-up-to-sixty-three-terms.md) | 多 |   |
-| [用](../combinatorics/counting-walsh-supports-by-random-projections.md) | 随 | 机 |
-| [两](../dynamical-systems/two-polygon-deficits-characterize-ellipses.md) | 个 | 多 |
-| [例](../dynamical-systems/the-exceptional-ellipses-have-transcendental-axis-ratios.md) | 外 | 椭 |
-| [内](../dynamical-systems/the-resonance-branches-of-inscribed-stars.md) | 接 | 星 |
-| [网](../information-theory/independent-phases-on-a-network-of-grids.md) | 格 | 网 |
-| [台](../dynamical-systems/a-four-excursion-test-for-the-marked-germ-of-a-convex-billiard.md) | 球 | 接 |
-| [整](../information-theory/a-geometric-schedule-for-full-feedback-packets.md) | 包 | 反 |
-| [双](../combinatorics/two-sided-compression-and-superlinear-walsh-sparsity.md) | 侧 | 压 |
-| [共](../dynamical-systems/how-stability-fails-at-a-resonant-ellipse.md) | 振 | 椭 |
-| [椭](../dynamical-systems/a-lame-spectrum-for-elliptic-billiard-comparisons.md) | 圆 | 台 |
-| [整](../information-theory/phase-locking-at-an-integer-grid-resonance.md) | 数 | 网 |
-| [同](../dynamical-systems/two-lists-with-the-same-excursion-count-in-an-analytic-billiard.md) | 一 | 远 |
-| [接](../information-theory/when-should-the-receiver-choose-its-next-call.md) | 收 | 方 |
-| [H](../combinatorics/compressing-walsh-spectra-in-hamming-balls.md) | a | m |
-| [台](../dynamical-systems/a-sharp-small-divisor-law-for-the-actual-billiard-maximum.md) | 球 | 最 |
-| [用](../dynamical-systems/two-real-rotation-numbers-single-out-a-noncircular-ellipse.md) | 两 | 个 |
-| [单](../dynamical-systems/a-single-list-and-the-first-interaction-between-excursions.md) | 列 | 标 |
-| [网](../information-theory/a-cubic-offset-inside-the-phase-locking-window.md) | 格 | 锁 |
-| [择](../information-theory/why-a-timed-pulse-can-beat-an-appointed-packet.md) | 时 | 空 |
-| [W](../combinatorics/iterated-folds-for-a-walsh-sum-and-its-zero-set.md) | a | l |
-| [双](../dynamical-systems/near-first-order-stability-from-two-real-billiard-marks.md) | 台 | 球 |
-| [非](../dynamical-systems/one-sparse-sequence-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
-| [半](../information-theory/alternating-strains-at-a-half-integer-grid-resonance.md) | 整 | 数 |
-| [共](../number-theory/a-common-set-of-inputs-for-exact-mahler-types.md) | 同 | 输 |
-| [一](../information-theory/one-ring-can-be-worth-a-power-of-the-logarithm.md) | 次 | 空 |
-| [平](../combinatorics/weighted-thinning-at-the-square-root-scale-for-walsh-sampling.md) | 方 | 根 |
-| [两](../dynamical-systems/every-distinct-pair-of-elliptic-billiard-clocks-expands-and-acts-minimally.md) | 种 | 椭 |
-| [非](../dynamical-systems/an-odd-number-of-excursions-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
-| [平](../information-theory/a-jump-in-speed-at-a-flat-first-variation.md) | 坦 | 一 |
-| [双](../dynamical-systems/one-trace-splits-the-two-excursions-of-a-marked-billiard-polygon.md) | 远 | 行 |
-| [高](../information-theory/how-much-of-a-gaussian-mixture-can-hide-in-its-tail.md) | 斯 | 混 |
-| [单](../number-theory/one-pole-and-the-field-of-pure-mahler-type.md) | 极 | 点 |
-| [定](../number-theory/projective-degree-as-an-exact-mahler-type.md) | 义 | 在 |
-| [择](../information-theory/a-ceiling-on-the-value-of-a-timed-pulse.md) | 时 | 空 |
-| [W](../combinatorics/a-mask-for-each-minority-in-walsh-sampling.md) | a | l |
-| [有](../dynamical-systems/the-logarithmic-loss-is-sharp-for-two-finite-order-analytic-circle-maps.md) | 限 | 阶 |
-| [二](../dynamical-systems/sharp-two-polygon-stability-at-the-circle-for-dyadic-denominators.md) | 幂 | 分 |
-| [台](../dynamical-systems/splitting-a-wait-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 球 | 标 |
-| [双](../information-theory/a-three-parameter-transition-in-the-locking-of-two-grids.md) | 网 | 格 |
-| [等](../dynamical-systems/matching-two-normal-charts-at-a-tangency-of-equal-slopes.md) | 斜 | 率 |
-| [开](../dynamical-systems/analytic-conjugacy-near-the-whole-trapped-set-of-an-open-billiard.md) | 放 | 台 |
-| [六](../dynamical-systems/a-six-bounce-response-determines-three-analytic-scatterers.md) | 碰 | 轨 |
-| [用](../information-theory/cancel-the-rare-word.md) | 一 | 次 |
-| [W](../combinatorics/the-falling-factorial-window-for-sparse-walsh-sampling.md) | a | l |
-| [两](../dynamical-systems/two-elliptic-billiard-steps-approximate-arbitrary-motions-on-a-short-arc.md) | 种 | 椭 |
-| [奇](../dynamical-systems/an-odd-prime-changes-the-sharp-polygon-stability-exponent.md) | 素 | 数 |
-| [双](../dynamical-systems/the-outer-sheets-of-a-double-farey-test.md) | 层 |   |
-| [双](../dynamical-systems/a-transverse-connection-from-the-two-excursion-list-alone.md) | 远 | 行 |
-| [各](../information-theory/a-common-strip-for-anisotropic-gaussian-deconvolution.md) | 向 | 异 |
-| [隐](../information-theory/the-logarithmic-power-in-a-hidden-gaussian-tail.md) | 藏 | 高 |
-| [双](../information-theory/a-reciprocal-phase-in-the-fourth-order-cost-of-two-grids.md) | 网 | 格 |
-| [由](../dynamical-systems/a-complex-annulus-from-the-diameter-germ-of-an-elliptic-billiard.md) | 椭 | 圆 |
-| [任](../dynamical-systems/moving-any-one-of-three-scatterers-in-a-marked-length-experiment.md) | 选 | 一 |
-| [静](../dynamical-systems/one-visit-or-two-the-precision-of-a-static-billiard-measurement.md) | 态 | 台 |
-| [双](../dynamical-systems/a-diagonal-in-the-double-farey-spectrum-of-a-convex-billiard.md) |   | F |
-| [W](../combinatorics/beyond-the-square-root-window-in-sparse-walsh-sampling.md) | a | l |
-| [低](../dynamical-systems/sharp-polygon-stability-with-a-dyadic-first-denominator.md) | 二 | 赋 |
-| [小](../dynamical-systems/a-coercive-real-and-complex-energy-for-an-ellipse-of-small-eccentricity.md) | 偏 | 心 |
-| [隐](../information-theory/a-hidden-tail-across-the-focus-and-the-major-axis.md) | 藏 | 尾 |
-| [倒](../information-theory/all-rational-locks-of-a-reciprocal-grid-phase.md) | 数 | 网 |
-| [固](../information-theory/an-unbounded-gap-at-fixed-alphabet-size.md) | 定 | 信 |
-| [一](../information-theory/a-disk-bound-for-one-event.md) | 次 | 择 |
-| [一](../dynamical-systems/one-ray-of-lengths-at-a-billiard-homoclinic-orbit.md) | 条 | 标 |
-| [任](../dynamical-systems/a-sparse-family-of-maximal-stars-identifies-a-slightly-eccentric-ellipse.md) | 稀 | 奇 |
-| [低](../dynamical-systems/when-the-lower-valuation-polygon-has-an-odd-factor.md) | 二 | 赋 |
-| [稀](../combinatorics/deleting-one-bit-in-a-sparse-walsh-sum.md) | 疏 |   |
-| [一](../information-theory/the-exact-value-of-one-ring.md) | 次 | 空 |
-| [重](../information-theory/when-changing-the-entire-mixing-law-no-longer-helps.md) | 排 | 混 |
-| [最](../information-theory/a-periodic-factor-in-the-largest-hidden-gaussian-tail.md) | 大 | 隐 |
-| [隐](../information-theory/sine-and-airy-laws-for-hidden-gaussian-mass.md) | 藏 | 高 |
-| [非](../dynamical-systems/one-mark-per-scale-at-a-nonlinear-billiard-saddle.md) | 线 | 性 |
-| [开](../dynamical-systems/exact-coincidences-at-the-logarithmic-offset-of-an-open-billiard.md) | 放 | 台 |
-| [两](../dynamical-systems/two-real-nodes-and-the-two-excursion-test-for-an-analytic-billiard.md) | 实 | 节 |
-| [三](../dynamical-systems/three-visits-to-an-unknown-analytic-scatterer.md) | 次 | 访 |
-| [内](../dynamical-systems/what-precision-buys-in-the-longest-stars-of-an-ellipse.md) | 含 | 先 |
-| [任](../dynamical-systems/a-thin-marked-spectrum-for-every-noncircular-ellipse.md) | 意 | 非 |
-| [1](../dynamical-systems/the-critical-order-39-over-40-for-twelve-edges-paired-with-eight-or-twenty-four.md) | 2 |   |
-| [奇](../dynamical-systems/odd-order-rotation-jets-give-high-order-cancellation-between-two-polygon-clocks.md) | 数 | 阶 |
-| [W](../combinatorics/nearby-witnesses-and-the-sublinear-walsh-window.md) | a | l |
-| [取](../information-theory/the-noise-inside-the-cancelled-word.md) | 消 | 稀 |
-| [椭](../information-theory/a-half-line-law-at-the-end-of-the-ellipse.md) | 圆 | 长 |
-| [最](../information-theory/when-the-optimal-testing-error-oscillates.md) | 优 | 检 |
-| [解](../dynamical-systems/almost-invisible-perturbations-of-an-analytic-billiard.md) | 析 | 台 |
-| [稀](../dynamical-systems/moving-the-rotation-number-in-a-sparse-marked-length-test.md) | 疏 | 标 |
-| [稀](../dynamical-systems/at-most-two-local-dynamics-from-sparse-billiard-lengths.md) | 疏 | 标 |
-| [单](../dynamical-systems/three-unknown-obstacles-from-a-single-visit.md) | 访 | 数 |
-| [沿](../dynamical-systems/moving-one-scatterer-on-a-straight-line.md) | 直 | 线 |
-| [有](../dynamical-systems/the-precision-of-finitely-many-visits-to-an-analytic-scatterer.md) | 限 | 多 |
-| [固](../dynamical-systems/the-ellipse-locally-minimizes-perimeter-at-fixed-diameter-germ.md) | 定 | 直 |
-| [奇](../dynamical-systems/a-cubic-parity-obstruction-for-polygon-pairs-with-odd-part-three.md) | 部 | 为 |
-| [2](../dynamical-systems/high-order-odd-relations-for-twenty-and-forty-edges.md) | 0 |   |
-| [趋](../combinatorics/reading-one-fewer-layer-for-sparse-walsh-sampling.md) | 零 | 密 |
-| [不](../combinatorics/counting-real-walsh-sums-without-recording-their-amplitudes.md) | 记 | 录 |
-| [近](../information-theory/why-nearby-reports-cannot-multiply-an-extreme.md) | 邻 | 回 |
-| [椭](../information-theory/critical-power-beyond-the-ellipse.md) | 圆 | 区 |
-| [同](../information-theory/two-ways-of-charging-the-same-kernel.md) | 一 | 核 |
-| [例](../dynamical-systems/exactly-equal-marked-perimeters-on-an-exceptional-diagonal.md) | 外 | 台 |
-| [解](../dynamical-systems/how-many-marked-lengths-an-analytic-family-needs.md) | 析 | 族 |
-| [一](../dynamical-systems/a-single-analytic-arc-and-a-single-billiard-word.md) | 条 | 解 |
-| [用](../dynamical-systems/how-many-visits-to-an-analytic-scatterer-use-the-available-precision.md) | 足 | 精 |
-| [静](../dynamical-systems/paying-for-the-collisions-in-a-static-billiard-experiment.md) | 态 | 台 |
-| [无](../dynamical-systems/an-irrational-mark-and-the-local-geometry-of-a-billiard-connection.md) | 理 | 标 |
-| [无](../dynamical-systems/an-irrational-mark-and-the-local-geometry-of-a-billiard-connection-part-ii.md) | 理 | 标 |
+| [二元四次式的两次一般收缩](../combinatorics/two-generic-contractions-of-a-binary-quartic.md) | 二元四次式在两次一般收缩下的信息 | 题名补录 |
+| [Fixed score bins in a rare feedback event](../information-theory/fixed-score-bins-in-a-rare-feedback-event.md) | 罕见反馈事件中的固定评分分箱 | 题名补录 |
+| [A double Farey test for analytic billiards, even at a linear saddle](../dynamical-systems/a-double-farey-test-for-analytic-billiards-even-at-a-linear-saddle.md) | 线性鞍点处的双 Farey 检验 | 题名补录 |
+| [An inverse test at a tangent billiard connection](../dynamical-systems/an-inverse-test-at-a-tangent-billiard-connection.md) | 台球相切连接的逆问题 | 题名补录 |
+| [How far the mirror bound is sharp at a birthday collision](../combinatorics/how-far-the-mirror-bound-is-sharp-at-a-birthday-collision.md) | 生日碰撞的镜像界在哪些范围可达 | 题名补录 |
+| [奇频率以外的方向](../combinatorics/directions-outside-the-odd-frequencies-of-a-walsh-sum.md) | Walsh 和中不属于奇频率的方向 | 题名补录 |
+| [A phase gain for shared score grids](../information-theory/a-phase-gain-for-shared-score-grids.md) | 共用评分网格的相位收益 | 题名补录 |
+| [Sparse marked lengths at a chain of tangent billiard orbits](../dynamical-systems/sparse-marked-lengths-at-a-chain-of-tangent-billiard-orbits.md) | 相切轨道链上的稀疏标长 | 题名补录 |
+| [Two regular rays at a tangent billiard connection](../dynamical-systems/two-regular-rays-at-a-tangent-billiard-connection.md) | 相切连接中的两条正则射线 | 题名补录 |
+| [The price of row variance in a singular channel](../information-theory/the-price-of-row-variance-in-a-singular-channel.md) | 奇异信道中的逐行方差代价 | 题名补录 |
+| [A sparse star spectrum detects analytic deformations of an ellipse](../dynamical-systems/a-sparse-star-spectrum-detects-analytic-deformations-of-an-ellipse.md) | 以稀疏星形谱检测椭圆的解析形变 | 题名补录 |
+| [Which inscribed stars single out an ellipse?](../dynamical-systems/which-inscribed-stars-single-out-an-ellipse.md) | 哪些内接星形能识别椭圆 | 题名补录 |
+| [How late can the feedback arrive?](../information-theory/how-late-can-the-feedback-arrive.md) | 反馈最迟何时到达 | 题名补录 |
+| [第五个 Walsh 层的七种极值形](../combinatorics/the-seven-extremal-forms-of-a-fifth-walsh-layer.md) | 第五层 Walsh 极值构型的七种形状 | 题名补录 |
+| [Odd and even Poncelet spectra: a sharp division at $`q-2p=2`$](../dynamical-systems/odd-and-even-poncelet-spectra.md) | 奇偶 Poncelet 谱在 q−2p＝2 处的分界 | 题名补录 |
+| [When independent grid phases are optimal](../information-theory/when-independent-grid-phases-are-optimal.md) | 网格之间独立选择相位的最优条件 | 题名补录 |
+| [Passing through a resonant ray of a billiard connection](../dynamical-systems/passing-through-a-resonant-ray-of-a-billiard-connection.md) | 如何穿过连接中的共振射线 | 题名补录 |
+| [稀疏度增长时的 Walsh 取样中点](../combinatorics/the-midpoint-jump-with-growing-walsh-sparsity.md) | 增长稀疏度下的 Walsh 采样中点 | 题名补录 |
+| [Recognizing an ellipse from arbitrarily sparse stars in a wide analytic strip](../dynamical-systems/recognizing-an-ellipse-from-arbitrarily-sparse-stars-in-a-wide-analytic-strip.md) | 宽解析条带与任意稀疏的星形观测 | 题名补录 |
+| [The one short wait inside a double Farey test](../dynamical-systems/the-one-short-wait-inside-a-double-farey-test.md) | 双 Farey 检验中的一次短等待 | 题名补录 |
+| [How many times must the receiver speak?](../information-theory/how-many-times-must-the-receiver-speak.md) | 接收方必须回传多少次 | 题名补录 |
+| [The short wait at a tangent connection of unequal slopes](../dynamical-systems/the-short-wait-at-a-tangent-connection-of-unequal-slopes.md) | 两端斜率不同的相切连接与短等待 | 题名补录 |
+| [交叉与五扇窗：五十六至六十三项 Walsh 取样](../combinatorics/crossings-and-five-windows-for-walsh-sampling-up-to-sixty-three-terms.md) | 56 至 63 项 Walsh 取样的交叉和五个窗口 | 题名补录 |
+| [用随机投影给 Walsh 频率表计数](../combinatorics/counting-walsh-supports-by-random-projections.md) | 用坐标投影估计频率表的总数 | 题名补录 |
+| [Two polygon deficits characterize ellipses](../dynamical-systems/two-polygon-deficits-characterize-ellipses.md) | 两种内接多边形的周长亏损与椭圆识别 | 题名补录 |
+| [The exceptional ellipses have transcendental axis ratios](../dynamical-systems/the-exceptional-ellipses-have-transcendental-axis-ratios.md) | 例外椭圆的轴比及其超越性 | 题名补录 |
+| [The resonance branches of inscribed stars](../dynamical-systems/the-resonance-branches-of-inscribed-stars.md) | 内接星形的共振分支 | 题名补录 |
+| [Independent phases on a network of grids](../information-theory/independent-phases-on-a-network-of-grids.md) | 网格网络中的独立相位 | 题名补录 |
+| [A four-excursion test for the marked germ of a convex billiard](../dynamical-systems/a-four-excursion-test-for-the-marked-germ-of-a-convex-billiard.md) | 用四次离开与返回检验局部标长 | 题名补录 |
+| [A geometric schedule for full feedback packets](../information-theory/a-geometric-schedule-for-full-feedback-packets.md) | 完整反馈包的几何时间表 | 题名补录 |
+| [双侧压缩与超过查询重量的 Walsh 稀疏度](../combinatorics/two-sided-compression-and-superlinear-walsh-sparsity.md) | 双侧压缩和稀疏度高于查询重量的情形 | 题名补录 |
+| [How stability fails at a resonant ellipse](../dynamical-systems/how-stability-fails-at-a-resonant-ellipse.md) | 共振椭圆的稳定性为何失效 | 题名补录 |
+| [A Lamé spectrum for elliptic billiard comparisons](../dynamical-systems/a-lame-spectrum-for-elliptic-billiard-comparisons.md) | 比较椭圆台球所用的 Lamé 谱 | 题名补录 |
+| [Phase locking at an integer grid resonance](../information-theory/phase-locking-at-an-integer-grid-resonance.md) | 网格整数共振时的相位锁定 | 题名补录 |
+| [Two lists with the same excursion count in an analytic billiard](../dynamical-systems/two-lists-with-the-same-excursion-count-in-an-analytic-billiard.md) | 离开次数相同的两组台球标长 | 题名补录 |
+| [When should the receiver choose its next call?](../information-theory/when-should-the-receiver-choose-its-next-call.md) | 接收方何时应选定下一次回传 | 题名补录 |
+| [在 Hamming 球中压缩 Walsh 频谱](../combinatorics/compressing-walsh-spectra-in-hamming-balls.md) | 汉明球上的频谱压缩 | 题名补录 |
+| [A sharp small-divisor law for the actual billiard maximum](../dynamical-systems/a-sharp-small-divisor-law-for-the-actual-billiard-maximum.md) | 真正取最大值后的台球小除数估计 | 题名补录 |
+| [Two real rotation numbers single out a noncircular ellipse](../dynamical-systems/two-real-rotation-numbers-single-out-a-noncircular-ellipse.md) | 用两个实转数识别非圆椭圆 | 题名补录 |
+| [A single list and the first interaction between excursions](../dynamical-systems/a-single-list-and-the-first-interaction-between-excursions.md) | 单列标长中的首次相互作用 | 题名补录 |
+| [A cubic offset inside the phase-locking window](../information-theory/a-cubic-offset-inside-the-phase-locking-window.md) | 锁相窗口内的三次偏移 | 题名补录 |
+| [Why a timed pulse can beat an appointed packet](../information-theory/why-a-timed-pulse-can-beat-an-appointed-packet.md) | 可选时刻的脉冲何时胜过定时数据包 | 题名补录 |
+| [折叠一份 Walsh 和：假频率也可以先减去](../combinatorics/iterated-folds-for-a-walsh-sum-and-its-zero-set.md) | 折叠 Walsh 和时预先消去假频率 | 题名补录 |
+| [Near first-order stability from two real billiard marks](../dynamical-systems/near-first-order-stability-from-two-real-billiard-marks.md) | 两个实标记给出的近一阶稳定性 | 题名补录 |
+| [One sparse sequence at a nonlinear billiard saddle](../dynamical-systems/one-sparse-sequence-at-a-nonlinear-billiard-saddle.md) | 非线性台球鞍点处的一条稀疏序列 | 题名补录 |
+| [Alternating strains at a half-integer grid resonance](../information-theory/alternating-strains-at-a-half-integer-grid-resonance.md) | 网格半整数共振时的交替形变 | 题名补录 |
+| [A common set of inputs for exact Mahler types](../number-theory/a-common-set-of-inputs-for-exact-mahler-types.md) | 多种精确 Mahler 类型共用的输入集合 | 题名补录 |
+| [One ring can be worth a power of the logarithm](../information-theory/one-ring-can-be-worth-a-power-of-the-logarithm.md) | 一次回传带来的对数幂收益 | 题名补录 |
+| [Walsh 取样平方根尺度的加权薄化](../combinatorics/weighted-thinning-at-the-square-root-scale-for-walsh-sampling.md) | 平方根尺度上的加权抽稀 | 题名补录 |
+| [Every distinct pair of elliptic billiard clocks expands and acts minimally](../dynamical-systems/every-distinct-pair-of-elliptic-billiard-clocks-expands-and-acts-minimally.md) | 两个不同的椭圆台球步进所生成的作用 | 题名补录 |
+| [An odd number of excursions at a nonlinear billiard saddle](../dynamical-systems/an-odd-number-of-excursions-at-a-nonlinear-billiard-saddle.md) | 非线性鞍点与奇数次离开 | 题名补录 |
+| [A jump in speed at a flat first variation](../information-theory/a-jump-in-speed-at-a-flat-first-variation.md) | 一阶变分退化时的速率跳变 | 题名补录 |
+| [One trace splits the two excursions of a marked billiard polygon](../dynamical-systems/one-trace-splits-the-two-excursions-of-a-marked-billiard-polygon.md) | 用一条迹分开多边形中的两次离开 | 题名补录 |
+| [How much of a Gaussian mixture can hide in its tail?](../information-theory/how-much-of-a-gaussian-mixture-can-hide-in-its-tail.md) | 高斯混合分布的尾部可以隐藏多少质量 | 题名补录 |
+| [One pole and the field of pure Mahler type](../number-theory/one-pole-and-the-field-of-pure-mahler-type.md) | 单个极点与纯 Mahler 类型生成的域 | 题名补录 |
+| [Projective degree as an exact Mahler type](../number-theory/projective-degree-as-an-exact-mahler-type.md) | 射影次数与精确 Mahler 类型 | 题名补录 |
+| [A ceiling on the value of a timed pulse](../information-theory/a-ceiling-on-the-value-of-a-timed-pulse.md) | 一次定时脉冲的收益上限 | 题名补录 |
+| [用少数侧掩码消去 Walsh 取样中的对数](../combinatorics/a-mask-for-each-minority-in-walsh-sampling.md) | 给少数侧配掩码以去掉采样中的对数因子 | 题名补录 |
+| [The logarithmic loss is sharp for two finite-order analytic circle maps](../dynamical-systems/the-logarithmic-loss-is-sharp-for-two-finite-order-analytic-circle-maps.md) | 两个有限阶解析圆映射的对数损失 | 题名补录 |
+| [Sharp two-polygon stability at the circle for dyadic denominators](../dynamical-systems/sharp-two-polygon-stability-at-the-circle-for-dyadic-denominators.md) | 分母为二次幂时圆附近的双多边形稳定性 | 题名补录 |
+| [Splitting a wait in the marked length spectrum of a convex billiard](../dynamical-systems/splitting-a-wait-in-the-marked-length-spectrum-of-a-convex-billiard.md) | 在凸台球标长谱中拆分等待时间 | 题名补录 |
+| [A three-parameter transition in the locking of two grids](../information-theory/a-three-parameter-transition-in-the-locking-of-two-grids.md) | 两张网格锁相的三参数过渡 | 题名补录 |
+| [Matching two normal charts at a tangency of equal slopes](../dynamical-systems/matching-two-normal-charts-at-a-tangency-of-equal-slopes.md) | 等斜率相切处两张正规坐标图的拼接 | 题名补录 |
+| [Analytic conjugacy near the whole trapped set of an open billiard](../dynamical-systems/analytic-conjugacy-near-the-whole-trapped-set-of-an-open-billiard.md) | 开放台球整个受困集附近的解析共轭 | 题名补录 |
+| [A six-bounce response determines three analytic scatterers](../dynamical-systems/a-six-bounce-response-determines-three-analytic-scatterers.md) | 平移障碍物并观测六次碰撞的长度响应 | 题名补录 |
+| [Cancel the rare word](../information-theory/cancel-the-rare-word.md) | 用一次响铃取消稀有消息的后续计划 | 题名补录 |
+| [穿过 Walsh 取样的平方根临界窗](../combinatorics/the-falling-factorial-window-for-sparse-walsh-sampling.md) | 跨过 Walsh 取样的平方根临界范围 | 题名补录 |
+| [Two elliptic billiard steps approximate arbitrary motions on a short arc](../dynamical-systems/two-elliptic-billiard-steps-approximate-arbitrary-motions-on-a-short-arc.md) | 两个椭圆台球步进在短弧上逼近运动 | 题名补录 |
+| [An odd prime changes the sharp polygon stability exponent](../dynamical-systems/an-odd-prime-changes-the-sharp-polygon-stability-exponent.md) | 奇素因子怎样改变多边形稳定性指数 | 题名补录 |
+| [The outer sheets of a double Farey test](../dynamical-systems/the-outer-sheets-of-a-double-farey-test.md) | 双 Farey 检验的外层分支 | 题名补录 |
+| [A transverse connection from the two-excursion list alone](../dynamical-systems/a-transverse-connection-from-the-two-excursion-list-alone.md) | 仅用两次离开的标长表恢复横截连接 | 题名补录 |
+| [A common strip for anisotropic Gaussian deconvolution](../information-theory/a-common-strip-for-anisotropic-gaussian-deconvolution.md) | 各向异性高斯反卷积的公共条带 | 题名补录 |
+| [The logarithmic power in a hidden Gaussian tail](../information-theory/the-logarithmic-power-in-a-hidden-gaussian-tail.md) | 隐藏高斯尾部的对数幂 | 题名补录 |
+| [A reciprocal phase in the fourth-order cost of two grids](../information-theory/a-reciprocal-phase-in-the-fourth-order-cost-of-two-grids.md) | 双网格的四次代价与倒数相位 | 题名补录 |
+| [A complex annulus from the diameter germ of an elliptic billiard](../dynamical-systems/a-complex-annulus-from-the-diameter-germ-of-an-elliptic-billiard.md) | 由直径附近的局部动力学构造复环域 | 题名补录 |
+| [Moving any one of three scatterers in a marked-length experiment](../dynamical-systems/moving-any-one-of-three-scatterers-in-a-marked-length-experiment.md) | 三座障碍物中任意移动一座的观测 | 题名补录 |
+| [One visit or two: the precision of a static billiard measurement](../dynamical-systems/one-visit-or-two-the-precision-of-a-static-billiard-measurement.md) | 静态台球实验中访问一次和两次的精度 | 题名补录 |
+| [A diagonal in the double Farey spectrum of a convex billiard](../dynamical-systems/a-diagonal-in-the-double-farey-spectrum-of-a-convex-billiard.md) | 凸台球双 Farey 谱的一条对角线 | 题名补录 |
+| [在平方根窗外命中稀疏 Walsh 和](../combinatorics/beyond-the-square-root-window-in-sparse-walsh-sampling.md) | 超出平方根窗口后的稀疏 Walsh 命中集 | 题名补录 |
+| [Sharp polygon stability with a dyadic first denominator](../dynamical-systems/sharp-polygon-stability-with-a-dyadic-first-denominator.md) | 第一个分母为二次幂时的多边形稳定性 | 题名补录 |
+| [A coercive real and complex energy for an ellipse of small eccentricity](../dynamical-systems/a-coercive-real-and-complex-energy-for-an-ellipse-of-small-eccentricity.md) | 小偏心率椭圆的实能量和复能量 | 题名补录 |
+| [A hidden tail across the focus and the major axis](../information-theory/a-hidden-tail-across-the-focus-and-the-major-axis.md) | 焦点与长轴附近的隐藏尾部 | 题名补录 |
+| [All rational locks of a reciprocal grid phase](../information-theory/all-rational-locks-of-a-reciprocal-grid-phase.md) | 倒数网格相位的全部有理锁定 | 题名补录 |
+| [An unbounded gap at fixed alphabet size](../information-theory/an-unbounded-gap-at-fixed-alphabet-size.md) | 固定字母表大小下无界的差距 | 题名补录 |
+| [A disk bound for one event](../information-theory/a-disk-bound-for-one-event.md) | 响铃时的得分与未执行计划的圆盘约束 | 题名补录 |
+| [One ray of lengths at a billiard homoclinic orbit](../dynamical-systems/one-ray-of-lengths-at-a-billiard-homoclinic-orbit.md) | 同宿轨道的一条标长射线 | 题名补录 |
+| [A sparse family of maximal stars identifies a slightly eccentric ellipse](../dynamical-systems/a-sparse-family-of-maximal-stars-identifies-a-slightly-eccentric-ellipse.md) | 用稀疏极大星形识别小偏心率椭圆 | 题名补录 |
+| [When the lower-valuation polygon has an odd factor](../dynamical-systems/when-the-lower-valuation-polygon-has-an-odd-factor.md) | 赋值较低的多边形含有奇因子的情形 | 题名补录 |
+| [稀疏 Walsh 和中只删一位](../combinatorics/deleting-one-bit-in-a-sparse-walsh-sum.md) | 稀疏频谱中只删一位 | 题名补录 |
+| [The exact value of one ring](../information-theory/the-exact-value-of-one-ring.md) | 一次响铃的精确价值 | 题名补录 |
+| [When changing the entire mixing law no longer helps](../information-theory/when-changing-the-entire-mixing-law-no-longer-helps.md) | 改变整个混合律也无法继续改进的情形 | 题名补录 |
+| [A periodic factor in the largest hidden Gaussian tail](../information-theory/a-periodic-factor-in-the-largest-hidden-gaussian-tail.md) | 可隐藏高斯尾部极值中的周期因子 | 题名补录 |
+| [Sine and Airy laws for hidden Gaussian mass](../information-theory/sine-and-airy-laws-for-hidden-gaussian-mass.md) | 隐藏高斯质量的正弦律与 Airy 律 | 题名补录 |
+| [One mark per scale at a nonlinear billiard saddle](../dynamical-systems/one-mark-per-scale-at-a-nonlinear-billiard-saddle.md) | 非线性鞍点的每个尺度只测一个标记 | 题名补录 |
+| [Exact coincidences at the logarithmic offset of an open billiard](../dynamical-systems/exact-coincidences-at-the-logarithmic-offset-of-an-open-billiard.md) | 开放台球对数偏移处的精确重合 | 题名补录 |
+| [Two real nodes and the two-excursion test for an analytic billiard](../dynamical-systems/two-real-nodes-and-the-two-excursion-test-for-an-analytic-billiard.md) | 两个实节点与两次离开的检验 | 题名补录 |
+| [Three visits to an unknown analytic scatterer](../dynamical-systems/three-visits-to-an-unknown-analytic-scatterer.md) | 对未知解析障碍物访问三次 | 题名补录 |
+| [What precision buys in the longest stars of an ellipse](../dynamical-systems/what-precision-buys-in-the-longest-stars-of-an-ellipse.md) | 椭圆最长星形的观测精度 | 题名补录 |
+| [A thin marked spectrum for every noncircular ellipse](../dynamical-systems/a-thin-marked-spectrum-for-every-noncircular-ellipse.md) | 任意非圆椭圆的稀疏标长谱 | 题名补录 |
+| [The critical order 39/40 for a twelve-edge polygon paired with eight or twenty-four edges](../dynamical-systems/the-critical-order-39-over-40-for-twelve-edges-paired-with-eight-or-twenty-four.md) | 十二边形配八边形或二十四边形的临界阶 39/40 | 题名补录 |
+| [Odd-order rotation jets give high-order cancellation between two polygon clocks](../dynamical-systems/odd-order-rotation-jets-give-high-order-cancellation-between-two-polygon-clocks.md) | 奇阶转动展开引起的高阶抵消 | 题名补录 |
+| [相近的见证与 Walsh 取样的整个次线性窗](../combinatorics/nearby-witnesses-and-the-sublinear-walsh-window.md) | 相近见证覆盖整个次线性取样窗口 | 题名补录 |
+| [The noise inside the cancelled word](../information-theory/the-noise-inside-the-cancelled-word.md) | 被抵消的稀有字中还剩下哪些噪声 | 题名补录 |
+| [A half-line law at the end of the ellipse](../information-theory/a-half-line-law-at-the-end-of-the-ellipse.md) | 椭圆端点处的半直线规律 | 题名补录 |
+| [When the optimal testing error oscillates](../information-theory/when-the-optimal-testing-error-oscillates.md) | 最优检验错误率何时出现振荡 | 题名补录 |
+| [Almost invisible perturbations of an analytic billiard](../dynamical-systems/almost-invisible-perturbations-of-an-analytic-billiard.md) | 几乎测不出的解析台球扰动 | 题名补录 |
+| [Moving the rotation number in a sparse marked length test](../dynamical-systems/moving-the-rotation-number-in-a-sparse-marked-length-test.md) | 稀疏标长检验中变化的转数 | 题名补录 |
+| [At most two local dynamics from sparse billiard lengths](../dynamical-systems/at-most-two-local-dynamics-from-sparse-billiard-lengths.md) | 稀疏标长留下的局部动力学至多两种 | 题名补录 |
+| [Three unknown obstacles from a single visit](../dynamical-systems/three-unknown-obstacles-from-a-single-visit.md) | 单次访问与三座未知障碍物 | 题名补录 |
+| [Moving one scatterer on a straight line](../dynamical-systems/moving-one-scatterer-on-a-straight-line.md) | 让一座障碍物沿直线移动 | 题名补录 |
+| [The precision of finitely many visits to an analytic scatterer](../dynamical-systems/the-precision-of-finitely-many-visits-to-an-analytic-scatterer.md) | 有限次访问未知解析障碍物的精度 | 题名补录 |
+| [The ellipse locally minimizes perimeter at fixed diameter germ](../dynamical-systems/the-ellipse-locally-minimizes-perimeter-at-fixed-diameter-germ.md) | 固定直径局部动力学时的椭圆周长 | 题名补录 |
+| [A cubic parity obstruction for polygon pairs with odd part three](../dynamical-systems/a-cubic-parity-obstruction-for-polygon-pairs-with-odd-part-three.md) | 奇数部分为三的多边形对与三次奇偶障碍 | 题名补录 |
+| [High-order odd relations for twenty and forty edges](../dynamical-systems/high-order-odd-relations-for-twenty-and-forty-edges.md) | 二十边形与四十边形的高阶奇关系 | 题名补录 |
+| [少读一层：稀行极限下的 Walsh 取样](../combinatorics/reading-one-fewer-layer-for-sparse-walsh-sampling.md) | 稀行极限下的少层取样 | 题名补录 |
+| [Counting real Walsh sums without recording their amplitudes](../combinatorics/counting-real-walsh-sums-without-recording-their-amplitudes.md) | 不记录振幅数值时怎样计算实 Walsh 和的种类 | 题名补录 |
+| [Why nearby reports cannot multiply an extreme](../information-theory/why-nearby-reports-cannot-multiply-an-extreme.md) | 相近的报告为何不能成倍放大极端事件 | 题名补录 |
+| [Critical power beyond the ellipse](../information-theory/critical-power-beyond-the-ellipse.md) | 椭圆以外的临界幂次 | 题名补录 |
+| [Two ways of charging the same kernel](../information-theory/two-ways-of-charging-the-same-kernel.md) | 同一核的两种计价方法 | 题名补录 |
+| [Exactly equal marked perimeters on an exceptional diagonal](../dynamical-systems/exactly-equal-marked-perimeters-on-an-exceptional-diagonal.md) | 例外对角线上的标记周长为何恰好相等 | 题名补录 |
+| [How many marked lengths an analytic family needs](../dynamical-systems/how-many-marked-lengths-an-analytic-family-needs.md) | 解析族需要多少个标记长度 | 题名补录 |
+| [A single analytic arc and a single billiard word](../dynamical-systems/a-single-analytic-arc-and-a-single-billiard-word.md) | 一段解析弧和一个台球碰撞序列 | 题名补录 |
+| [How many visits to an analytic scatterer use the available precision?](../dynamical-systems/how-many-visits-to-an-analytic-scatterer-use-the-available-precision.md) | 充分使用读数精度所需的访问次数 | 题名补录 |
+| [Paying for the collisions in a static billiard experiment](../dynamical-systems/paying-for-the-collisions-in-a-static-billiard-experiment.md) | 静态台球实验中碰撞次数的代价 | 题名补录 |
+| [An irrational mark and the local geometry of a billiard connection](../dynamical-systems/an-irrational-mark-and-the-local-geometry-of-a-billiard-connection.md) | 无理标记与连接附近的几何，上篇 | 题名补录 |
+| [An irrational mark and the local geometry of a billiard connection, Part II](../dynamical-systems/an-irrational-mark-and-the-local-geometry-of-a-billiard-connection-part-ii.md) | 无理标记与连接附近的几何，下篇 | 题名补录 |
 | [An arbitrarily sparse family of maximal stars determines every noncircular ellipse locally](../dynamical-systems/an-arbitrarily-sparse-family-of-maximal-stars-determines-every-noncircular-ellipse-locally.md) | 固定任意非圆参考椭圆，任给正解析条带宽和支撑函数差的一致界，实轴充分近；任无穷奇数子列上，绕 (q−1)/2 圈的内接 q 星形最大周长对每个 C>0 均相差 O_C(exp(−Cq)) 即合同。不假设对称，不用补测；非有限样本、非全局刚性。 | 独立内审；未外审、未形式化 |
 | [Two pivots for sparse walsh sampling](../combinatorics/two-pivots-for-sparse-walsh-sampling.md) | 实 Walsh 和 m 稀、d=⌊log₂m⌋≥2，t→∞、p=t/b→0、d log(2/p)=o(t) 时，重至多 t 的非适应命中清单最小长度渐近 b(b)_{d−1}/(t)_{d−1}（下降阶乘）。非高效算法，不称增长条件必要。 | 独立内审；未外审、未形式化 |
 | [The fair endpoint for counting sparse walsh sums](../combinatorics/the-fair-endpoint-for-counting-sparse-walsh-sums.md) | 在公平测度下，若 m 项 Walsh 和的非零输入之上闭集合体积至多 q，跨所有特征异于 2 的域合并频谱和非零输入集，计数对数为 O(mqb)。实联合符号同界；指定有限域计全值另加 mq log₂｜K｜。不以普通非零密度替代上闭体积。 | 独立内审；未外审、未形式化 |
@@ -267,4 +271,4 @@
 | [How short can the measured billiard words be](../dynamical-systems/how-short-can-the-measured-billiard-words-be.md) | 两座已知、第三座所在侧已知、固定解析界，单次读数绝对误差 exp(−H)。每词及总碰撞限额 B,T，b=min(B,T/H,H)≥C(log H)^{5/2}/loglog H 时，设 D log(b/D)=log H 取小根、L=log(b/D)，达 exp(−cH) 所需访次为 D+log₂L±O(1+D/L)（充分方向 N≥CH；必要方向假设有严格内点，含确定性自适应）。 | 独立内审；未外审、未形式化 |
 | [Rotational circles approaching the half turn need not imply an ellipse](../dynamical-systems/rotational-circles-approaching-the-half-turn-need-not-imply-an-ellipse.md) | 任一固定非圆椭圆的任意 C∞ 邻域内，构造不等宽、唯一最长双曲径、可双轴或无对称的光滑非椭圆，有单绕简单不变圈的无理旋转数从下趋 1/2。旧稿作者在撤稿说明中保留恒宽论证；本文另证恒宽机制（可解析）。不涉及凸焦散、全周期或解析不等宽情形。 | 独立内审；未外审、未形式化 |
 
-[本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
+[返回总目录](../CATALOG.md) · [核对本批校验和](SHA256SUMS)（路径相对仓库根目录）
