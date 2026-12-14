@@ -80,5 +80,12 @@
 | [最坏消息成功率的分数松弛](../information-theory/hard-positions-and-large-pools-in-minimum-success-coding.md) | 有限码长的 FPTAS 只针对分数值，不给显式码本。 | 三人内审候选；未外审、未形式化 |
 | [弱输出方向的二次代价](../information-theory/a-quadratic-price-for-a-weak-output-direction.md) | 先取码长极限；区分正方差价格与零价格。 | 双人内审候选；未外审、未形式化 |
 | [大字母表精确独立的门数首常数](../combinatorics/a-leading-constant-for-bounded-independence-on-large-alphabets.md) | 三个增长条件成立时首常数为一；不计种子抽样。 | 三人内审候选；未外审、未形式化 |
+| [名单成功率收敛速度的算术条件](../information-theory/the-arithmetic-speed-of-convergence-in-minimum-success-coding.md) | 代数列最大值有幂次误差；特定三行族出现任意慢收敛。 | 三人内审候选；未外审、未形式化 |
+| [直接逼近名单装包的极限函数](../information-theory/approximating-an-infinite-packing-profile-without-a-blocklength.md) | 固定字母表和合法输入；不是有限码长真实码值的 FPTAS。 | 三人内审候选；未外审、未形式化 |
+| [方差过渡区的因果噪声设计](../information-theory/causal-noise-design-at-a-variance-crossover.md) | 非高斯策略的改进；编码解释先取码长极限。 | 两人内审候选；未外审、未形式化 |
+| [长输出电路的 Hermite 窗口](../combinatorics/hermite-windows-for-the-cost-of-long-outputs.md) | 区分二点松弛的首项与真电路可达界。 | 三人内审候选；未外审、未形式化 |
+| [对数平均何时消去格相](../information-theory/when-logarithmic-averaging-erases-the-lattice-and-when-the-limit-jumps.md) | 高率确定性名单，保留有理共振例外与不连续点。 | 三人内审候选；未外审、未形式化 |
+| [名单最小成功跳变的宽度](../information-theory/the-width-of-a-jump-in-minimum-success-coding.md) | 不交支撑非格模型；两端等价式限于极限函数。 | 三人内审候选；未外审、未形式化 |
+| [泊松面和不同真值列数](../combinatorics/poisson-faces-and-the-number-of-distinct-truth-columns.md) | 区分占比极限分布及最坏电路；固定 r≥2 大 c 未闭。 | 三人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
