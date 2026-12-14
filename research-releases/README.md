@@ -75,5 +75,10 @@
 | [固定基础相关时的反馈标志响应](../information-theory/the-reverse-flag-response-of-a-feedback-channel.md) | 基础相关固定，再令两档差趋零；不确定固定差的系数。 | 双内审候选；未外审、未形式化 |
 | [熵门槛附近非极值行也有用](../information-theory/the-value-of-nonmaximizing-rows-at-the-entropy-threshold.md) | 等值共行下的取整亏变分首项；例中首项降 1/120。 | 三内审候选；未外审、未形式化 |
 | [反馈编码第三项的可观测信号变分](../information-theory/a-free-signal-in-the-third-term-of-a-feedback-code.md) | 全可用非奇异与同一正色散、行方差不齐；非闭式。 | 双内审候选；未外审、未形式化 |
+| [半阶独立的三位翻转](../combinatorics/three-bit-flips-at-half-the-order-of-independence.md) | 指定长输出范围给同阶界；半阶极长输出仍有缺口。 | 三人内审候选；未外审、未形式化 |
+| [最坏消息成功率的奇异阶梯](../information-theory/a-singular-staircase-in-the-minimum-success-of-list-codes.md) | 高率名单的格相极限；特定不交均匀行给变化集维数。 | 三人内审候选；未外审、未形式化 |
+| [最坏消息成功率的分数松弛](../information-theory/hard-positions-and-large-pools-in-minimum-success-coding.md) | 有限码长的 FPTAS 只针对分数值，不给显式码本。 | 三人内审候选；未外审、未形式化 |
+| [弱输出方向的二次代价](../information-theory/a-quadratic-price-for-a-weak-output-direction.md) | 先取码长极限；区分正方差价格与零价格。 | 双人内审候选；未外审、未形式化 |
+| [大字母表精确独立的门数首常数](../combinatorics/a-leading-constant-for-bounded-independence-on-large-alphabets.md) | 三个增长条件成立时首常数为一；不计种子抽样。 | 三人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
