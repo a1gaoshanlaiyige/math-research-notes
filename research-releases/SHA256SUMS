@@ -142,3 +142,7 @@ cc0d172525091bed64d598ab4f7b1ecaf27c3ab556d030c9c389396eef05e7c9  combinatorics/
 12c742c6874d958fc109db1f41d7a538638ca890dc75402921a7bbcacb63fe36  combinatorics/tight-walsh-sampling-from-randomized-packings.md
 9523178aac47df333a19eeb38e47b1998fcea251228e891216c695f863f6d74b  combinatorics/peeling-the-links-of-a-walsh-sampling-set.md
 37e0a9e655f86d7446784b7b32c196caa1637a49b98806881af408f12e39ac6b  combinatorics/birthday-laws-at-prescribed-differences.md
+7e2714d6edea9ea46f8fdc36d9fe6790999fc56f4ce9bdb15c7f5f2b5499fd33  information-theory/a-logarithmic-scale-between-the-fifth-and-sixth-feedback-terms.md
+2fb99f2c0fb73b2349147711219ab63d87878c3059d01a17e7e8321b35d1dc27  information-theory/two-boundary-layers-in-the-sixth-order-feedback-cost.md
+5e4f4cbe3e8648f6c050e6fe29fa7d48a48496e79517561cfed7c02e34a380db  combinatorics/two-poisson-windows-in-balanced-walsh-sampling.md
+8a878e3be852a600d08a7c86bfe54e9fee2ee3c96279dd19d4ffbd08e748d855  information-theory/a-prefactor-for-exponentially-small-feedback-costs.md

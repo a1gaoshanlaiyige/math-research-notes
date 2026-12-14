@@ -108,5 +108,9 @@
 | [用随机装包得到紧的 Walsh 查询数](../combinatorics/tight-walsh-sampling-from-randomized-packings.md) | 给定重量窗口内有首项与误差；不含高效解码。 | 三人内审候选；未外审、未形式化 |
 | [Walsh 采样的成对剥叶](../combinatorics/peeling-the-links-of-a-walsh-sampling-set.md) | 多翻一位时扩展 d 的范围，给出相对误差。 | 三人内审候选；未外审、未形式化 |
 | [预定差值下的生日碰撞极限](../combinatorics/birthday-laws-at-prescribed-differences.md) | 只隐一行；对指定目标的补全充要性，不含事后选靶。 | 三人内审候选；未外审、未形式化 |
+| [反馈五次与六次之间的对数尺度](../information-theory/a-logarithmic-scale-between-the-fifth-and-sixth-feedback-terms.md) | 特定正解析信道族，先固定信道取码长极限。 | 两人内审候选；未外审、未形式化 |
+| [反馈六次代价的两层边界](../information-theory/two-boundary-layers-in-the-sixth-order-feedback-cost.md) | 两端面投影相同且非零；中档输入可改合计符号。 | 两人内审候选；未外审、未形式化 |
+| [平衡 Walsh 随机采样的两类泊松窗](../combinatorics/two-poisson-windows-in-balanced-walsh-sampling.md) | 随机检测率与确定性下界分开；不保证解码速度。 | 三人内审候选；未外审、未形式化 |
+| [指数小反馈损失的前因子](../information-theory/a-prefactor-for-exponentially-small-feedback-costs.md) | 较窄窗口给相对渐近，较宽窗口仅给对数首项。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
