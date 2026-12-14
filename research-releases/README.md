@@ -45,5 +45,11 @@
 | [双端桶负载的门数与线性阈值](../combinatorics/a-shared-sum-and-the-cost-of-exact-independence.md) | 给定键表的两端负载上下界同阶；另讨论全域精确独立。 | 三人内审；未外审、未形式化 |
 | [反馈传输二阶公式的对数余项](../information-theory/a-logarithmic-remainder-for-channel-coding-with-feedback.md) | 固定无约束信道、最大色散为正；不确定三阶系数。 | 双内审候选；未外审、未形式化 |
 | [零最大色散信道的立方根曲线](../information-theory/the-cube-root-profile-of-a-zero-dispersion-channel.md) | 正方差活跃行这类信道的候选反馈曲线，与无反馈比较。 | 三人内审候选；未外审、未形式化 |
+| [反馈识别码的两项错误预算](../information-theory/both-errors-in-identification-with-noiseless-feedback.md) | 固定两项错误的和进入二阶项；是识别，不是普通传输。 | 双内审候选；未外审、未形式化 |
+| [无反馈零色散特例：半错时的四分之一对数](../information-theory/a-quarter-logarithm-at-half-error.md) | 固定 exotic 信道的半错对数系数；不适用于一般信道。 | 三人内审候选；未外审、未形式化 |
+| [共享累加与非线性精确独立](../combinatorics/one-running-sum-for-all-orders-of-independence.md) | 较宽阶数范围里门数匹配计数下界；不是统一采样算法。 | 三人内审候选；未外审、未形式化 |
+| [反馈传输的偏度与三阶收益](../information-theory/buying-a-third-order-gain-with-feedback.md) | 在正反向矩条件下给三阶系数；先固定信道取极限。 | 双内审候选；未外审、未形式化 |
+| [近容量强逆区间的两种尾部前因子](../information-theory/one-exponent-and-two-powers-of-the-tail.md) | 受限窗口内反馈改变前因子，不改强逆指数。 | 三人复审候选；未外审、未形式化 |
+| [有界鞅的三个截止尺度](../probability/three-cutoffs-for-a-sharp-martingale-central-limit-bound.md) | 以总可预见方差受限为前提，估计最大区间命中和单点质量。 | 双内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
