@@ -240,5 +240,20 @@
 | [单](../dynamical-systems/three-unknown-obstacles-from-a-single-visit.md) | 访 | 数 |
 | [沿](../dynamical-systems/moving-one-scatterer-on-a-straight-line.md) | 直 | 线 |
 | [有](../dynamical-systems/the-precision-of-finitely-many-visits-to-an-analytic-scatterer.md) | 限 | 多 |
+| [固](../dynamical-systems/the-ellipse-locally-minimizes-perimeter-at-fixed-diameter-germ.md) | 定 | 直 |
+| [奇](../dynamical-systems/a-cubic-parity-obstruction-for-polygon-pairs-with-odd-part-three.md) | 部 | 为 |
+| [2](../dynamical-systems/high-order-odd-relations-for-twenty-and-forty-edges.md) | 0 |   |
+| [趋](../combinatorics/reading-one-fewer-layer-for-sparse-walsh-sampling.md) | 零 | 密 |
+| [不](../combinatorics/counting-real-walsh-sums-without-recording-their-amplitudes.md) | 记 | 录 |
+| [近](../information-theory/why-nearby-reports-cannot-multiply-an-extreme.md) | 邻 | 回 |
+| [椭](../information-theory/critical-power-beyond-the-ellipse.md) | 圆 | 区 |
+| [同](../information-theory/two-ways-of-charging-the-same-kernel.md) | 一 | 核 |
+| [例](../dynamical-systems/exactly-equal-marked-perimeters-on-an-exceptional-diagonal.md) | 外 | 台 |
+| [解](../dynamical-systems/how-many-marked-lengths-an-analytic-family-needs.md) | 析 | 族 |
+| [一](../dynamical-systems/a-single-analytic-arc-and-a-single-billiard-word.md) | 条 | 解 |
+| [用](../dynamical-systems/how-many-visits-to-an-analytic-scatterer-use-the-available-precision.md) | 足 | 精 |
+| [静](../dynamical-systems/paying-for-the-collisions-in-a-static-billiard-experiment.md) | 态 | 台 |
+| [无](../dynamical-systems/an-irrational-mark-and-the-local-geometry-of-a-billiard-connection.md) | 理 | 标 |
+| [无](../dynamical-systems/an-irrational-mark-and-the-local-geometry-of-a-billiard-connection-part-ii.md) | 理 | 标 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
