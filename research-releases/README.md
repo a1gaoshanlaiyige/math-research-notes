@@ -94,5 +94,9 @@
 | [指数多输出的共享接线](../combinatorics/a-queue-of-shared-wires-for-exponentially-many-outputs.md) | 指定门模型下的最坏门数首项；不计采样。 | 两人内审候选；未外审、未形式化 |
 | [近满阶独立的罕见投影修复](../combinatorics/repairing-rare-projections-at-the-last-orders-of-independence.md) | 少查两行时最优门数平台延到至少 11/36；更大比例未定。 | 三人内审候选；未外审、未形式化 |
 | [几乎全行独立时的生日碰撞](../combinatorics/birthday-collisions-with-almost-all-rows-independent.md) | 无碰撞概率范围精确；原碰撞数未必是混合泊松。 | 两人内审候选；未外审、未形式化 |
+| [占盒问题中揭晓一位的影响](../combinatorics/conditioning-on-one-bit-in-the-occupancy-problem.md) | 精确估计投影修复上界；不宣称支撑最优。 | 三人内审候选；未外审、未形式化 |
+| [小于任意幂但为正的反馈损失](../information-theory/a-positive-feedback-cost-smaller-than-every-power.md) | 先固定信道取码长极限；不意味着不连续。 | 两人内审候选；未外审、未形式化 |
+| [少查两行时的奇偶平台](../combinatorics/two-hidden-rows-and-a-sharp-parity-plateau.md) | 一般表做到 5/16；右端锐性只对全偶列成立。 | 三人内审候选；未外审、未形式化 |
+| [隐藏一行时哪些生日碰撞极限可实现](../combinatorics/which-birthday-laws-occur-with-one-hidden-row.md) | 先给固定遗漏参数的必要条件，再用一行实现各弱极限。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
