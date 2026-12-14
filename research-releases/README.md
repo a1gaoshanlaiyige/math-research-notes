@@ -51,5 +51,10 @@
 | [反馈传输的偏度与三阶收益](../information-theory/buying-a-third-order-gain-with-feedback.md) | 在正反向矩条件下给三阶系数；先固定信道取极限。 | 双内审候选；未外审、未形式化 |
 | [近容量强逆区间的两种尾部前因子](../information-theory/one-exponent-and-two-powers-of-the-tail.md) | 受限窗口内反馈改变前因子，不改强逆指数。 | 三人复审候选；未外审、未形式化 |
 | [有界鞅的三个截止尺度](../probability/three-cutoffs-for-a-sharp-martingale-central-limit-bound.md) | 以总可预见方差受限为前提，估计最大区间命中和单点质量。 | 双内审候选；未外审、未形式化 |
+| [反馈传输：只有容量实现输入的偏度计入上界](../information-theory/only-attainable-skewness-counts-in-a-feedback-code.md) | 在额外切空间条件下三阶界匹配，附有理反例。 | 双内审候选；未外审、未形式化 |
+| [用后验控制反馈传输的三阶项](../information-theory/controlling-the-posterior-of-a-score-in-a-feedback-code.md) | 扩大三阶界匹配的范围，仍须两端投影相同。 | 双内审候选；未外审、未形式化 |
+| [两张同分布信道的反馈三阶收益可以不同](../information-theory/rearranging-rows-changes-the-value-of-feedback.md) | 两张全正有理矩阵；一张系数精确，另一张是严格界。 | 双内审候选；未外审、未形式化 |
+| [固定超容量速率的三类前因子](../information-theory/three-prefactors-above-capacity.md) | 无反馈固定速率窗口下的常数倍界及三个例子。 | 三人内审候选；未外审、未形式化 |
+| [信道编码正态近似的三种对数项](../information-theory/three-logarithmic-terms-in-the-normal-approximation-for-channel-coding.md) | 无反馈、正色散；给出四分之一项的非对称有理例。 | 三人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
