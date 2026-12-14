@@ -204,5 +204,16 @@
 | [隐](../information-theory/the-logarithmic-power-in-a-hidden-gaussian-tail.md) | 藏 | 高 |
 | [双](../information-theory/a-reciprocal-phase-in-the-fourth-order-cost-of-two-grids.md) | 网 | 格 |
 | [由](../dynamical-systems/a-complex-annulus-from-the-diameter-germ-of-an-elliptic-billiard.md) | 椭 | 圆 |
+| [任](../dynamical-systems/moving-any-one-of-three-scatterers-in-a-marked-length-experiment.md) | 选 | 一 |
+| [静](../dynamical-systems/one-visit-or-two-the-precision-of-a-static-billiard-measurement.md) | 态 | 台 |
+| [双](../dynamical-systems/a-diagonal-in-the-double-farey-spectrum-of-a-convex-billiard.md) |   | F |
+| [W](../combinatorics/beyond-the-square-root-window-in-sparse-walsh-sampling.md) | a | l |
+| [低](../dynamical-systems/sharp-polygon-stability-with-a-dyadic-first-denominator.md) | 二 | 赋 |
+| [小](../dynamical-systems/a-coercive-real-and-complex-energy-for-an-ellipse-of-small-eccentricity.md) | 偏 | 心 |
+| [隐](../information-theory/a-hidden-tail-across-the-focus-and-the-major-axis.md) | 藏 | 尾 |
+| [倒](../information-theory/all-rational-locks-of-a-reciprocal-grid-phase.md) | 数 | 网 |
+| [固](../information-theory/an-unbounded-gap-at-fixed-alphabet-size.md) | 定 | 信 |
+| [一](../information-theory/a-disk-bound-for-one-event.md) | 次 | 择 |
+| [一](../dynamical-systems/one-ray-of-lengths-at-a-billiard-homoclinic-orbit.md) | 条 | 标 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
