@@ -164,5 +164,11 @@
 | [椭](../dynamical-systems/a-lame-spectrum-for-elliptic-billiard-comparisons.md) | 圆 | 台 |
 | [整](../information-theory/phase-locking-at-an-integer-grid-resonance.md) | 数 | 网 |
 | [同](../dynamical-systems/two-lists-with-the-same-excursion-count-in-an-analytic-billiard.md) | 一 | 远 |
+| [接](../information-theory/when-should-the-receiver-choose-its-next-call.md) | 收 | 方 |
+| [H](../combinatorics/compressing-walsh-spectra-in-hamming-balls.md) | a | m |
+| [台](../dynamical-systems/a-sharp-small-divisor-law-for-the-actual-billiard-maximum.md) | 球 | 最 |
+| [用](../dynamical-systems/two-real-rotation-numbers-single-out-a-noncircular-ellipse.md) | 两 | 个 |
+| [单](../dynamical-systems/a-single-list-and-the-first-interaction-between-excursions.md) | 列 | 标 |
+| [网](../information-theory/a-cubic-offset-inside-the-phase-locking-window.md) | 格 | 锁 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
