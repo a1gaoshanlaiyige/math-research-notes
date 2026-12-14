@@ -62,5 +62,14 @@
 | [等长精确独立的全阶门数量级](../combinatorics/linear-size-through-logarithmic-independence.md) | 逐个支持成员计费；不计采样电路或均匀构造。 | 三内审候选；未外审、未形式化 |
 | [共享最大行与译码名额不可分割](../information-theory/one-shared-row-and-the-indivisibility-of-decoding-slots.md) | 区分异值与等值共行、格距例外和高率同阶界。 | 三内审候选；未外审、未形式化 |
 | [反馈收益的高斯桥与相对熵变分](../information-theory/the-entropy-price-of-a-logarithmic-feedback-gain.md) | 全行可用、非奇异且同均值方差；余项小于对数阶。 | 双内审候选；未外审、未形式化 |
+| [奇异可用行下无对数级反馈增益](../information-theory/no-logarithmic-feedback-gain-on-a-singular-capacity-face.md) | 限于逐行同均值、同正方差；补充线性判据。 | 三内审候选；未外审、未形式化 |
+| [反馈收益的二次和四次损失](../information-theory/quadratic-and-quartic-losses-in-the-value-of-feedback.md) | 二档公平标志模型的量级，不给精确首常数。 | 双内审候选；未外审、未形式化 |
+| [短输出精确独立的门数量级](../combinatorics/the-cost-of-short-outputs-at-the-last-orders-of-independence.md) | 区分输出长度与独立阶数；按支持成员计费。 | 三内审候选；未外审、未形式化 |
+| [不在达容分布中的两行也能提高反馈收益](../information-theory/two-inputs-that-never-achieve-capacity-can-increase-the-feedback-gain.md) | 同矩非奇异可用子表；带单向漂移锥的变分候选。 | 双内审候选；未外审、未形式化 |
+| [用多项式规模线性规划估计名单最小成功率](../information-theory/a-polynomial-list-of-bundles-for-minimum-success-above-entropy.md) | 固定相对精度；不声称高效输出整本码。 | 三内审候选；未外审、未形式化 |
+| [熵门槛以上何时达到截断上界](../information-theory/when-the-truncation-bound-is-sharp-above-entropy.md) | 确定性名单最小成功；区分稠密、离散及零群。 | 三内审候选；未外审、未形式化 |
+| [熵门槛附近的取整损失](../information-theory/the-harmonic-rounding-term-at-the-entropy-threshold.md) | 非格归一化上限为 1−欧拉常数，格型单列。 | 三内审候选；未外审、未形式化 |
+| [从有限高斯网格到反馈编码](../information-theory/from-gaussian-cells-to-feedback-codes.md) | 有界连续策略转成名单最小成功下界，不宣称最优。 | 双内审候选；未外审、未形式化 |
+| [逐行方差不同时的反馈第三项](../information-theory/a-third-term-from-unequal-row-variances.md) | 正简单色散及投影恒定条件；含二元 Z 信道例。 | 双内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
