@@ -112,5 +112,9 @@
 | [反馈六次代价的两层边界](../information-theory/two-boundary-layers-in-the-sixth-order-feedback-cost.md) | 两端面投影相同且非零；中档输入可改合计符号。 | 两人内审候选；未外审、未形式化 |
 | [平衡 Walsh 随机采样的两类泊松窗](../combinatorics/two-poisson-windows-in-balanced-walsh-sampling.md) | 随机检测率与确定性下界分开；不保证解码速度。 | 三人内审候选；未外审、未形式化 |
 | [指数小反馈损失的前因子](../information-theory/a-prefactor-for-exponentially-small-feedback-costs.md) | 较窄窗口给相对渐近，较宽窗口仅给对数首项。 | 两人内审候选；未外审、未形式化 |
+| [罕见反馈事件的历史三次修正](../information-theory/a-cubic-correction-from-the-past-of-a-rare-feedback-event.md) | 先固定信道取码长极限，宽度趋零而宽度与扰动之比发散。 | 两人内审候选；未外审、未形式化 |
+| [七项 Walsh 采样的最大交与二次型](../combinatorics/the-pair-maximum-and-the-split-quadric-in-seven-term-walsh-sampling.md) | 随机窗与低密度确定性首项分开。 | 三人内审候选；未外审、未形式化 |
+| [十一项以内 Walsh 采样的三类障碍](../combinatorics/three-obstructions-to-walsh-sampling-through-eleven-terms.md) | 八至十一项的平衡随机清单；不声称确定性次项。 | 三人内审候选；未外审、未形式化 |
+| [全奇差方向下的生日碰撞约束](../combinatorics/when-all-odd-differences-can-be-hidden.md) | 两色各半，先生日极限再稀释；未定修正常数。 | 两人内审候选；未外审、未形式化 |
 
 [本次发布文件的 SHA-256 清单](SHA256SUMS)（路径相对仓库根目录）。
