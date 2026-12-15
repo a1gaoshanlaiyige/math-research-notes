@@ -76,7 +76,7 @@
     const headings = $$("article h2,article h3"), links = $$("aside .toc a");
     const mark = () => {
       const head = headings.filter(h=>h.getBoundingClientRect().top < 120).pop();
-      links.forEach(a => a.classList.toggle("active", head && decodeURIComponent(a.hash.slice(1))===head.id));
+      links.forEach(a => a.classList.toggle("active", !!head && decodeURIComponent(a.hash.slice(1))===head.id));
     };
     window.addEventListener("scroll",mark,{passive:true}); mark();
   }
