@@ -1,63 +1,30 @@
-# 数学研究手稿 · Mathematical Research Notes
+# Mathematical Research Notes · Release 01
 
-[检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
+**15 December 2026** · 12 manuscripts · 88 PDF pages · [Web edition](https://a1gaoshanlaiyige.github.io/math-research-notes/) · [Download the full edition](https://github.com/a1gaoshanlaiyige/math-research-notes/raw/refs/heads/gh-pages/release-01.zip) · [BibTeX](release-01.bib)
 
-这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，本次归档的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
+These AI-assisted research manuscripts have not undergone external peer review. Each entry on the website describes which results have supporting Lean files, which calculations have been checked, and which steps require independent mathematical review. The collection makes no priority claims.
 
-*Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
+本辑收录 12 篇 AI 辅助完成的研究手稿。网页提供中英文摘要与核验范围。点击下表中的题名可读原稿，点击 PDF 可读排印版。
 
-## [第二辑 · 另八个研究问题](second-look/README.md)
+| ID | Manuscript | Subject | Evidence | PDF |
+|---|---|---|---|---|
+| [001](https://a1gaoshanlaiyige.github.io/math-research-notes/001/) | [Finite p-groups violating the Ingleton inequality](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/information-theory/finite-p-groups-violating-the-ingleton-inequality.md) | Group theory | Lean · selected claims | [PDF](001/MRN-01-001.pdf) |
+| [002](https://a1gaoshanlaiyige.github.io/math-research-notes/002/) | [The exact nilpotency-class threshold for the Ingleton inequality](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md) | Group theory | Finite checks | [PDF](002/MRN-01-002.pdf) |
+| [003](https://a1gaoshanlaiyige.github.io/math-research-notes/003/) | [BCK non-redundancy is not linear](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/combinatorics/bck-is-not-linear.md) | Theoretical computer science | Lean · selected claims | [PDF](003/MRN-01-003.pdf) |
+| [004](https://a1gaoshanlaiyige.github.io/math-research-notes/004/) | [An ordered area bound and the exponent of BCK non-redundancy](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/combinatorics/the-exponent-of-bck-nonredundancy.md) | Theoretical computer science | Paper argument | [PDF](004/MRN-01-004.pdf) |
+| [005](https://a1gaoshanlaiyige.github.io/math-research-notes/005/) | [Primitive weird numbers in every large dyadic layer](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/number-theory/primitive-weird-numbers-in-every-large-dyadic-layer.md) | Number theory | Paper argument | [PDF](005/MRN-01-005.pdf) |
+| [006](https://a1gaoshanlaiyige.github.io/math-research-notes/006/) | [Entropy loss on Pratt links](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/number-theory/entropy-loss-on-pratt-links.md) | Number theory | Paper argument | [PDF](006/MRN-01-006.pdf) |
+| [007](https://a1gaoshanlaiyige.github.io/math-research-notes/007/) | [A volume-two face and the normality of cyclotomic polytopes](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/cyclotomic/normality.md) | Discrete geometry | Lean · selected claims | [PDF](007/MRN-01-007.pdf) |
+| [008](https://a1gaoshanlaiyige.github.io/math-research-notes/008/) | [Simple connectivity in the Linial–Meshulam model: a lower bound at the triangulation constant](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/combinatorics/simple-connectivity-threshold.md) | Random topology | Paper argument | [PDF](008/MRN-01-008.pdf) |
+| [009](https://a1gaoshanlaiyige.github.io/math-research-notes/009/) | [Prescribing a binary determinant and the exact denominator of a positive solution](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/combinatorics/prescribing-a-binary-determinant-and-the-exact-denominator-of-a-positive-solution.md) | Combinatorics | Paper argument | [PDF](009/MRN-01-009.pdf) |
+| [010](https://a1gaoshanlaiyige.github.io/math-research-notes/010/) | [A universal two-generator pro-2 identity for two-by-two congruence groups in mixed characteristic](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/groups/pro-2-identity.md) | Group theory | Paper argument | [PDF](010/MRN-01-010.pdf) |
+| [011](https://a1gaoshanlaiyige.github.io/math-research-notes/011/) | [Transverse effacement on finite surfaces and Gersten exactness in dimension three](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/gersten/transverse-effacement.md) | Arithmetic geometry | Paper argument | [PDF](011/MRN-01-011.pdf) |
+| [012](https://a1gaoshanlaiyige.github.io/math-research-notes/012/) | [The first failure of pointwise absolute K₀ is in genus five](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/k-theory/genus-five-absolute-k0-minimum.md) | Arithmetic geometry | Finite checks | [PDF](012/MRN-01-012.pdf) |
 
-105 阶圆分多面体的极多面体至少有 **3,628,800 个不同顶点**，每个最小分母恰为 2。可以先[打开证明和三张小表](second-look/vertex-105.md)，或[下载能逐格验算的离线页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/second-look-2026-12-15/polar-105.html)。[Lean 主声明](second-look/Orbit105.lean#L154)给出的是数量下界。补篇还包括[五阶正交表不能嵌入十五阶的证明](second-look/Boundary.lean#L308)和[五项独立复算](second-look/VERIFY.md)。
+## Reproduction and revisions
 
-## 三个可以从源码核对的问题
+The original Markdown files are copied from [this revision](https://github.com/a1gaoshanlaiyige/math-research-notes/tree/e1e0c188dba4bc6b9768f0da22be53b555c63d8d). The [catalog](catalog.json) records the exact scope of the evidence for each entry. [research_checks.py](assets/research_checks.py) reproduces the finite checks for 002 and 012 with Python, NumPy and SymPy. After extracting the release ZIP, run `sha256sum -c SHA256SUMS` inside the extracted directory to check its contents.
 
-### 1. 一个奇数阶幂零群能违反 Ingleton 不等式吗？
+This branch contains the static site. To preview it locally, run `python3 -m http.server 8000` from its root and open [localhost:8000](http://localhost:8000/). The browser renders the equations with MathML. All fonts and artwork are local.
 
-[构造稿](information-theory/finite-p-groups-violating-the-ingleton-inequality.md)给出一个 $3^{84}$ 阶、幂零类为 54 的群。四个子群的交集计数让两边分别等于 $3^{61}$ 和 $3^{60}$，比值为 3。这个例子同时对应 [Craven 正式刊本第 5 节](https://link.springer.com/article/10.1007/s00013-026-02308-0)关于幂零群和奇数阶群的问题。
-
-[Lean 声明](information-theory/lean/ingleton-family/IngletonClass.lean#L506)把群阶、幂零类、六个交集的奇偶性及不等式的违反写在同一个命题里。另有一篇[最小幂零类为 4 的候选证明](information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md)，其中压缩构造与全体低类群的下界仍靠纸面论证。
-
-### 2. 13 个变量，为什么有时能保留第 16 行？
-
-把三阶置换矩阵擦去一个位置，每行选择四种模式中的一种。要求每行都能被单独违反，同时其余各行都通过。13 个变量时，15 行如何混排都可行。增加到 16 行，恰好要求 P₁ 不超过一行。17 行总不行。
-
-[全规模分类](combinatorics/bck-erasure-lean/all/README.md)给出每个变量数和每个预定模式序列的判据。[主定理](combinatorics/bck-erasure-lean/all/PrivateAll.lean#L68)及其依赖已从 230 个 Lean 源文件重新编译。可对照[早期范围](combinatorics/bck-erasure-lean/README.md)。
-
-### 3. 105 阶圆分多面体的次数 12 和 13 各说明什么？
-
-[次数 13 的格点](cyclotomic/formalization/degree-13-105/lean/README.md)可以用 26 个单位根的半和写出，且不能拆成两个正次数的格点。Lean 证明覆盖真实圆分整数格上的这个见证。[次数 12 的两个见证](cyclotomic/two-degree-twelve-witnesses.md)给出更低次数的例子。要主张 105 和 210 阶都在 12 首次失败，还要排除 1 到 11 次，见[另一篇计算辅助证明及其附录](cyclotomic/first-holes-105-and-210.md)。
-
-## 再挑一个问题读
-
-以下为各稿的研究主张，表中同时标出适用范围。完整推导和前置结果见原文及导读。
-
-| 问题 | 稿件推进到哪里 | 阅读路线 |
-| --- | --- | --- |
-| [能否同时指定零一行列式与正解分母？](combinatorics/prescribing-a-binary-determinant-and-the-exact-denominator-of-a-positive-solution.md) | 对每个充分大的阶数给出连续整数区间，要求正解的首项正好是行列式的倒数。另有超图平分应用。 | [组合与逻辑](guide/discrete.md) |
-| [一棵 Pratt 树有多高？](number-theory/entropy-loss-on-pratt-links.md) | 令 $T=\log\log X$，几乎所有起点的上界推进到 $o(T\log T)$。正常阶仍待定。 | [数论与圆分](guide/number.md) |
-| [有多少个原始怪数？](number-theory/the-square-tail-among-primitive-weird-numbers.md) | 对恰有两种奇素因子、允许重复的子族，计数量级为 $N^{1/3}/\log N$。[无穷性稿](number-theory/primitive-weird-numbers-in-every-large-dyadic-layer.md)另列。 | [数论与圆分](guide/number.md) |
-| [同容量、同色散的信道，第三项也相同吗？](information-theory/three-logarithmic-terms-in-the-normal-approximation-for-channel-coding.md) | 无反馈、正色散的三张例表给出 0、1/4、1/2 三种对数项系数。 | [信息论](guide/information.md) |
-| [移动一个障碍物能识别三座吗？](dynamical-systems/a-six-bounce-response-determines-three-analytic-scatterers.md) | 利用六次碰撞的长度随小平移变化的函数，在文中的解析几何条件下恢复形状和相对位置。 | [台球与概率](guide/billiards.md) |
-| [四方稳定子态可以怎样拆分？](arithmetic-tensors/arbitrary-pure-factors.md) | 四方及同一素数维的条件下，即使允许任意纯态作因子，能否拆分仍由 Clifford 拆分判定。 | [群与张量](guide/groups.md) |
-| [逐环同构会遗漏什么？](k-theory/genus-five-absolute-k0-minimum.md) | 亏格五的两条曲线逐环给出同构的 $K_0$，要求同构尊重指定拉回就能区分。 | [K 理论与形式群](guide/ktheory.md) |
-| [三维 Gersten 复形何时正合？](gersten/transverse-effacement.md) | 优秀正则局部环、可逆有限系数。消去论证与所引泛点单射结果共同使用。 | [算术几何](guide/geometry.md) |
-| [十维底空间上的环面秩](beyond-arithmetic/toral-rank/MIDPOINTS.md) | 在给定主丛及对偶条件下，独立陈类数覆盖至 42，奇次总维数为 2 时至 55。 | [探索路线](guide/explorations.md) |
-
-## 怎样复核
-
-下载源码后，第一条命令只检查文件和目录。后两条需要官方 Lean 4.26.0，使用标准库即可。
-
-```sh
-python3 tools/check_archive.py
-python3 tools/check_ingleton.py
-python3 combinatorics/bck-erasure-lean/all/verify.py
-```
-
-[复算记录](REPRODUCE.md)列出完整命令、负例和未覆盖之处。部分附件保留成稿时的“私阅”“内部稿”等字样，以便核对原始散列。它们记录成稿阶段。读到条件性稿件时，请保留前提，例如 [K3 的 50 界](lefschetz-transfers/threshold.md)依赖[未随附的点集命题](lefschetz-transfers/projection.md)。
-
-## 版本和引用
-
-[2026 年 12 月 15 日快照](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15)附可离线检索的单页和两个仓库的源码合集。单页可以按中英文题名、方向、关键词和复算方式筛选，打开原文时会前往对应版本。合集解压后还可直接读取本地稿件。
-
-本次整理保留已有稿件路径、分批记录和两个研究分支。历史首页见[早期手稿索引](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/d850c9c2cc9b2c0418cb0ab7cbbef97ecb54ccd7/README.md)。引用时请写明原题、章节或定理号及对应的 Git 提交，以免把后续稿件的范围归给早期版本。
+Please [report corrections](https://github.com/a1gaoshanlaiyige/math-research-notes/issues/new) with a manuscript number and section reference. The [history](https://github.com/a1gaoshanlaiyige/math-research-notes/commits/gh-pages/) records changes to this edition.
