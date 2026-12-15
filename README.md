@@ -6,6 +6,10 @@
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
+## [第二辑 · 另八个研究问题](second-look/README.md)
+
+105 阶圆分多面体的极多面体至少有 **3,628,800 个不同顶点**，每个最小分母恰为 2。可以先[打开证明和三张小表](second-look/vertex-105.md)，或[下载能逐格验算的离线页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/second-look-2026-12-15/polar-105.html)。[Lean 主声明](second-look/Orbit105.lean#L154)给出的是数量下界。补篇还包括[五阶正交表不能嵌入十五阶的证明](second-look/Boundary.lean#L308)和[五项独立复算](second-look/VERIFY.md)。
+
 ## 三个可以从源码核对的问题
 
 ### 1. 一个奇数阶幂零群能违反 Ingleton 不等式吗？
