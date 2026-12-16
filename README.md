@@ -2,6 +2,10 @@
 
 **15 December 2026** · 12 manuscripts · 88 PDF pages · [Web edition](https://a1gaoshanlaiyige.github.io/math-research-notes/) · [Download the full edition](https://github.com/a1gaoshanlaiyige/math-research-notes/raw/refs/heads/gh-pages/release-01.zip) · [BibTeX](release-01.bib)
 
+[Zenodo archive · DOI 10.5281/zenodo.25258015](https://doi.org/10.5281/zenodo.25258015) · [Archive BibTeX](zenodo-25258015.bib)
+
+The record preserves the 15 December reading edition and the two repositories at their cited revisions. Original manuscript text in this deposit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code and third-party materials retain their existing terms. Cite later preprints separately.
+
 [Three further preprints and interactive tables](https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/) · [第三辑复算说明](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/6c1170921cbc11d82460a100f3f29b4b394cb732/third-look/VERIFY.md)
 
 These AI-assisted research manuscripts have not undergone external peer review. Each entry on the website describes which results have supporting Lean files, which calculations have been checked, and which steps require independent mathematical review. The collection makes no priority claims.
