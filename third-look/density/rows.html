@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Radix spectra · 进制与自然密度</title>
+<style>
+:root{color-scheme:light dark;--page:#f7f6ef;--ink:#172e30;--muted:#496061;--rule:#c3cfc8;--tint:#e7eee8;--surface:#fffefa;--yes:#11645b;--on:#fff;--no:#994121;--pale:#ffead7;--focus:#6241b2;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(prefers-color-scheme:dark){:root{--page:#111b1c;--ink:#e6f4ef;--muted:#b9cdc8;--rule:#3d5454;--tint:#223635;--surface:#192726;--yes:#90e4c7;--on:#142525;--no:#ffc196;--pale:#592f21;--focus:#c7b7ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(100% - 48px,940px);margin:auto}
+header,footer,.line,.pick,.readout,.inspect,.results,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.line,.results{justify-content:space-between}
+header{padding:17px 0;border-bottom:1px solid var(--rule);font-size:14px}
+a{color:var(--yes);text-decoration-thickness:1px;text-underline-offset:4px}
+header a{text-decoration:none;font-weight:620}
+header a:hover,footer a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit;min-height:44px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:7px 12px}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:var(--yes)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+button[aria-pressed=true]{background:var(--yes);color:var(--on);border-color:var(--yes)}
+button#language{background:none;min-width:64px}
+h1,h2,p{margin:0}
+h1{font:500 clamp(31px,4.9vw,55px)/1.18 Georgia,"Songti SC",serif;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:17px;font-weight:650}
+.intro{padding:32px 0 19px}
+.intro p{margin-top:14px;max-width:75ch;color:var(--muted)}
+.controls{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.controls>label{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:14px}
+.pick{gap:6px;font-size:15px}
+.results{margin:22px 0;padding:16px 0 18px;border-block:1px solid var(--rule);align-items:baseline}
+.results span{font-size:14px;color:var(--muted)}
+.results strong{font:500 30px/1.28 var(--mono);letter-spacing:-1.2px;display:block;margin-top:4px}
+.results div:first-child strong{color:var(--yes)}
+.results div:nth-child(2) strong{font-size:23px;letter-spacing:-.6px}
+.legend,.hint,footer,.ticks,.rowhead{font-size:13px;color:var(--muted)}
+.legend span{display:flex;gap:6px;align-items:center}
+.key{display:inline-block;width:15px;height:15px;background:var(--yes);border-radius:2px}
+.fail{background:repeating-linear-gradient(120deg,var(--no) 0 2px,var(--pale) 2px 5px)}
+.figure{--cols:64;--edge:62px;--right:120px;margin-top:8px}
+.band,.rowhead{width:100%;display:grid;grid-template-columns:var(--edge) minmax(0,1fr) var(--right);gap:14px;align-items:center;min-height:39px;padding:0 10px}
+.rowhead{min-height:28px}
+.band{color:var(--muted);border:1px solid transparent;border-bottom-color:var(--rule);border-radius:0;background:transparent;font:14px/1.3 var(--mono);min-height:44px}
+.band:hover{background:var(--surface)}
+.band[aria-pressed=true]{background:var(--tint);color:var(--ink);font-weight:650;border:1px solid var(--yes);border-radius:4px}
+.rowhead>span:first-child,.rowhead>span:last-child,.band>span{text-align:right}
+.band>span:first-child{display:flex;justify-content:space-between;align-items:center}
+.band[aria-pressed=true]>span:first-child:before{content:"›";font-size:24px;color:var(--yes)}
+.band>span:first-child:before{content:""}
+.tiles,.ticks{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));align-items:center;gap:2px;position:relative}
+.ticks span{text-align:center}
+.tiles i{height:22px;border-radius:1.5px;background-color:var(--yes)}
+.tiles i.fail{background-color:var(--pale)}
+.tiles .selected{outline:2px solid var(--ink);outline-offset:2px;position:relative;z-index:1}
+.hint{margin-top:9px;line-height:1.55}
+.inspect{margin-top:16px;padding:16px 18px;background:var(--surface);border:1px solid var(--rule);border-radius:8px;justify-content:space-between}
+.inspect .position{display:flex;flex-wrap:wrap;gap:7px;align-items:center;font-size:15px}
+.inspect input{width:82px;font:16px var(--mono);padding:6px 7px}
+.inspect button{min-width:44px;font-size:18px;padding:3px 6px}
+.readout{font:500 16px/1.65 var(--mono);row-gap:2px}
+#decision{font:650 14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#decision[data-yes=true]{color:var(--yes)}
+#decision[data-yes=false]{color:var(--no)}
+#explain{margin-top:16px;font-size:16px;max-width:80ch}
+details{margin-top:22px;border-top:1px solid var(--rule);padding-top:14px;color:var(--muted);font-size:15px}
+summary{cursor:pointer;color:var(--ink);font-weight:550;min-height:36px}
+details p{max-width:82ch;margin:5px 0 15px}
+footer{border-top:1px solid var(--rule);padding:20px 0 34px;margin-top:26px}
+footer span{max-width:65ch}
+@media(max-width:710px){
+  main,header,footer{width:calc(100% - 30px)}
+  .intro{padding-top:22px}.intro p,#explain{font-size:15px}
+  .figure{--edge:42px;--right:95px}
+  .band,.rowhead{padding:0 5px;gap:8px}
+  .band[aria-pressed=true]>span:first-child:before{content:""}
+  .band{font-size:12px}.rowhead,.ticks{font-size:11px}
+  .results{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .results div:nth-child(2){order:3;grid-column:1/-1}
+  .results strong{font-size:23px}.results div:nth-child(2) strong{font-size:20px}
+  .pick{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .pick button{font-size:14px;padding-inline:5px}
+  .controls>label{justify-content:space-between;width:100%}
+  .line{gap:4px}.inspect{padding:12px;gap:10px}
+  .readout{font-size:14px;column-gap:8px}
+  .inspect .position{font-size:14px;gap:5px}
+  .tiles{gap:1px}.tiles i{height:19px}
+  .tiles .selected{outline-offset:1px}
+}
+@media(max-width:400px){.figure{--edge:37px;--right:79px}.band,.rowhead{gap:5px;padding:0 2px}.band{font-size:11px}.rowhead{font-size:11px}.readout{font-size:13px}.intro p{line-height:1.5}.results strong{font-size:21px}header{gap:5px;font-size:12px}.results{gap:10px}.results div:first-child{min-width:116px}}
+</style>
+</head>
+<body>
+<header><a id="home" href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/density/">← 数学研究手稿</a><button id="language" type="button" lang="en">English</button></header>
+<main>
+<div class="intro"><h1 id="title">进制与自然密度</h1><p id="lead">从 2 开始，把进制排成长度为 1、2、3……的各行。第 j 行第 r 列的标签为 n = ⌊j/r⌋ − 1。选择一条规则，看看哪些进制能通过。</p></div>
+<noscript>请启用 JavaScript 查看交互表。 Enable JavaScript for the interactive table.</noscript>
+<div class="controls">
+<div id="rules" class="pick" role="group" aria-label="规则"><button type="button">n⁴ &lt; B</button><button type="button">n = 3</button><button type="button">n 是偶数</button><button type="button">n 是平方数</button></div>
+<label><span id="sampleLabel">前 N 个进制</span><select id="sample"><option value="10">10</option><option value="1003">1,003</option><option value="131328">131,328</option><option value="131605">131,605</option><option value="1000000" selected>1,000,000</option></select></label>
+</div>
+<div class="results" aria-live="polite">
+<div><span id="observedLabel">通过比例</span><strong id="observed"></strong></div>
+<div><span id="totalLabel">通过数 / 总数</span><strong id="total"></strong></div>
+<div><span id="limitLabel">极限</span><strong id="limit"></strong></div>
+</div>
+<div class="line"><h2 id="heading">各行开头的格子</h2><div class="legend"><span><i class="key"></i><b id="yes">通过</b></span><span><i class="key fail"></i><b id="no">未通过</b></span></div></div>
+<div class="figure" id="figure">
+<div class="rowhead"><span id="left">行 j</span><div class="ticks" id="ticks" aria-hidden="true"></div><span id="right">全行通过数</span></div>
+<div id="bands"></div>
+</div>
+<p class="hint" id="hint"></p>
+<div class="inspect">
+<div class="position"><label id="colLabel" for="column">列 r</label><button type="button" id="prev" aria-label="上一列">−</button><input type="number" min="1" value="1" step="1" id="column"><button type="button" id="next" aria-label="下一列">+</button></div>
+<div class="readout" aria-live="polite"><span id="base"></span><span id="formula"></span><span id="decision"></span></div>
+</div>
+<p id="explain"></p>
+<details><summary id="more">怎样读这张表</summary><p id="how"></p><p id="why"></p></details>
+</main>
+<footer><span id="credit">a1gaoshanlaiyige · 数学研究手稿 · 2026</span><a id="paper" href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/density/density.pdf">阅读补篇 PDF ↗</a></footer>
+<script id="math">
+"use strict";
+const rowsMath = (() => {
+  const tri = j => j * (j + 1) / 2;
+  const label = (j,r) => Math.floor(j/r)-1;
+  const radix = (j,r) => tri(j-1)+r+1;
+  const passes = (rule,n,b) => [n**4 < b, n === 3, n%2 === 0, Number.isInteger(Math.sqrt(n))][rule];
+  const memo = new Map();
+  function prefix(N) {
+    if (memo.has(N)) return memo.get(N);
+    const counts = [0,0,0,0], rows = [];
+    for (let j=1;tri(j-1)<N;j++) {
+      const end = Math.min(j,N-tri(j-1)), hits = [0,0,0,0];
+      for (let r=1;r<=end;r++) {
+        const n = label(j,r), b = radix(j,r);
+        if (n**4 < b) hits[0]++;
+        if (n===3) hits[1]++;
+        if (n%2===0) hits[2]++;
+        if (Number.isInteger(Math.sqrt(n))) hits[3]++;
+      }
+      hits.forEach((v,i)=>{counts[i] += v});
+      rows.push({j,end,hits});
+    }
+    const result = {counts,rows}; memo.set(N,result); return result;
+  }
+  function squares() {
+    let sum=0;
+    for(let q=0;q<4096;q++) sum+=1/((q*q+1)*(q*q+2));
+    return sum;
+  }
+  const limits=[1,1/20,Math.log(2),squares()];
+  return {tri,label,radix,passes,prefix,limits};
+})();
+</script>
+<script id="display">
+(() => {
+  "use strict";
+  const el = id => document.getElementById(id);
+  const {label,radix,passes,prefix,limits} = rowsMath;
+  let zh = /^zh/i.test(navigator.language);
+  try {
+    const pref = localStorage.getItem("mrn-language");
+    if (pref) zh = /^zh/i.test(pref);
+  } catch {}
+  const txt=(cn,en)=>zh?cn:en;
+  const fmt=n=>n.toLocaleString("en-US");
+  const pct=x=>(100*x).toFixed(4)+"%";
+  let N = 1000000, mode=0, j=0, r=1, data, displayed=[],cols=64,manual=false;
+  const names=()=>["n⁴ < B","n = 3",txt("n 是偶数","Even n"),txt("n 是平方数","Square n")];
+  const test=(a,c)=>passes(mode,label(a,c),radix(a,c));
+  const set=(id,s)=>{el(id).textContent=s};
+  function inspect() {
+    const row = data.rows[j-1];
+    r = Math.max(1,Math.min(r,row.end));
+    const n=label(j,r), b=radix(j,r), pass=test(j,r);
+    const field=el("column");
+    field.max=String(row.end);
+    if (field.valueAsNumber!==r) field.value=String(r);
+    el("prev").disabled=r<=1;
+    el("next").disabled=r>=row.end;
+    set("base","B = "+fmt(b));
+    set("formula","⌊"+j+"/"+r+"⌋ − 1 = "+n);
+    set("decision",pass?txt("通过","Pass"):txt("未通过","Fail"));
+    el("decision").dataset.yes=String(pass);
+    el("bands").querySelectorAll(".band").forEach((button,i)=>{
+      const active = displayed[i]===j;
+      button.setAttribute("aria-pressed",String(active));
+      button.querySelector(".selected")?.classList.remove("selected");
+      if(active && r<=cols) button.querySelector(".tiles").children[r-1]?.classList.add("selected");
+    });
+    const missed = row.end - row.hits[0];
+    const end = radix(j,missed), start=radix(j,1);
+    const gap = missed>0 ? txt("这一行已计入的进制中，开头连续 "+fmt(missed)+" 个未通过（"+fmt(start)+(missed>1?"–"+fmt(end):"")+"）。",(missed===1?"The first radix in this row fails (":"The first "+fmt(missed)+" in this row fail (")+fmt(start)+(missed>1?"–"+fmt(end):"")+"). ") : txt("这一行计入的进制全部通过。","Every included radix in this row passes. ");
+    const ex = [
+      gap+txt("行越长，开头能漏掉的进制越多，但漏掉的比例趋近于零。","As row lengths grow, the initial gap becomes arbitrarily long while the missed fraction tends to zero."),
+      txt("一个标签 n 占所有进制的比例趋近 1/((n+1)(n+2))。取 n = 3，极限就是 1/20。","Label n has limiting frequency 1/((n+1)(n+2)). At n = 3 this is 1/20."),
+      txt("把所有偶数标签的比例相加，得到 1 − 1/2 + 1/3 − 1/4 + ⋯ = log 2。零也是偶数。","The weights of all even labels, including zero, sum to 1 − 1/2 + 1/3 − 1/4 + ⋯ = log 2."),
+      txt("零也算平方数。把 0、1、4、9 等标签对应的权重相加，就得到极限。","Zero counts as a square. Sum the weights of labels 0, 1, 4, 9 and the other squares to obtain the limit.")
+    ];
+    const visible = r<=cols ? "" : txt("第 "+fmt(r)+" 列在图示范围以外，仍计入右侧总数。","Column "+fmt(r)+" is beyond the displayed tiles but is included in the row count. ");
+    set("explain",visible+ex[mode]);
+  }
+  function choose(a,c) {
+    j=a;
+    manual=c>0;
+    const row=data.rows[j-1];
+    r=c || (mode===0 ? Math.min(cols,row.end,Math.max(1,row.end-row.hits[0])) : 1);
+    inspect();
+  }
+  function draw() {
+    const box=el("figure");
+    const last=data.rows.length;
+    cols=Math.min(last,box.clientWidth<470?24:box.clientWidth<655?40:64);
+    box.style.setProperty("--cols",cols);
+    const ticks=el("ticks");ticks.replaceChildren();
+    for (const c of [...new Set([1,Math.floor(cols/2),cols])]) {
+      const t=document.createElement("span"); t.textContent=String(c);t.style.gridColumn=String(c);ticks.append(t);
+    }
+    const holder=el("bands");holder.replaceChildren();
+    for(const a of displayed) {
+      const item=data.rows[a-1], b=document.createElement("button");
+      b.type="button";b.className="band";
+      b.setAttribute("aria-label",txt("第 "+a+" 行，"+item.end+" 个进制中通过 "+item.hits[mode]+" 个","Row "+a+", "+item.hits[mode]+" of "+item.end+" pass"));
+      const left=document.createElement("span");left.textContent=String(a);
+      const grid=document.createElement("span");grid.className="tiles";grid.setAttribute("aria-hidden","true");
+      for(let c=1;c<=Math.min(cols,item.end);c++) {
+        const q=document.createElement("i");
+        if(!test(a,c)) q.className="fail";
+        grid.append(q);
+      }
+      const right=document.createElement("span");right.textContent=fmt(item.hits[mode])+" / "+fmt(item.end);
+      b.append(left,grid,right);b.addEventListener("click",ev=>{
+        const cell=ev.target.closest("i");
+        choose(a,cell?[...grid.children].indexOf(cell)+1:0);
+      });
+      holder.append(b);
+    }
+    set("hint",txt(
+      "图中选取若干行，每行最多显示前 "+cols+" 列。右侧统计该行落入前 N 个进制的全部位置。点行或格子，再用下方列号查看任意位置。",
+      "Selected rows show up to "+cols+" leading columns. Counts cover all included places in each row, even beyond the visible tiles. Select a row or tile, then use the column field to inspect any place."));
+    inspect();
+  }
+  function paint() {
+    data = prefix(N);
+    const last=data.rows.length;
+    displayed=[...new Set([1,2,3,4,8,16,32,64,128,256,512,1024,last].filter(a=>a<=last))];
+    if(last>32) displayed=displayed.filter(a=>a>=4&&a!==8&&a!==32);
+    if(!displayed.includes(j)) j=last;
+    Array.from(el("rules").children).forEach((b,i)=>{
+      b.textContent=names()[i];b.setAttribute("aria-pressed",String(i===mode));
+    });
+    set("observed",pct(data.counts[mode]/N));
+    set("total",fmt(data.counts[mode])+" / "+fmt(N));
+    set("limit",pct(limits[mode]));
+    draw();
+  }
+  function translate() {
+    document.documentElement.lang=zh?"zh-Hans":"en";
+    document.title=txt("进制与自然密度","Radices and natural density")+" · a1gaoshanlaiyige";
+    el("language").lang=zh?"en":"zh-Hans";
+    const labels = {
+      home:["← 数学研究手稿","← Research notes"],language:["English","中文"],
+      title:["进制与自然密度","Radices and natural density"],
+      lead:["从 2 开始，把进制 B 排成长度为 1、2、3……的各行。第 j 行第 r 列的标签为 n = ⌊j/r⌋ − 1。选择一条规则，看看哪些进制能通过。","Arrange radices B starting at 2 in rows of lengths 1, 2, 3 and so on. Column r in row j has label n = ⌊j/r⌋ − 1. Choose a rule to see which radices pass."],
+      sampleLabel:["前 N 个进制","First N radices"],observedLabel:["通过比例","Observed share"],totalLabel:["通过数 / 总数","Passing / total"],limitLabel:["极限","Limiting share"],heading:["各行开头的格子","Leading positions by row"],yes:["通过","Pass"],no:["未通过","Fail"],left:["行 j","Row j"],right:["通过 / 总数","Pass / total"],colLabel:["列 r","Column r"],
+      more:["怎样读这张表","About the counts"],
+      how:["行号就是该行总长度。第 j 行第 r 个进制是 j(j−1)/2 + r + 1。序列允许在最后一行中间停下。选择 131,328 可看到完整的 512 行，选择 131,605 会再加入第 513 行的前 277 格。","Row j has length j. Its r-th radix is j(j−1)/2 + r + 1. A prefix can end partway through a row. Choose 131,328 for exactly 512 rows, then 131,605 to include the first 277 places of row 513."],
+      why:["通过数逐格计算。极限来自补篇中的证明。平方数一项取前 4,096 个平方数的权重和，剩余误差小于 0.000000000005。四个例子均可写成只出现一次赋值关系的公式。","Counts are computed place by place. The limits follow from the paper. The square case uses the first 4,096 squares, with a remaining error below 0.000000000005 as a fraction. All four examples use one valuation atom each."],
+      paper:["阅读补篇 PDF ↗","Read the paper ↗"],credit:["a1gaoshanlaiyige · 数学研究手稿 · 2026","a1gaoshanlaiyige · Mathematical Research Notes · 2026"]
+    };
+    Object.entries(labels).forEach(([id,a])=>set(id,txt(...a)));
+    el("rules").setAttribute("aria-label",txt("通过条件","Acceptance rule"));
+    el("prev").setAttribute("aria-label",txt("上一列","Previous column"));
+    el("next").setAttribute("aria-label",txt("下一列","Next column"));
+      paint();
+  }
+  el("language").addEventListener("click",()=>{
+    zh=!zh;
+    try { if (location.protocol==="https:") localStorage.setItem("mrn-language",document.documentElement.lang) } catch {}
+    translate();
+  });
+  el("sample").addEventListener("change",e=>{N=Number(e.target.value);j=0;paint();choose(j,0)});
+  [...el("rules").children].forEach((b,i)=>b.addEventListener("click",()=>{mode=i;paint();choose(j,0)}));
+  el("prev").addEventListener("click",()=>choose(j,r-1));
+  el("next").addEventListener("click",()=>choose(j,r+1));
+  el("column").addEventListener("change",ev=>{
+    const x=ev.target.valueAsNumber;
+    choose(j,Number.isInteger(x)?Math.min(data.rows[j-1].end,Math.max(1,x)):r);
+  });
+  el("column").addEventListener("keydown",ev=>{if(ev.key==="Enter")ev.target.blur()});
+  let width=el("figure").clientWidth;
+  window.addEventListener("resize",()=>{
+    const now=el("figure").clientWidth;if(now!==width){width=now;draw();if(!manual) choose(j,0)}
+  });
+  el("sample").value=String(N);translate();choose(j,0);
+})();
+</script>
+</body>
+</html>
