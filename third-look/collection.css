@@ -1,0 +1,46 @@
+/* Keep the typography and bilingual controls of the first release. */
+.backline{gap:14px;flex-wrap:wrap}
+.backline a:hover,.fine a:hover{text-decoration:underline;text-underline-offset:4px}
+.collect{max-width:960px;padding:50px 0 22px}
+.collect h1{font-size:clamp(42px,5.1vw,68px);max-width:90%;text-wrap:balance}
+.collect>p,.fine{max-width:78ch}
+.collect>p{max-width:690px}
+.reader{max-width:840px;margin:48px auto 0}
+.reader .lead>p{font-size:21px;line-height:1.63}
+.reader .byline{margin:0 0 25px;color:var(--dim);font-size:14px}
+.eyebrow{flex-wrap:wrap}
+.eyebrow .rule{display:inline-block}
+.actions a:not(.download),.license a{color:var(--blue)}
+.entry{border-top:1px solid var(--line);padding:34px 0 38px;display:grid;grid-template-columns:minmax(150px,25%) minmax(0,1fr);gap:24px;align-items:baseline}
+.entry>div:last-child{max-width:775px}
+.entry .marker{color:var(--blue);font-size:12px}
+.marker>span:first-child{opacity:.65;padding-inline:4px}
+.entry h2{font-size:clamp(27px,3vw,37px);letter-spacing:-.026em;text-wrap:balance}
+.entry h2 .zh,.notes h2 .zh{font-size:.88em;letter-spacing:0;line-height:1.45}
+.entry p,.notes p{font-size:16px;line-height:1.75;color:var(--dim);margin:12px 0 16px;max-width:76ch}
+.part+.part{margin-top:35px}
+.notes{margin:38px 0}.notes h2{font-size:28px}
+.fine{margin:0 0 44px;color:var(--dim);font-size:14px;line-height:1.75}
+main>.fine{border-top:1px solid var(--line);max-width:100%;padding-top:24px}
+.fine p{max-width:89ch;margin-bottom:7px}
+.fine .extras{margin-top:14px}
+#cite{margin-top:35px;margin-bottom:34px}
+#bib{text-align:left}
+footer{border-top:1px solid var(--line);flex-wrap:wrap}
+@media(max-width:850px){
+  .entry{grid-template-columns:1fr;gap:11px;padding:25px 0 29px}
+  .collect{padding:33px 0 7px}.collect h1{max-width:none}
+  .part+.part{margin-top:26px}.reader{margin-top:32px}
+}
+@media(max-width:560px){
+  .entry p,.notes p{font-size:15px}
+  .collect h1{font-size:38px;line-height:1.15}
+  .reader .lead>p{font-size:18px}
+  .extras{gap:14px 18px}
+  .bar{row-gap:10px}.eyebrow{gap:8px}
+  .backline,.nextprev{gap:12px;flex-wrap:wrap}
+  .reader .lead h1{font-size:32px}
+  .reader .lead h1 .zh{font-size:28px}
+  .fine{margin-bottom:26px}
+  .actions a,.extras a{min-height:34px}
+}

@@ -2,6 +2,8 @@
 
 **15 December 2026** · 12 manuscripts · 88 PDF pages · [Web edition](https://a1gaoshanlaiyige.github.io/math-research-notes/) · [Download the full edition](https://github.com/a1gaoshanlaiyige/math-research-notes/raw/refs/heads/gh-pages/release-01.zip) · [BibTeX](release-01.bib)
 
+[Three further preprints and interactive tables](https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/) · [第三辑复算说明](https://github.com/a1gaoshanlaiyige/math-research-notes/blob/6c1170921cbc11d82460a100f3f29b4b394cb732/third-look/VERIFY.md)
+
 These AI-assisted research manuscripts have not undergone external peer review. Each entry on the website describes which results have supporting Lean files, which calculations have been checked, and which steps require independent mathematical review. The collection makes no priority claims.
 
 本辑收录 12 篇 AI 辅助完成的研究手稿。网页提供中英文摘要与核验范围。点击下表中的题名可读原稿，点击 PDF 可读排印版。

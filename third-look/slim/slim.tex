@@ -1,0 +1,378 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Universality of slim transportation polytopes with zero-one line sums},
+ pdfauthor={a1gaoshanlaiyige},pdfsubject={Research preprint}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\G}{\mathcal G}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{Universality of slim transportation polytopes\\with zero-one line sums}
+\author{a1gaoshanlaiyige}
+\date{16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a polynomial-time construction representing any nonempty rational
+polytope by the entire set of nonnegative $3\times c\times h$ arrays with
+prescribed line sums in $\{0,1\}$. Each line of sum one contains two or
+three cells allowed by the margins, and a single feasible array is positive
+on all allowed cells. The isomorphism and its inverse are rational affine.
+The construction answers two questions of Yu on fractional triangle
+decompositions. Its main step represents $q$ ternary literal equations
+using $c=14q$ and $h=18q$. A pair of oppositely placed copies of each
+equation permits all occurrences of a variable to be connected in one cycle.
+\end{abstract}
+
+\section{The whole transportation polytope}
+
+Let $A,B,C$ be finite disjoint sets. A line of an array
+$T\in\R_{\geq 0}^{A\times B\times C}$ is obtained by fixing two indices.
+Write $P(b)$ for the set of these arrays with all line sums prescribed
+by three lists $b=(b^{AB},b^{AC},b^{BC})$. A format is \emph{slim} if
+one index set has size three.
+
+For zero-one line sums let $\G$ be the tripartite graph with an edge
+for each pair whose prescribed sum is one. A cell is \emph{allowed} if
+its three pairs are edges of $\G$. All other cells vanish by nonnegativity.
+Thus $P(b)$ is exactly the set of nonnegative weights on the triangles of
+$\G$ for which the weights at each edge sum to one. A priori, an allowed
+cell might vanish throughout $P(b)$.
+
+De Loera and Onn~\cite{DO} proved universality for slim transportation
+polytopes with general line sums. Yu~\cite[Theorem~1.2]{Yu} obtained an
+entire slim polytope with line sums in $\{0,1,2\}$ and a separate
+representation by a face of a polytope with all line sums one.
+In the latter construction a face can suppress cells that the margins
+alone would allow. Yu~\cite[\S7, p.~22]{Yu} asks whether whole polytopes
+with zero-one line sums and at most three triangles per edge are universal,
+and whether one can also retain the slim format.
+
+\begin{theorem}\label{thm:main}
+Given a nonempty bounded polytope $K$ by rational linear inequalities,
+one can construct in polynomial time a rational affine isomorphism,
+with rational affine inverse, from $K$ onto a whole $P(b)$ of format
+$3\times c\times h$ with the following properties.
+\begin{enumerate}
+\item Every line sum belongs to $\{0,1\}$.
+\item Every edge of $\G$ belongs to exactly two or three triangles.
+\item Some $T\in P(b)$ is positive on every allowed cell.
+\end{enumerate}
+\end{theorem}
+
+In particular, the allowed cells coincide with the union of the supports
+of feasible arrays. The bound of three applies in all directions. Yu's entire slim construction has line bounds $(3,2,2)$.
+Here we use bounds $(3,3,3)$ to eliminate the line sum two.
+
+The theorem concerns affine geometry. A general isomorphism of this kind
+cannot be required to preserve integer points in both directions. For
+example, $[0,2]$ contains three integer points, whereas an integer array
+with zero-one line sums is a zero-one array and hence a vertex. A segment
+has only two vertices. For the intermediate systems below, however, the
+maps do preserve integer points.
+
+\section{Three colours and one equation}\label{sec:colours}
+
+A literal in a variable $X_i\in[0,1]$ is $X_i$ or $1-X_i$.
+Consider $q\geq 1$ equations of the form
+\begin{equation}\label{eq:row}
+ x+y+z=1,
+\end{equation}
+where each slot is a literal. Repetitions are permitted, and each variable
+must occur. A \emph{strict} solution has $0<X_i<1$ for every $i$.
+
+\begin{lemma}\label{lem:literal}
+For a feasible system of this form there is a whole zero-one line-sum
+representation with $|A|=3$, $|B|=14q$, $|C|=18q$ and $78q$ allowed
+cells. Each line of sum one has two or three allowed cells. On the
+solution set each allowed coordinate equals a literal, and each $X_i$ can
+be read from one coordinate or its complement. The construction takes
+polynomial time. A strict solution yields simultaneous positivity on
+all allowed cells.
+\end{lemma}
+
+We prove the lemma in this section and the next. Use $A=\{1,2,3\}$ as a
+set of colours. Specify a simple bipartite graph $H$ with parts $B,C$ and
+a palette $S_v\subseteq A$ of size $\deg_H(v)$ at each vertex $v$.
+The edges of $H$ give the ones in $b^{BC}$. Membership of a colour in a
+palette gives the ones in $b^{AB}$ and $b^{AC}$. Every remaining sum
+is zero. The full array equations now have a convenient form.
+\begin{itemize}
+\item Each edge $uv$ of $H$ carries a probability vector on $S_u\cap S_v$.
+\item At each vertex $v$ the incident weights of each colour in $S_v$
+sum to one.
+\end{itemize}
+These conditions suffice because the entries at all other positions are
+forced to zero. In particular, the colours on an edge must be determined
+by the two palettes alone.
+
+\paragraph{Two-colour paths.}
+Use the cyclically ordered pairs $12,23,31$ as types. An edge of type
+$ij$ has available colours $\{i,j\}$ with respective weights $t,1-t$.
+All vertices of degree three have the full palette. Two rules will suffice
+for transmitting parameters.
+
+\begin{itemize}
+\item At a degree-three vertex with one edge of each type, the three
+parameters are equal. Indeed, the equation for colour~1 is
+$t_{12}+1-t_{31}=1$, and the other two follow by cyclic permutation.
+We call such a vertex a splitter.
+\item At a degree-two vertex with palette $\{i,j\}$ and two edges of
+type $ij$, the two parameters sum to one. We call this vertex a relay.
+\end{itemize}
+
+A link of type $ij$ joins two degree-three vertices by a path with private
+relays, all of palette $\{i,j\}$. Use one relay for endpoints on the same
+side of $H$ and two for endpoints on opposite sides. This realizes the
+desired palette intersection on every edge. The parameters at the ends
+of the path are complementary in the first case and equal in the second.
+Either end determines all weights on the path.
+
+\paragraph{Reading a row.}
+Use a central edge between two degree-three vertices, with vector $(x,y,z)$
+in colour order. Each endpoint has two places left for links, called ports.
+Choose their types as in Table~\ref{tab:ports}.
+\begin{table}[hb]
+\centering
+\caption{Link types and the forced parameters at a central edge.}
+\label{tab:ports}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{First port} & \multicolumn{2}{c}{Second port}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Endpoint & Type & Parameter & Type & Parameter\\
+\midrule
+First  & $12$ & $1-x$ & $23$ & $z$\\
+Second & $23$ & $1-y$ & $31$ & $x$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the first endpoint the equations for colours~1 and~3 give
+$x+t_{12}=1$ and $z+1-t_{23}=1$. At the second endpoint colours~2
+and~1 give $y+t_{23}=1$ and $x+1-t_{31}=1$. In both cases the remaining
+equation follows from \eqref{eq:row}. Conversely, for any probability
+vector on the central edge these four parameters satisfy all endpoint
+equations. Every slot is thus visible at some port.
+
+\section{Joining all occurrences of each variable}
+
+For each row take two disjoint copies of the central edge and its ports.
+Place the first endpoint in $B$ in one copy and in $C$ in the other.
+After substituting the literals of the row in Table~\ref{tab:ports},
+each port has an intended parameter $X_i$ or $1-X_i$. This description
+guides the construction of $H$. We impose no equations beyond the margins.
+
+\paragraph{Signs.}
+Mark a port by $i$ and by $\epsilon=+1$ for $X_i$, or $\epsilon=-1$
+for $1-X_i$. Set $\chi=+1$ on $B$, $\chi=-1$ on $C$, and
+$\sigma=\epsilon\chi$. Given an actual parameter $t$, its decoded
+value is $t$ if $\epsilon=+1$ and $1-t$ otherwise. For two ports of the
+same type and variable with opposite $\sigma$, a link is feasible
+exactly when their decoded values agree. Indeed, on the same side
+$\epsilon$ changes sign and $t$ is complemented. On opposite sides
+$\epsilon$ and $t$ both stay the same.
+
+\paragraph{Splitter pairs.}
+Give each central port its own splitter in $B$ and join the two by a
+link of the port's type. Mark the splitter by the same variable and
+the opposite $\sigma$ to that of the central port. All its ports have this
+same mark, so equality of their parameters gives equality of their decoded
+values. Corresponding central ports of the two copies have the same
+$\epsilon$ and opposite $\chi$. Their splitters therefore have opposite
+$\sigma$, and the two unused types are the same at both splitters.
+Join them by one link of each unused type.
+
+\paragraph{One cycle per variable.}
+Before inserting relays, view the links between splitters of a fixed
+variable as abstract edges. They form disjoint cycles of length two,
+each on one pair of splitters. Every splitter has two different types
+on its two cycle edges. Hence each cycle uses at least two of the three
+types, so any two cycles have a type in common. Select one edge of
+that type from each cycle. Write the edges as $u_+v_-$ and $w_+z_-$
+with subscripts giving $\sigma$. Replace them by
+\[
+                    u_+z_- \quad\text{and}\quad w_+v_- .
+\]
+Cutting one edge in each cycle leaves two paths, and the new edges
+join them into one cycle. All port types and the opposite-sign condition
+are preserved. Repeating this operation connects all splitters of
+the given variable. Carry it out separately for every variable.
+Expand all links into private relay paths. Even if a pair retains two
+parallel abstract links, the distinct interior vertices make $H$ simple.
+
+\paragraph{The two affine maps.}
+In any feasible array, the link and splitter rules now give a single
+decoded value $X_i$ across all ports of variable $i$. By
+Table~\ref{tab:ports}, the central entries equal precisely the intended
+literals. Their sum gives the required row. Conversely, a solution of the
+literal system fixes the central triples and all port parameters. Opposite
+signs guarantee compatibility along every link and all relay weights are
+unique. This gives inverse maps. Every allowed coordinate is a literal
+because every propagation step copies or complements a value. To read
+$X_i$ one may choose any central occurrence and undo its complementation.
+A strict solution therefore gives positive weights simultaneously.
+
+\paragraph{Size and support.}
+There are $2q$ central edges, $4q$ central endpoints and $8q$ splitters.
+The $8q$ links between splitters each have one relay in $C$.
+Of the $8q$ links from central ports, $4q$ have one relay in $C$ and
+$4q$ have one in each part. Thus
+\[
+ |B|=2q+8q+4q=14q,\qquad |C|=2q+8q+4q+4q=18q .
+\]
+The $2q$ central edges allow three colours each. The other
+$2(8q+4q)+3(4q)=36q$ edges allow two each, giving $78q$ allowed cells.
+For a line indexed by a vertex and a colour of its palette,
+the colour occurs on exactly two incident edges at a relay or splitter.
+At a central endpoint it occurs on the central edge and on one or two
+links. This verifies the bound in all directions. The number of cycle
+joins is linear in $q$ and even a full scan at each join is polynomial.
+This proves Lemma~\ref{lem:literal}.\hfill$\square$
+
+\section{A strict literal system for any rational polytope}
+
+\begin{lemma}\label{lem:strict}
+A nonempty rational polytope given by inequalities is rationally affinely
+isomorphic to the solution set of a system of the form \eqref{eq:row}
+admitting a strict solution. The system and both maps are computable
+in polynomial time.
+\end{lemma}
+
+\begin{proof}
+We adapt the use of literals in~\cite[\S4]{Yu}. The issue for a
+lower-dimensional polytope is that some slack variables could be forced
+to vanish. We handle those inequalities separately.
+
+If the ambient space has dimension zero, the single row $u+u+u=1$
+represents its unique point. Otherwise write the input coordinates as
+$p_i$. By rational linear programming~\cite{Kha}, find a positive integer
+$M$ of polynomial bit length strictly greater than every $|p_i|$ on $K$.
+Set $X_i=1/2+p_i/(4M)$, so $1/4<X_i<3/4$ on the image of $K$.
+Drop constant tautologies. In each remaining inequality substitute these
+new coordinates, replace negative coefficients using
+$-aX_i=a(1-X_i)-a$, and clear denominators. The result has the form
+\begin{equation}\label{eq:ineq}
+                 \sum_j a_j\ell_j\leq b,
+         \qquad a_j\in\mathbb Z_{>0},\quad b\in\mathbb Z ,
+\end{equation}
+where the $\ell_j$ are literals. Nonemptiness and positivity imply $b>0$.
+Boundedness ensures that each original coordinate occurs.
+
+Choose an integer $m$ for this row with $2^m>\max\{b,\sum_j a_j\}$,
+using the smallest such exponent. Form
+\[
+               Z=\sum_j 2^{-m}a_j\ell_j,\qquad
+               D=1-2^{-m}b.
+\]
+Both quantities lie strictly between zero and one on the image of $K$.
+Halving a literal $u$ to obtain $v$ uses $v+v+(1-u)=1$.
+Adding $u,v$ to obtain $w$ uses $u+v+(1-w)=1$.
+Complements of complemented literals are simplified. For each coefficient
+use repeated halvings of $\ell_j$ and sum just the terms selected by the
+binary expansion of $a_j/2^m$. All partial sums are positive and no larger
+than $Z$. A one-term sum needs no new variable.
+
+To form the dyadic constant $D$ using the same rules, first fix
+$r$ by $r+r+r=1$. Halve $r$ and add the result to $r$ to obtain $1/2$.
+Successive halvings and the finite binary expansion of $D$ suffice.
+All variables used for constants are unique and strictly between zero
+and one. The number of rows so far is polynomial in the binary input
+length because $m$ is bounded by the bit length of the larger integer
+used to choose it.
+
+Maximize the slack of \eqref{eq:ineq} over the original polytope by
+rational linear programming. If this maximum is zero, compute $E=D/2$
+and impose
+\[
+                         Z+E+E=1.
+\]
+Otherwise introduce a fresh variable $s\in[0,1]$ and impose
+\[
+                         Z+D+s=1 .
+\]
+In the first case the equality holds throughout the input polytope.
+In the second case $s=1-D-Z$ is nonnegative and strictly less than one.
+To obtain a common strict solution, average one point of positive slack
+for each inequality of the second kind. Each of these slacks is then
+positive by affinity. If there are no such inequalities, take any point
+of $K$. All other variables are strict throughout $K$.
+
+Conversely, the rows enforce every inequality after inverting the
+coordinate change. Each auxiliary value is uniquely determined and
+rational affine in the input coordinates. The inverse simply reads the
+original transformed coordinates and undoes the scaling. The construction
+uses a polynomial number of exact linear programs and arithmetic
+operations on rational numbers of polynomial bit length. In particular,
+clearing denominators within one row uses at most the sum of their bit
+lengths for the product, and the subsequent halvings and additions add
+only polynomially many bits to the affine descriptions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Apply Lemma~\ref{lem:strict} and then Lemma~\ref{lem:literal}. The
+strict solution from the first lemma supplies the array positive on every
+allowed cell in the second. The inverse construction reads a literal
+from a central edge for each transformed input coordinate and then
+recovers its original value. This works on the whole set of arrays
+satisfying the prescribed margins.
+\end{proof}
+
+\section{An example with denominator seven}
+
+The three rows
+\[
+             X+X+(1-Y)=1,\qquad Y+Y+(1-Z)=1,\qquad X+Y+Z=1
+\]
+force $Y=2X$, $Z=4X$ and $7X=1$. Their solution is strict.
+Lemma~\ref{lem:literal} gives a $3\times42\times54$ array with $234$
+allowed cells. There are six central edges, and each of their twelve
+endpoints has exactly one colour present on all three incident edges.
+These account for the eighteen lines with three allowed cells. The other
+lines of sum one have two allowed cells each, so there are
+$(3\cdot234-3\cdot18)/2=324$ of them.
+
+The entire feasible set consists of a single array. All allowed weights
+have denominator seven, since they are among $X,Y,Z$ and their
+complements. Thus the line equations determine a strictly positive
+solution on the allowed cells while excluding all integer arrays.
+
+\newpage
+\section*{Research statement}
+\paragraph{Provenance and disclosure.}
+This preprint develops the main construction of the author's
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/combinatorics/slim-zero-one-universality.md}{archived research note}
+of 12 December 2026. AI tools assisted with research and drafting. OpenAI Codex assisted with this revision and with exact checks of five examples. These checks cover the stated instances only. This work has not
+undergone external peer review. No priority claim is made.
+
+\paragraph{License.}
+\copyright\ 2026 a1gaoshanlaiyige.
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons
+Attribution 4.0 International (CC BY 4.0)}.
+
+\begin{thebibliography}{9}
+
+\bibitem{DO}
+J.~A. De Loera and S.~Onn.
+\href{https://doi.org/10.1137/040610623}{All linear and integer programs
+are slim 3-way transportation programs}.
+\emph{SIAM Journal on Optimization} \textbf{17} (2006), 806--821.
+
+\bibitem{Kha}
+L.~G. Khachiyan.
+\href{https://www.mathnet.ru/eng/dan42319}{A polynomial algorithm in linear programming}.
+\emph{Doklady Akademii Nauk SSSR} \textbf{244} (1979), 1093--1096.
+
+\bibitem{Yu}
+Xiyao Yu.
+\href{https://optimization-online.org/wp-content/uploads/2026/10/local_threshold_preprint.pdf}{A sharp local threshold for integer feasibility in three-way transportation polytopes}.
+\emph{Optimization Online}, preprint, 11 October 2026.
+See Theorem~1.2 on p.~3 and \S7 on p.~22.
+
+\end{thebibliography}
+\end{document}
