@@ -1,0 +1,324 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=26mm,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Superlinear lower bounds for BCK and BoolBCK non-redundancy},
+ pdfauthor={a1gaoshanlaiyige},pdfsubject={Combinatorics and constraint satisfaction}}
+\newcommand{\Rela}{\mathsf{BCK}}
+\newcommand{\Bool}{\mathsf{BoolBCK}}
+\DeclareMathOperator{\NR}{NRD}
+\newcommand{\e}{\mathbf e}
+\newcommand{\F}{\mathbb F}
+\newcommand{\word}[1]{\texttt{#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{Superlinear lower bounds for BCK and\\BoolBCK non-redundancy}
+\author{a1gaoshanlaiyige}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+How many constraints can a satisfiable instance contain if every
+constraint has a witness violating that constraint alone? For the
+five nonidentity permutations of three colors we construct instances
+with at least $(1/3-o(1))n\log n/\log\log n$ constraints on $n$ variables.
+This rules out the linear bound asked about by Brakensiek et al.
+The nine-bit permutation-matrix predicate has the same lower bound
+with constant $1/9$. The construction shares one variable per point
+of a product of edge sets. Two six-cycle colorings ensure that a
+single shared assignment supports all the required slices.
+\end{abstract}
+
+\section{The predicates and the bound}
+
+An $R$-constraint applies a relation $R$ to an ordered tuple of variables.
+A \emph{private witness} for a constraint is an assignment violating
+it and satisfying all the others. An instance is \emph{non-redundant}
+if every constraint has a private witness. Write $\NR(R,n)$ for the
+largest size of such an instance on $n$ variables.
+
+We use the convention of Brakensiek et al.~\cite{upper}, writing triples
+as words. Thus
+\[
+ \Rela=\{021,102,120,201,210\}\subseteq\{0,1,2\}^3.
+\]
+Its Boolean counterpart $\Bool$ accepts exactly the nine-bit words
+whose $3\times3$ row-major matrices are permutation matrices other than
+the identity. These relations have been studied in connection with
+chain length and CSP sparsification \cite{chain,shrink,upper}.
+
+\begin{theorem}\label{th:main}
+For natural logarithms and all sufficiently large $n$,
+\begin{align*}
+ \NR(\Rela,n)&\ge \left(\tfrac13-o(1)\right)
+                  \frac{n\log n}{\log\log n},\\
+ \NR(\Bool,n)&\ge \left(\tfrac19-o(1)\right)
+                  \frac{n\log n}{\log\log n}.
+\end{align*}
+Both families are satisfiable. The three argument positions in the
+first family use disjoint variable sets. Every triple in each chosen
+private witness is a permutation, with $012$ at the exceptional clause.
+\end{theorem}
+
+Brakensiek et al.~\cite[Theorems 1.1--1.2]{upper} give upper bounds
+$O(n^{4/3})$ and $O(n^{3/2}\log^{5/2}n)$, respectively. Their
+Section~6 asks whether $\NR(\Rela,n)=O(n)$ is possible.
+We rule out this possibility. The lower bounds leave the exact orders of growth open. In particular, the nine-bit relation here is
+the full predicate, distinct from its projections studied in
+\cite{shrink,upper}.
+
+\clearpage\section{A product of edge sets}\label{sec:product}
+
+Let $G=(A,B,E)$ be a finite simple bipartite graph with no four-cycle,
+and let $m=|E|\ge1$. Fix $k\ge1$. For $\e=(e_1,\ldots,e_k)\in E^k$,
+write $\e_{-j}$ for the tuple with $e_j$ deleted. Use one variable $C_{\e}$
+at each point of $E^k$. Fixing a coordinate $j$ and a tuple $\mathbf f$
+of the other edges defines a \emph{slice}. Allocate private variables
+$A_{j,\mathbf f,a}$ and $B_{j,\mathbf f,b}$ for its copy of $A$ and $B$.
+
+For each pair $(j,\e)$, write $e_j=ab$ with $a\in A$ and $b\in B$,
+and impose the constraint
+\begin{equation}\label{eq:clause}
+ \Rela\bigl(A_{j,\e_{-j},a},B_{j,\e_{-j},b},C_{\e}\bigr).
+\end{equation}
+There are $k m^{k-1}$ slices. Assigning $0,2,1$ to the three
+types of variables, respectively, satisfies every constraint.
+
+\begin{lemma}\label{lem:product}
+The instance \eqref{eq:clause} is non-redundant, with
+\[
+   N=m^k+k m^{k-1}(|A|+|B|)\quad\text{variables},\qquad
+   T=k m^k\quad\text{constraints}.
+\]
+\end{lemma}
+
+The counts follow from the construction. To see the difficulty in
+finding a witness, prescribe the third colors $C_{\e}$ first.
+Each slice now has an edge coloring, and we must supply vertex colors
+that complete each edge to a permitted triple, apart from one specified
+exception in one slice. The third color at a point belongs to all $k$
+slices through that point. For $k=2$, one may picture the points as an $m\times m$ square.
+Our task is to disturb one row at a single position while keeping
+every column completable, even the column through that position.
+The next two certificates achieve this in all dimensions.
+
+\subsection{Isolating an edge}
+Number the vertices of a six-cycle $0,\ldots,5$ in cyclic order.
+Edge $t$ joins $t$ to $t+1$ modulo six. Even vertices belong to the
+first part. The even endpoint always supplies the first argument.
+
+\begin{lemma}\label{lem:fold}
+For any edge $a_*b_*$ of $G$ and $d\in\{0,5\}$ there is a
+bipartition-preserving graph map to the six-cycle under which the
+inverse image of edge $d$ consists of $a_*b_*$ alone.
+\end{lemma}
+\begin{proof}
+For $d=5$, map $a_*$ and $b_*$ to $0$ and $5$.
+Map the other neighbors of $a_*$ to $1$ and the other neighbors
+of $b_*$ to $4$. Send the remaining vertices of $A$ to $2$ and
+those of $B$ to $3$. An edge mapping to $\{4,1\}$ would complete
+a four-cycle through $a_*b_*$. All other images of edges are consecutive
+on the cycle, and the only preimages of $0,5$ are $a_*,b_*$.
+For $d=0$, compose with the reflection $x\mapsto -x\bmod 6$.
+\end{proof}
+
+\subsection{Two coloring certificates}\label{sec:tables}
+A state $s$ is an integer from $0$ to $7$, viewed as three bits.
+Write $\vee$ for bitwise OR. The first array lists the vertex colors
+$P_t(s)$ and edge colors $Q_t(s)$ for the first cycle. Read each
+eight-digit word from left to right in order of increasing $s$.
+The second array lists a vertex completion for each of ten edge words
+on the second cycle. Both six-digit words start at index zero.
+\clearpage\noindent
+\begin{minipage}[t]{.46\linewidth}\centering
+\begin{tabular}[t]{@{}ccc@{}}
+\toprule
+$t$ & $P_t$ & $Q_t$\\ \midrule
+0 & \word{00211222} & \word{11000000}\\
+1 & \word{22122111} & \word{01010000}\\
+2 & \word{10201222} & \word{21112111}\\
+3 & \word{02020000} & \word{10101111}\\
+4 & \word{21212222} & \word{00001111}\\
+5 & \word{12120000} & \word{21002111}\\ \bottomrule
+\end{tabular}
+
+\medskip
+\small The masks on the second cycle are
+\[
+ (r_0,\ldots,r_5)=(0,1,3,2,6,4).
+\]
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering
+\begin{tabular}[t]{@{}cc@{}}
+\toprule
+Edge word & Vertex word\\ \midrule
+\word{000000}&\word{121212}\\
+\word{000011}&\word{212120}\\
+\word{011000}&\word{120212}\\
+\word{100111}&\word{021202}\\
+\word{110000}&\word{202121}\\
+\word{110011}&\word{202120}\\
+\word{111100}&\word{202021}\\
+\word{111111}&\word{020202}\\
+\word{210012}&\word{102120}\\
+\word{211112}&\word{102020}\\ \bottomrule
+\end{tabular}
+\end{minipage}
+\par\medskip
+
+For vertex word $p$ and edge word $q$, form at position $u$ the word
+\[
+ \begin{cases}
+    p_u\,p_{u+1}\,q_u,&u\text{ even},\\
+    p_{u+1}\,p_u\,q_u,&u\text{ odd},
+ \end{cases}
+ \qquad\text{with subscripts modulo six.}
+\]
+Reading the first array down each column gives permitted words at all
+positions except $u=5$, $s=0$, where the word is $012$.
+For instance the column $s=0$ gives $p=\word{021021}$ and
+$q=\word{102102}$. Every pair in the second array gives six permitted
+words by the same test.
+
+The remaining check is that for every $t$ and every background state
+$b$, the edge word
+\begin{equation}\label{eq:word}
+       \bigl(Q_t(b\vee r_u)\bigr)_{u=0}^5
+\end{equation}
+appears in the second array. To make this check transparent, label
+its rows $0,\ldots,9$ from top to bottom. The row numbers for
+$b=0,\ldots,7$ are given below, one digit per state.
+\begin{center}
+\begin{tabular}{@{}ccl@{\qquad}ccl@{}}
+\toprule
+$t$ && Rows for $b=0,\ldots,7$ & $t$ && Rows for $b=0,\ldots,7$\\ \midrule
+0 && \word{44000000} & 3 && \word{31317777}\\
+1 && \word{26260000} & 4 && \word{11117777}\\
+2 && \word{97779777} & 5 && \word{85119777}\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example $t=5$, $b=0$ gives \word{210012}, so row $8$
+supplies the vertex word \word{102120}.
+
+\subsection{One exceptional clause}
+\begin{proof}[Proof of Lemma~\ref{lem:product}]
+Fix $(i,\e^*)$. Apply Lemma~\ref{lem:fold} once per coordinate,
+distinguishing $e_j^*$ and taking $d=5$ for $j=i$ and $d=0$
+otherwise. Write $u_j(e)$ for the image edge of $e$ in coordinate $j$.
+Use this same map in every slice of that coordinate. Define
+\begin{equation}\label{eq:shared}
+ C_{\e}=Q_{u_i(e_i)}
+        \left(\bigvee_{j\ne i}r_{u_j(e_j)}\right)
+\end{equation}
+with the empty OR equal to zero.
+
+In an $i$-slice, the state in \eqref{eq:shared} is constant. Pull the
+vertex colors of that column of the first table back along the $i$th
+map. An exception occurs precisely when $u_i(e_i)=5$ and the state
+is zero. Only mask $r_0$ vanishes, so the second condition holds
+exactly when $e_j=e_j^*$ for all $j\ne i$. The unique exception is
+therefore the prescribed constraint, with triple $012$.
+
+In a $j$-slice with $j\ne i$, the quantities $t=u_i(e_i)$ and
+$b=\bigvee_{\ell\notin\{i,j\}}r_{u_\ell(e_\ell)}$ are fixed. The edge
+colors on that slice are the pullback of \eqref{eq:word}. Use the
+corresponding vertex word of the second array. Every constraint in
+this slice is satisfied, including the one through $\e^*$ when the
+slice contains that point. All choices of vertex words use disjoint
+private variables, so they give a single assignment.
+\end{proof}
+
+\clearpage\section{From a finite graph to every large budget}
+
+For a power $q$ of two, let $G$ be the incidence graph of the points
+of $\F_q^2$ and the lines $y=tx+c$ with $t,c\in\F_q$. Each side has
+$q^2$ vertices of degree $q$. Two distinct points lie on at most one
+common line, so the graph has no four-cycle. In Lemma~\ref{lem:product}
+we obtain
+\[
+        N=q^{3k}(1+2k/q),\qquad T=kq^{3k}.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+For a given large $n$, choose $q$ to be the smallest power of two at
+least $\log n$ and set
+\[
+ k=\left\lfloor\frac{\log(n/(2\log n))}{3\log q}\right\rfloor .
+\]
+Then $\log n\le q<2\log n$, so $k\sim \log n/(3\log\log n)$
+and $2k/q=o(1)$. In particular $k\ge1$ and
+\[
+ N\le\frac{n}{\log n},\qquad
+ \frac{T}{N}=\frac{k}{1+2k/q}=(1-o(1))k
+\]
+for all sufficiently large $n$. Use $\lfloor n/N\rfloor$ disjoint
+copies and leave the remaining variables unused. A private witness
+in one copy extends by satisfying assignments on the others. The
+number of constraints is at least $(n-N)T/N$, giving the first bound.
+
+For the second bound, start with $\lfloor n/3\rfloor$ color variables.
+Replace each by three bits, and each ordered clause by the matrix
+whose rows are the three bit triples in argument order. Encode a color
+by the unit vector in its column, numbered from zero. The private
+witnesses give permutation matrices everywhere, with identity exactly
+at the intended constraint. They therefore work without any extra
+constraints enforcing unit vectors. The same encoding preserves the
+satisfying assignment. The factor of three in the variable budget gives
+the constant $1/9$.
+\end{proof}
+
+\begin{corollary}
+The same bounds apply to the length of a chain of strict decreases
+of solution sets. For the complementary predicates they apply to the
+minimum support of a reweighted subinstance preserving the total
+satisfied weight of every assignment within a multiplicative factor
+$1\pm\varepsilon$, for $0\le\varepsilon<1$.
+\end{corollary}
+\begin{proof}
+In any ordering, the private witness for the next clause is a solution
+lost at that step. After complementing all clauses of the unweighted
+instance, the same witness has value one and has value zero whenever
+its own clause is removed, regardless of the other weights.
+\end{proof}
+
+\smallskip\par\noindent\small\textbf{Provenance and verification.}
+This is a revised proof of the lower bound in \cite{notes}. The
+construction, finite color checks and corresponding integer bounds
+have supporting Lean~4 proofs. The logarithmic limits above
+are a paper argument. AI assisted in the research, drafting and
+verification. OpenAI Codex assisted with this revision, including the
+direct folding argument, the choice of parameters and checks of the
+displayed tables. This preprint has not been externally peer reviewed.
+
+\small\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{chain}
+C.~Bessiere, C.~Carbonnel and G.~Katsirelos.
+Chain length and CSPs learnable with few queries.
+In \emph{Proceedings of the AAAI Conference on Artificial Intelligence},
+34 (2020), \href{https://doi.org/10.1609/aaai.v34i02.5499}{1420--1427}.
+\bibitem{shrink}
+J.~Brakensiek, V.~Guruswami, B.~M.~P. Jansen, V.~Lagerkvist and
+M.~Wahlstr\"om.
+Super-linear lower bounds for CSP non-redundancy via shrinking instances.
+\href{https://arxiv.org/abs/2605.19055}{arXiv:2605.19055}, 2026.
+\bibitem{upper}
+J.~Brakensiek, D.~Conlon, V.~Guruswami, X.~He, J.~Nie, M.~Sankar
+and H.-H.~H. Yu.
+Upper bounds for CSP non-redundancy via locally decodable codes.
+\href{https://arxiv.org/abs/2610.38664v1}{arXiv:2610.38664v1}, 2026.
+\bibitem{notes}
+a1gaoshanlaiyige.
+BCK non-redundancy is not linear.
+\emph{Mathematical Research Notes}, Release~01, manuscript~003,
+December 2026.
+\href{https://a1gaoshanlaiyige.github.io/math-research-notes/003/}{Reading edition}.
+\end{thebibliography}
+\smallskip
+\noindent{\footnotesize \copyright\ 2026 a1gaoshanlaiyige.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{document}

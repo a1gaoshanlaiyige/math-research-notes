@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>105 阶圆分多面体 · Polar neighbours</title>
+<style>
+:root{color-scheme:light dark;--paper:#f6f5ee;--surface:#fffefa;--text:#17312f;--sub:#526665;--hair:#c8d4ce;--tint:#e5ece8;--hit:#086458;--onhit:#fff;--plus:#075f52;--up:#bce5d7;--minus:#9e3b17;--down:#ffe0c9;--focus:#5c52cb;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--paper:#121b1d;--surface:#192627;--text:#eef3ec;--sub:#b3c6c0;--hair:#3b5150;--tint:#273738;--hit:#94e7cf;--onhit:#102421;--plus:#a1f1d8;--up:#144c44;--minus:#ffbe94;--down:#573521;--focus:#c5bdff}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--paper);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1128px;margin:auto;padding:26px clamp(14px,4vw,52px) 28px}
+h1,h2,p,dl,dd{margin:0}h1{font:500 clamp(27px,3vw,38px)/1.28 Georgia,"Songti SC",STSong,serif;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:17px;font-weight:600}button,input,select{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--hair);padding:7px 13px;border-radius:7px;min-height:38px}
+button,select,summary{cursor:pointer}button:disabled{cursor:default;opacity:.45}button:not(:disabled):hover,select:hover{border-color:var(--hit)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+button[aria-pressed=true],.primary{background:var(--hit);color:var(--onhit);border-color:var(--hit)}
+a{color:var(--hit);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+nav,.bar,.row,.links,.legend,.jump{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+nav,.bar{justify-content:space-between}nav{color:var(--sub);font-size:13px;border-bottom:1px solid var(--hair);padding-bottom:12px;margin-bottom:19px}
+.kicker{font:600 12px/1.2 var(--mono);letter-spacing:.08em}.kicker b{color:var(--hit)}nav button{padding:3px 9px;font-size:13px;min-height:30px}
+.hero p,.note,.meta{color:var(--sub);font-size:14px}.hero p{margin-top:7px;text-wrap:pretty}
+.sheet{margin-top:21px;background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:clamp(12px,2.3vw,25px)}
+.jump{max-width:100%;min-width:0}.jump select{min-width:0;width:auto;max-width:100%;text-overflow:ellipsis}.jump button{min-width:39px;padding:6px 9px}.jump label{font-weight:550}input{width:82px;padding:6px 9px;font:16px var(--mono)}select{max-width:100%;font-size:14px}
+.mode{display:flex;gap:4px;padding:3px;background:var(--tint);border-radius:8px}.mode button{border:none;background:none;padding:4px 10px;min-height:33px;font-size:14px}.mode button[aria-pressed=true]{background:var(--surface);color:var(--text);box-shadow:0 1px 3px #0002}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 10px;padding:16px 0 18px;margin:17px 0;border-block:1px solid var(--hair)}
+.stats dt{color:var(--sub);font-size:13px}.stats dd{font:500 clamp(18px,2.1vw,23px)/1.25 var(--mono);letter-spacing:-.05em;margin-top:5px}
+.slices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.3vw,25px)}
+.matrix{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.slice h2{display:flex;justify-content:space-between;font:500 13px/1.4 var(--mono);margin:0 0 8px;color:var(--sub)}.slice h2 b{color:var(--text)}
+.tile{position:relative;font:500 clamp(12px,1.23vw,15px)/1 var(--mono);letter-spacing:-.055em;aspect-ratio:1.1;min-height:30px;width:100%;padding:0;border:none;border-radius:5px;background:var(--tint);color:var(--text)}
+.tile.zero{background:color-mix(in srgb,var(--tint) 52%,var(--surface));color:var(--sub)}
+.tile.plus{background:var(--up);color:var(--plus)}.tile.minus{background:var(--down);color:var(--minus)}
+.tile.plus::before,.tile.minus::before{content:"";position:absolute;right:3px;top:3px;width:0;height:0;border-inline:3px solid transparent;border-bottom:4px solid currentColor}
+.tile.minus::before{border-bottom:0;border-top:4px solid currentColor}
+.tile.line{box-shadow:inset 0 -2px var(--sub)}
+.tile[aria-pressed=true]{background:var(--hit);color:var(--onhit);box-shadow:none;text-decoration:underline;text-underline-offset:4px}
+.tile:hover{outline:2px solid var(--hit);outline-offset:1px}
+.legend{gap:5px 17px;font-size:13px;color:var(--sub);margin-top:12px}.legend strong{font-weight:600;color:var(--text)}
+.up{color:var(--plus)}.down{color:var(--minus)}.detail{border-top:1px solid var(--hair);margin-top:16px;padding-top:15px}
+#point{font-family:var(--mono);font-size:14px;overflow-wrap:anywhere}#delta{color:var(--hit);font-size:15px;font-weight:600}
+.axes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:13px 0 12px}
+.axis{padding:11px;border-radius:7px;background:var(--paper);font-size:13px;color:var(--sub)}.axis div{margin-top:3px;color:var(--text);font:14px/1.5 var(--mono);overflow-wrap:anywhere}
+#status,.pass{color:var(--hit);font-size:14px}#error{color:var(--minus);margin:12px 0;font-weight:600}
+.audit{padding:22px 2px 0}.audit p{max-width:82ch;margin-top:6px}.audit h2{margin-bottom:4px}#answer{font-size:15px;font-weight:550;color:var(--hit);margin:14px 0 0}
+#answer:empty{display:none}details{margin:20px 0 0;padding:14px 0;border-block:1px solid var(--hair)}summary{font-weight:550}details p{max-width:85ch;margin:8px 0 0;color:var(--sub);font-size:14px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;font-size:13px;color:var(--sub)}.links{gap:16px}
+@media(max-width:980px){.slices{gap:12px}.matrix{gap:3px}.tile{font-size:12px;min-height:32px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.axes{grid-template-columns:1fr}.axis{display:flex;flex-wrap:wrap;gap:3px 14px;align-items:center;padding:8px 11px}.axis div{margin:0}}
+@media(max-width:859px),(pointer:coarse) and (max-width:1100px){.slices{grid-template-columns:repeat(auto-fit,minmax(min(305px,100%),1fr));gap:19px}.tile{min-height:39px;max-height:56px;font-size:15px;aspect-ratio:auto}.matrix{gap:5px}.bar{gap:12px}.hero{display:block}.stats{margin:15px 0}}
+@media(max-width:590px){main{padding:15px 12px}.sheet{padding:13px;margin-top:16px}.tile{min-height:43px;font-size:14px}.jump{gap:5px 7px}.stats dt{font-size:12px}.stats dd{font-size:18px}.links{gap:12px}nav{margin-bottom:15px}.kicker{font-size:11px}.note{font-size:13px}.axis div{font-size:13px}.mode button{font-size:14px}select{font-size:16px}.legend{gap:4px 11px}.axis{padding:7px 9px}}
+@media(max-width:380px){main{padding:12px 8px}.sheet{padding:9px}.matrix{gap:3px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{font-size:13px}.jump button{min-width:37px}.kicker{font-size:10px}.axis div{font-size:12px}}
+@media(pointer:coarse){button,select,input,.mode button,nav button{min-height:44px}.tile{min-height:44px}}
+</style>
+</head>
+<body>
+<main>
+<nav><div class="kicker"><b>MRN</b> / 03 &nbsp; POLAR · 105</div><button type="button" id="lang" lang="en">English</button></nav>
+<header class="hero">
+<h1 data-text="title">105 阶圆分多面体的极顶点</h1>
+<p data-text="intro">从一个分母为 2 的顶点出发，逐个检查它的 1,824 个邻居。每个顶点由三张 5 × 7 的表给出。</p>
+</header>
+<noscript>请启用 JavaScript 来复算数据。 JavaScript is required for the local checks.</noscript>
+<section class="sheet">
+<div class="bar">
+<div class="jump">
+<label for="index" data-text="no">顶点编号</label>
+<button id="prev" type="button" aria-label="上一张">←</button>
+<input min="0" max="1824" step="1" value="0" id="index" type="number" inputmode="numeric">
+<button id="next" type="button" aria-label="下一张">→</button>
+<select id="examples" aria-label="跳转示例"></select>
+</div>
+<div class="mode"><button id="absolute" aria-pressed="true" data-text="slack">松弛量 w</button><button id="changes" aria-pressed="false" data-text="change">与中心之差</button></div>
+</div>
+<div id="error" role="alert" hidden></div>
+<dl id="stats" class="stats"></dl>
+<div class="slices" id="slices"></div>
+<div class="legend"><strong id="scope"></strong><span class="up" data-text="increase">▲ 增大</span><span class="down" data-text="decrease">▼ 减小</span><span data-text="legend">底线标出穿过所选格的三条线。</span></div>
+<div class="detail" aria-live="polite" aria-atomic="true">
+<div class="bar"><div id="point"></div><div id="delta"></div></div>
+<div class="axes" id="axes"></div>
+<div id="status"></div>
+</div>
+</section>
+<section class="audit" aria-labelledby="audit-title">
+<div class="bar">
+<h2 id="audit-title" data-text="auditTitle">把坐标重排后，哪些顶点其实属于同一轨道？</h2>
+<button id="audit" class="primary" data-text="run">复核全部 1,825 张表</button>
+</div>
+<p class="note" data-text="method">枚举行和块的 720 种排列，再按列排序。浏览器会检查每个顶点、每条邻接边和每个轨道。面的归一化体积取自配套数据。</p>
+<p id="answer" role="status"></p>
+</section>
+<details>
+<summary data-text="more">坐标、秩与计数范围</summary>
+<p data-text="coord"></p><p data-text="rank"></p><p data-text="counts"></p><p data-text="credits"></p>
+</details>
+<footer><span>a1gaoshanlaiyige · December 2026</span>
+<div class="links">
+<a id="paper" href="https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/facet105.pdf" data-text="paper" target="_blank" rel="noopener">论文 PDF</a>
+<a href="https://github.com/a1gaoshanlaiyige/math-research-notes/tree/third-look-2026-12-16/third-look" data-text="code" target="_blank" rel="noopener">证明与程序</a>
+<a id="csv" href="https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/polar105-star.csv" data-text="csv" target="_blank" rel="noopener">数据 CSV</a>
+</div></footer>
+</main>
+<script type="text/plain" id="data">@@TABLES@@</script>
+<script>
+@@MATH@@
+</script>
+<script>
+@@VIEW@@
+</script>
+</body>
+</html>

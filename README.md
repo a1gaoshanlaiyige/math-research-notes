@@ -6,6 +6,12 @@
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
+## [第三辑 · 三篇预印本和两份复算补篇](third-look/README.md)
+
+[三个英文 PDF 和离线复算页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/third-look-2026-12-16)分别讨论 BCK 的超线性下界、三层零一线和的普适性和 105 阶圆分多面体。第三篇枚举一个极顶点的 **1,824 个邻居**。计入坐标置换后，仅这些邻居和中心就给出至少 **3,871,929,600 个非整数极顶点**。本辑另有[一次赋值检查整张乘法表的 Lean 证明](third-look/ArithmeticCertificate.lean#L773)和[曲面上本质三角形的分类复算](third-look/VERIFY.md)。
+
+*Read the [three preprints](third-look/README.md) and [reproduce the calculations](third-look/VERIFY.md). The [reading edition](https://a1gaoshanlaiyige.github.io/math-research-notes/) contains twelve earlier manuscripts.*
+
 ## [第二辑 · 另八个研究问题](second-look/README.md)
 
 105 阶圆分多面体的极多面体至少有 **3,628,800 个不同顶点**，每个最小分母恰为 2。可以先[打开证明和三张小表](second-look/vertex-105.md)，或[下载能逐格验算的离线页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/second-look-2026-12-15/polar-105.html)。[Lean 主声明](second-look/Orbit105.lean#L154)给出的是数量下界。补篇还包括[五阶正交表不能嵌入十五阶的证明](second-look/Boundary.lean#L308)和[五项独立复算](second-look/VERIFY.md)。
