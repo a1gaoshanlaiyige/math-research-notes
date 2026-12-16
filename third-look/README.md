@@ -65,6 +65,8 @@ $$
 
 两个归档快照中都未找到原稿所引的 `OneValuation.lean`。这里根据原稿第 1 至 3 节独立重建了 [Lean 证明](ArithmeticCertificate.lean)。它给出[变量原子层面的定理 1](ArithmeticCertificate.lean#L773)、[指数的完整等差数列](ArithmeticCertificate.lean#L779)和[最小指数](ArithmeticCertificate.lean#L513)。原稿定理 2 的归约和消去论证仍见纸面稿。
 
+**发布后补篇**　[进制谱的自然密度](radix/)用同一张乘法表选出标签、检查有界方程。论文构造一个固定的正存在公式，所有输入的进制谱都有极限比例。这个比例和相应程序的停机输入集具有相同的图灵度。[Lean 证明](radix/RadixDensity.lean#L213)覆盖任意有限方程系统的密度公式和两个端点，通用丢番图表示及可计算性推论见纸面论证。可以从[四个例子](https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/density/rows.html)开始读。
+
 ## 5. 三种曲面上的本质三角形
 
 在环面、射影平面和克莱因瓶上，给定顶点数 $n$，原稿提出的本质三角形总数上界分别为 $\max(21,n+11)$、$\max(10,n+2)$ 和 $n+12$，并给出达到上界的构造。克莱因瓶上若同时指定单侧、双侧非分离、分离三种要求，须合起来计算。

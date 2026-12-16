@@ -12,7 +12,9 @@
 
 第三辑发布后补入了 [BCK 的 Lean 证明](third-look/RealBounds.md)。它从原仓的整数界推出自然对数下的两个首项常数 $1/3$ 和 $1/9$，也验证了严格下降链和补谓词的权重支撑结论。
 
-*Read the [three preprints](third-look/README.md) and [reproduce the calculations](third-look/VERIFY.md). The [reading edition](https://a1gaoshanlaiyige.github.io/math-research-notes/) contains twelve earlier manuscripts.*
+**进制密度补篇**　[一个赋值原子与进制谱的自然密度](third-look/radix/)把上面的乘法表用于另一个问题。逐个进制都能决定是否通过，极限比例却能具有任意可计算枚举图灵度。[四个例子](https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/density/rows.html)中有一个极限为 1，依然会连续漏掉任意多种进制。这个例子的[极限和空档都有 Lean 证明](third-look/radix/Examples.lean#L94)。关于可计算性的推论见英文稿。
+
+*Read the [follow-up on radix density](third-look/radix/), the [three preprints](third-look/README.md) and [reproduce the calculations](third-look/VERIFY.md). The [reading edition](https://a1gaoshanlaiyige.github.io/math-research-notes/) contains twelve earlier manuscripts.*
 
 ## [第二辑 · 另八个研究问题](second-look/README.md)
 

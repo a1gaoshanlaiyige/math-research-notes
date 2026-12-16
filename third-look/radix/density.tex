@@ -1,0 +1,402 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=26mm,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Natural densities of radix spectra with one valuation},
+pdfsubject={Mathematical logic and computability},pdfauthor={a1gaoshanlaiyige}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\TOT}{\mathsf{TOT}}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\title{Natural densities of radix spectra\\with one valuation}
+\author{a1gaoshanlaiyige}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A single existential conjunction can describe a set of radices
+with noncomputable natural density. We use addition, multiplication
+by the current radix and one positive valuation atom. The formula
+has one input $e$. Its spectrum always has a density, and this density
+has the Turing degree of the $e$th computably enumerable set.
+Testing equality to one is $\Pi^0_2$-complete. The construction
+allocates a positive share of radices to each possible input of a
+program. A finite system of equations tests the selected input with
+a bound that grows with the radix.
+\end{abstract}
+
+\section{One fixed formula}
+
+Work over $\N=\{0,1,\ldots\}$. For $B\ge2$ allow the atoms
+\[
+ x=0,\quad x=1,\quad x=y,\quad x+y=z,\quad D_B(x,y),\quad V_B(z,p).
+\]
+Here $D_B(x,y)$ means $y=Bx$. On $z>0$, $V_B(z,p)$ means that
+$p$ is the greatest power of $B$ dividing $z$, with $1$ allowed.
+We use $V_B$ only on positive inputs. A primitive positive formula
+is an existential block followed by a conjunction of these atoms.
+Its spectrum at $e$ is the set of $B\ge2$ at which it holds.
+We count the first $N$ radices, from $2$ through $N+1$.
+
+\begin{theorem}\label{main}
+Fix a standard numbering of partial computable functions and let
+$W_e$ be the domain of function $e$. There is a fixed primitive
+positive formula $\Phi_B(e)$ with exactly one valuation atom such that
+its spectrum has natural density
+\[
+       d_e=\sum_{n\in W_e}\frac{1}{(n+1)(n+2)}.
+\]
+Uniformly in $e$, the real $d_e$ and the set $W_e$ compute each other.
+The index set $\{e:d_e=1\}$ is $\Pi^0_2$-complete.
+\end{theorem}
+
+Kaszycki, Mansutti and Starchak \cite[Theorem 1.3]{kms} prove
+ultimate periodicity without the multiplication-by-radix map.
+With this map, their Corollary 4.3 proves undecidability of
+existence of a radix in an existential-universal fragment.
+We use the single-valuation product construction of \cite{table}
+to study limiting proportions in the positive existential fragment.
+For each fixed input, membership in the spectrum will be decidable
+in linear space in the binary length of the radix. The difficulty lies
+in recovering a limiting proportion from these individual decisions.
+
+\clearpage
+\section{A table from one valuation}
+
+We recall the part of the product construction that we need.
+A strict inequality $v<w$ can be expressed by $v+1+h=w$
+with a fresh natural number $h$. We tacitly name all intermediate
+values by fresh variables.
+
+\begin{lemma}[{\cite[Sections 2--3]{table}}]\label{table}
+For each fixed $s\ge1$, a primitive positive formula with one valuation
+atom checks
+\[
+     x_i,y_j<B,\qquad z_{ij}=x_i y_j\qquad (0\le i,j<s)
+\]
+simultaneously, for every $B\ge2$.
+\end{lemma}
+\begin{proof}
+Require the input bounds and $z_{ij}<Q=B^2$. Set $U=Q^{s^2}$
+and $L=B^{2s^2+2}-1=B^2U-1$. Use the packed quantities
+\[
+ \begin{aligned}
+ X&=\sum_i x_i Q^i,& Y&=\sum_j y_j Q^{sj},&
+ R&=\sum_{i,j}z_{ij} Q^{i+sj},\\
+ W&=1+BY,& H&=X+BR.
+ \end{aligned}
+\]
+All three of $X,Y,R$ are less than $U$. The positions $i+sj$ are
+distinct, and $x_i y_j<Q$. Hence the genuine product $XY$ has exactly
+these products as its base-$Q$ digits and is also less than $U$.
+In particular,
+\[
+  W\le1+B(U-1)<L,\qquad H,\ XW\le (B+1)(U-1)<L .
+\]
+Add just the following conditions, with $P,Z,t,u$ existential.
+\begin{equation}\label{pack}
+ P=1+LX+L^2t,\qquad Z=W+LH+L^2u,\qquad Z<LP,\qquad V_B(Z,P).
+\end{equation}
+These expressions use only fixed powers of the radix as multipliers.
+For example, $y=Lv$ expands to $v+y=B^{2s^2+2}v$,
+where a chain of $D_B$ atoms gives the right hand side. Repeat
+the same operation to multiply by $L^2$. The products $XY$ and
+$XW$ occur only in the proof.
+
+For any witnesses, $Z=qP$ with $0<q<L$. Reduction modulo $L$
+gives $q=W$. Substituting $Z=WP$ and dividing out $L$ gives
+$H+Lu=XW+LtW$. The bounds force $H=XW$, so $R=XY$.
+Reading the digits now proves all the required equations.
+
+Conversely, for a true table take $P=(1+L)^X$ and $Z=WP$.
+The binomial expansion gives $P=1+LX+L^2t$ for a natural $t$.
+Use $u=tW$. As $H=XW$, both equalities hold. The inequality
+follows from $W<L$. Finally $P$ is a power of $B$ and
+$W\equiv1\bmod B$, so the valuation is exact even for composite $B$.
+\end{proof}
+
+The table permits as many bounded products as a fixed construction
+requires. Its existential witnesses can be much larger than the radix.
+We put a bound only on the inputs to the products and the specified
+wires of the system below.
+
+\paragraph{A composite radix.}
+Take $B=6$, $s=1$, $x_0=2$ and $y_0=4$. Then $L=1295$,
+$W=25$ and $H=50$ for the correct output $8$.
+In \eqref{pack} one may use $P=6^8$, $Z=25P$, $t=1$ and $u=25$.
+Changing the output to $9$ makes $H=56$. Since $XW=50$,
+the recovery argument rules out every possible choice of witnesses
+for that modified output.
+
+\clearpage
+\section{Choosing a label from the radix}
+
+Arrange $B=2,3,\ldots$ in successive rows of lengths $1,2,\ldots$.
+Write $T_k=k(k+1)/2$. There are unique $k\ge0$ and $1\le r\le k+1$
+such that $B=T_k+r+1$. Assign to $B$ the label
+\[
+       n(B)=\left\lfloor\frac{k+1}{r}\right\rfloor-1.
+\]
+For instance the first ten places are as follows.
+\begin{center}
+\begin{tabular}{@{}ccll@{}}
+\toprule
+Row length & $k$ & Radices in order & Labels in order\\
+\midrule
+1 & 0 & 2          & 0\\
+2 & 1 & 3, 4       & 1, 0\\
+3 & 2 & 5, 6, 7    & 2, 0, 0\\
+4 & 3 & 8, 9, 10, 11 & 3, 1, 0, 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The selector only needs two variable products, since its equations are
+\begin{equation}\label{row}
+\begin{split}
+ 1\le r\le k+1,\qquad 2B &= k(k+1)+2(r+1),\\
+ (n+1)r &\le k+1 < (n+1)r+r .
+\end{split}
+\end{equation}
+Here $B$ is obtained from $D_B(1,B)$, after naming the constant $1$.
+Crucially, $k,k+1,r,n+1$ are all less than $B$, since $T_k\ge k$.
+The output $k(k+1)$ need not be less than $B$.
+
+\begin{proposition}\label{compiler}
+Let $G$ be a fixed finite system of equations on natural-number
+wires using constants $0,1$, copying, addition and multiplication.
+Distinguish wires for $e,n$. There is a single primitive positive
+formula with free variable $e$ and one valuation atom that holds
+exactly when $G(e,n(B))$ has a solution with every wire below $B$.
+\end{proposition}
+\begin{proof}
+For $d$ wires use Lemma~\ref{table} with $s=d+2$. Put
+$(k,n+1)$ and $(k+1,r)$ in the first two positions of the input
+vectors. Put all $d$ wire values in both remaining lists in the
+same order. Read $z_{00},z_{11}$ in \eqref{row} and read every
+multiplication in $G$ from the corresponding cross entry.
+Copying, addition and constants are already allowed. Identify
+the two distinguished wires with the free input and the selected
+label. All other variables are existential. A true table supplies all
+unused entries without further constraints. The compiled Lean version
+identifies a right input with its wire only when the product uses it.
+\end{proof}
+
+The Davis--Putnam--Robinson--Matiyasevich theorem
+\cite{dprm} gives a single Diophantine representation of
+$\{(e,n):n\in W_e\}$. Move negative terms to the other side
+and name every gate of the resulting two polynomial calculations.
+This gives one $G$ for all $e,n$. The wire bound is imposed only
+after choosing this system.
+
+\paragraph{Individual decisions.}
+For a fixed $e$, the system gives a direct algorithm on a binary
+input $B$. Find the row and column, then try all assignments
+in $\{0,\ldots,B-1\}^d$. The fixed number of counters and all
+gate calculations use $O(\log B)$ bits. In particular, we never
+have to write down $P$ from the product proof. The bound describes
+space, and the exhaustive search can take exponential time in
+the input length.
+
+\clearpage
+\section{Counting all initial segments}
+
+For $N\ge1$ let $k$ satisfy $T_k\le N<T_{k+1}$.
+The first $N$ places comprise $k$ full rows and at most $k$ more
+places. In a row of length $j$, the label is at least $n$ precisely
+for $1\le r\le\lfloor j/(n+1)\rfloor$. Thus if $A_n(N)$ counts
+such labels, then
+\begin{align}
+ A_n(N)&=\sum_{j=1}^k\left\lfloor\frac{j}{n+1}\right\rfloor+
+  \min\left(N-T_k,\left\lfloor\frac{k+1}{n+1}\right\rfloor\right),\label{rowcount}\\
+ \left|A_n(N)-\frac{N}{n+1}\right|&\le 2k .\label{tailbound}
+\end{align}
+Each full row costs at most one unit of rounding error and the
+last part costs at most $k$. Taking differences, label $n$ occurs
+with limiting frequency
+\[
+  p_n=\frac1{n+1}-\frac1{n+2}=\frac1{(n+1)(n+2)} .
+\]
+Its count differs from $Np_n$ by at most $4k$. In particular
+$\sum_n p_n=1$ and $\sum_{n\ge m}p_n=1/(m+1)$.
+
+Fix $e$ and write $S=W_e$. If $n\notin S$, the formula rejects every
+radix with label $n$. If $n\in S$, choose one solution of the system.
+Every radix with that label exceeding the largest wire in this
+solution is accepted. This threshold can vary with $n$.
+
+\begin{proposition}\label{error}
+Suppose a set of radices agrees with membership of the selected label
+in $S$ on all labels below $m$ after the first $M$ places. If $C(N)$
+counts its accepted places among the first $N$, then
+\[
+ \left| \frac{C(N)}{N}-\sum_{n\in S}p_n\right|
+ \le \frac{M+(4m+2)k}{N}+\frac{1}{m+1}.
+\]
+\end{proposition}
+\begin{proof}
+First count all places with label in $S\cap[0,m)$. Their count
+differs from $N\sum_{n<m,\,n\in S}p_n$ by at most $4mk$.
+At most $M$ initial exceptions affect the comparison for low labels.
+The observed contribution of higher labels lies in
+$[0,N/(m+1)+2k]$ by \eqref{tailbound}. Their predicted contribution
+lies in $[0,N/(m+1)]$. Their difference has absolute value at most
+$N/(m+1)+2k$. Add the errors and divide by $N$.
+\end{proof}
+
+For any fixed $m$, the finitely many labels below $m$ admit a common
+threshold $M$. Since $k\le\sqrt{2N}$, the first term tends to zero.
+Now let $m$ grow. This gives the density in Theorem~\ref{main},
+without any uniform time bound on the discovery of witnesses.
+
+\paragraph{Consecutive radices.}
+In a row of length $j$, label $n$ occupies the interval
+\[
+ \left\lfloor\frac{j}{n+2}\right\rfloor < r \le
+ \left\lfloor\frac{j}{n+1}\right\rfloor .
+\]
+Its length tends to infinity for fixed $n$. If $W_e$ and its
+complement are both nonempty, the spectrum therefore contains
+arbitrarily long intervals and misses arbitrarily long intervals.
+In particular it cannot be ultimately periodic.
+
+\clearpage
+\section{What can be computed from the limit?}
+
+A name for a real $d$ supplies a rational within $2^{-s}$ of $d$
+on request $s$. All reductions below may use the given index $e$.
+For an individual $e$, this is a fixed integer.
+
+\paragraph{From the domain to the real.}
+With a membership oracle for $W_e$, sum $p_n$ over the accepted
+labels below $m$. The omitted mass is at most $1/(m+1)$, an effective
+error bound. Without the oracle, enumerating $W_e$ and adding each
+weight once gives computable increasing rational approximations
+from below. Thus $d_e$ is left computably enumerable.
+
+\paragraph{From the real to the domain.}
+Membership in $W_e$ can already be recognized by enumeration.
+For nonmembership use the exact criterion
+\begin{equation}\label{missing}
+ n\notin W_e \quad\Longleftrightarrow\quad
+ \exists\, F\subseteq W_e\setminus\{n\}\text{ finite},\quad
+ d_e< p_n+\sum_{j\in F}p_j .
+\end{equation}
+If $n\in W_e$, the right hand sum cannot exceed the total.
+Otherwise finite subsums approach $d_e$ and $p_n>0$.
+Dovetail the enumeration with tests of the strict inequality using
+upper rational bounds from the name of $d_e$. Exactly one search
+succeeds. This proves Turing equivalence. The argument does not
+require unique representations of reals by subseries.
+
+\paragraph{The index set.}
+Every $p_n$ is positive. Consequently $d_e=1$ exactly when
+$W_e=\N$, while $d_e=0$ exactly when $W_e$ is empty.
+The density-one index set is $\TOT$, which is $\Pi^0_2$-complete under
+computable many-one reductions \cite[Proposition 17.4]{marks}.
+Explicitly, for a computable predicate $R$, compile $x$ into a
+program which on input $n$ searches for an $s$ with $R(x,n,s)$
+and halts upon finding one. It is total precisely when
+$\forall n\,\exists s\,R(x,n,s)$. This completes Theorem~\ref{main}.
+
+\begin{corollary}
+Every computably enumerable Turing degree occurs as the degree of
+a density in this fixed family. For each $e$, every modulus of
+convergence computes $W_e$, and $W_e$ computes a modulus.
+\end{corollary}
+\begin{proof}
+At a given $B$ compute the label and search all assignments of the
+fixed number of wires below $B$. This decides the spectrum and makes
+each prefix fraction computable. A modulus for the prefix fractions therefore computes $d_e$.
+In the other direction, use the oracle to identify the positive
+labels below $m$ and find a witness for each by search. Read off
+$M$ from their wire values. For an error tolerance $0<\eta<1$, take
+$m\ge3/\eta$ before this search. By $k\le\sqrt{2N}$ in
+Proposition~\ref{error}, it suffices to use
+\[
+ N\ge\max\left\{\frac{3M}{\eta},\frac{18(4m+2)^2}{\eta^2}\right\}.
+\]
+The three terms $M/N$, $(4m+2)k/N$ and $1/(m+1)$ then
+sum to less than $\eta$.
+\end{proof}
+
+\clearpage
+\section{Examples and verification}
+
+Consider the systems $e=n$, $u+u=n$ and $u^2=n$.
+For the latter two set $e=0$. The respective limit densities are
+\[
+  \frac{1}{(e+1)(e+2)},\qquad
+  \sum_{j\ge0}\left(\frac{1}{2j+1}-\frac{1}{2j+2}\right)=\log 2,
+  \qquad \sum_{j\ge0}p_{j^2}.
+\]
+For the middle identity, integrate the finite geometric expansion
+of $1/(1+x)$ on $[0,1]$. The integrated remainder after $2t$
+terms is at most $1/(2t+1)$. The last sum includes zero.
+
+The table reports counts among the first $N$ radices. The final
+column uses wires $u=n^2$ and $v=u^2$ with $e=0$. Every label has
+a solution, but a place passes exactly when $n^4<B$. This spectrum has density one
+and unbounded gaps. In row $j$, the first $\lfloor\sqrt{j}/3\rfloor$
+places have $n\ge 3\sqrt{j}-2$, so for large $j$ their fourth
+powers exceed every radix in that row.
+
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$N$ & Label 3 & Even & Square & $n^4<B$\\
+\midrule
+10      & 1     & 7      & 8      & 8\\
+1,003   & 53    & 696    & 725    & 845\\
+131,328 & 6,579 & 91,075 & 94,169 & 123,302\\
+131,605 & 6,605 & 91,195 & 94,299 & 123,555\\
+1,000,000 & 50,056 & 693,143 & 716,027 & 961,234\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Scope.}
+For general computable sets the possible densities were characterized
+by Jockusch and Schupp \cite[Theorem 2.21]{js}. Here we realize
+degrees using a fixed arithmetic syntax. We make no claim to
+characterize all densities in that syntax.
+
+\paragraph{Provenance.}
+The author participated in the underlying research and verification
+of the original notes. OpenAI Codex developed this extension, drafted
+the text and wrote the verification code. The
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/tree/main/third-look/radix}{Lean 4.26.0 supplement}
+checks the compiler, frequencies, limiting density, error bound and
+criterion \eqref{missing} for finite wire systems. It also verifies
+the density and unbounded gaps of the fourth-power example.
+The representation theorem, computability arguments and evaluation
+of the alternating series are outside the formalization. This research
+note has not been externally peer reviewed. No priority claim is made.
+
+\small
+\begin{thebibliography}{9}\raggedright\setlength{\itemsep}{1pt}
+\bibitem{table} a1gaoshanlaiyige.
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/blob/e1e0c188dba4bc6b9768f0da22be53b555c63d8d/logic/one-valuation-and-a-product-table.md}{One valuation and a product table}.
+Mathematical Research Notes, December 2026. Chinese manuscript.
+\bibitem{js} C.~G.~Jockusch, Jr.\ and P.~E.~Schupp.
+Generic computability, Turing degrees, and asymptotic density.
+\href{https://arxiv.org/pdf/1010.5212}{arXiv:1010.5212}, 2010.
+\bibitem{kms} J.~Kaszycki, A.~Mansutti and M.~Starchak.
+Parametric recognizability over the integers.
+\href{https://arxiv.org/abs/2611.41371}{arXiv:2611.41371}, 2026.
+\bibitem{marks} A.~Marks.
+\href{https://math.berkeley.edu/~marks/notes/computability_notes_v1.pdf}{Computability theory}.
+Lecture notes, Section~17.2.
+\bibitem{dprm} Yu.~V.~Matiyasevich.
+Diophantine representation of enumerable predicates.
+\emph{Math.\ USSR-Izv.}\ \textbf{5} (1971),
+\href{https://doi.org/10.1070/IM1971v005n01ABEH001004}{1--28}.
+\end{thebibliography}
+\noindent{\footnotesize \copyright\ 2026 a1gaoshanlaiyige.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} for manuscript text.
+Code retains its existing terms.}
+\end{document}

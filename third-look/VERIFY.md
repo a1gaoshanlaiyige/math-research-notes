@@ -92,6 +92,10 @@ The checker pins the SHA-256 of [ArithmeticCertificate.lean](ArithmeticCertifica
 
 The [follow-up note](RealBounds.md) gives the statements, proof outline and commands for [RealBounds.lean](RealBounds.lean) and [its checker](check_real_bounds.py). It uses the pinned Mathlib project in the second supplement and eleven files from the companion repository. It checks the natural-logarithm constants for both predicates, strict prefix chains and necessary support for the complemented costs. This addition postdates the third release. The PDF uses a different choice of field order.
 
+## Natural densities of radix spectra
+
+The [later paper and proof guide](radix/) include commands for [the Lean checker](radix/check_lean.py) and [independent checks of the numerical table](radix/check_rows.py). The Lean development uses the same product-table certificate and the second collection's locked Mathlib. It constructs one formula for each finite system of equations and proves its density. The [fourth-power example](radix/Examples.lean#L94) has density one with unbounded gaps. Applying the general result to a universal system and deriving the Turing-degree theorem use paper arguments. This follow-up is outside the fixed third release.
+
 ## Building the three manuscripts
 
 Each source is self-contained. Compile each twice with pdfLaTeX for references. The checks above are independent of TeX. PDF bytes can vary with the TeX distribution and build date.
