@@ -1,6 +1,6 @@
 # 数学研究手稿 · Mathematical Research Notes
 
-[检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
+[Zenodo 原稿归档](https://doi.org/10.5281/zenodo.25258015) · [检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
 
 这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，本次归档的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
 
@@ -67,6 +67,12 @@ python3 combinatorics/bck-erasure-lean/all/verify.py
 [复算记录](REPRODUCE.md)列出完整命令、负例和未覆盖之处。部分附件保留成稿时的“私阅”“内部稿”等字样，以便核对原始散列。它们记录成稿阶段。读到条件性稿件时，请保留前提，例如 [K3 的 50 界](lefschetz-transfers/threshold.md)依赖[未随附的点集命题](lefschetz-transfers/projection.md)。
 
 ## 版本和引用
+
+[Zenodo 1.0.0 · DOI 10.5281/zenodo.25258015](https://doi.org/10.5281/zenodo.25258015) · [整套归档的 BibTeX](guide/zenodo-25258015.bib)
+
+该 DOI 对应 **2026 年 12 月 15 日原稿**，包括第一辑 12 篇阅读稿、[主仓快照](https://github.com/a1gaoshanlaiyige/math-research-notes/tree/e1e0c188dba4bc6b9768f0da22be53b555c63d8d)和 [BCK 选集仓快照](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/tree/fba399f2293135bff9d5c30a7f2acdfb17201c41)。三份压缩包有重叠。引用单篇时请同时注明编号或文件路径。第三辑、BCK 渐近界补证和进制密度稿各有后续版本，请按对应稿件引用。
+
+The [Zenodo record](https://zenodo.org/records/25258015) preserves the 15 December archive. Please cite later revisions separately. Original manuscript text in the deposit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code, including Lean and embedded code, and third-party materials retain their existing terms.
 
 [2026 年 12 月 15 日快照](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15)附可离线检索的单页和两个仓库的源码合集。单页可以按中英文题名、方向、关键词和复算方式筛选，打开原文时会前往对应版本。合集解压后还可直接读取本地稿件。
 
