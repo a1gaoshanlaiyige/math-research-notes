@@ -88,6 +88,10 @@ python3 check_certificate.py --negative
 
 The checker pins the SHA-256 of [ArithmeticCertificate.lean](ArithmeticCertificate.lean), runs Lean with `--trust=0 -DwarningAsError=true` in a fresh directory and checks seven axiom reports. Their union is `propext`, `Classical.choice` and `Quot.sound`. Two altered copies must fail with the expected diagnostics. One changes the atom count from one to zero and the other swaps the valuation arguments. The checked declaration [Flat.theorem_one](ArithmeticCertificate.lean#L773) quantifies over the base after choosing the formula. [Flat.matrix_spectrum](ArithmeticCertificate.lean#L779) gives the exponent spectrum. The file reconstructs the argument of the [archived manuscript](../logic/one-valuation-and-a-product-table.md) and does not cover its Theorem 2, the DPRM reduction or elimination without a valuation.
 
+## BCK asymptotic bounds in Lean and Mathlib
+
+The [follow-up note](RealBounds.md) gives the statements, proof outline and commands for [RealBounds.lean](RealBounds.lean) and [its checker](check_real_bounds.py). It uses the pinned Mathlib project in the second supplement and eleven files from the companion repository. It checks the natural-logarithm constants for both predicates, strict prefix chains and necessary support for the complemented costs. This addition postdates the third release. The PDF uses a different choice of field order.
+
 ## Building the three manuscripts
 
 Each source is self-contained. Compile each twice with pdfLaTeX for references. The checks above are independent of TeX. PDF bytes can vary with the TeX distribution and build date.

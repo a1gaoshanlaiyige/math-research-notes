@@ -8,7 +8,7 @@
 
 | 问题 | 研究稿 | 直接检查 |
 | --- | --- | --- |
-| 每条约束都能单独违反，约束总数可以超线性吗？ | [BCK，4 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/bck.pdf) · [TeX](bck.tex) | [构造整份赋值](verify_bck.py) |
+| 每条约束都能单独违反，约束总数可以超线性吗？ | [BCK，4 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/bck.pdf) · [TeX](bck.tex) | [构造整份赋值](verify_bck.py) · [Lean 渐近界](RealBounds.md) |
 | 三层零一线和能表示任意有理多面体吗？ | [运输多面体，6 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/slim.pdf) · [TeX](slim.tex) | [从三组边际恢复所有允许格](check_slim.py) |
 | 105 阶圆分多面体的一个极顶点连着多少条边？ | [圆分格，8 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/facet105.pdf) · [TeX](facet105.tex) | [离线查表](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/polar105.html) · [CSV](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/polar105-star.csv) |
 | 仅用一次赋值关系，能检查多大一张乘法表？ | [变底 Büchi 算术](../logic/one-valuation-and-a-product-table.md) | [Lean 定理 1](ArithmeticCertificate.lean#L773) · [有限检查](check_valuation.py) |
@@ -24,7 +24,9 @@ $$
 $$
 条约束。对九比特置换矩阵谓词 BoolBCK，对应的常数为 $1/9$。这排除了 [Brakensiek 等第 6 节](https://arxiv.org/pdf/2610.38664v1#page=22)所问的线性上界，精确增长阶仍待定。
 
-[原稿 003](https://a1gaoshanlaiyige.github.io/math-research-notes/003/)的构造在许多切片之间共享变量。修订稿用一次局部折叠把目标边送到六边形的一条指定边，再用两张小表协调其他切片。第 3 页的编号表列出全部 48 次查找。[原有 Lean 证明](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/fba399f2293135bff9d5c30a7f2acdfb17201c41/FORMALIZATION.md)覆盖构造和整数界。新版参数选取及渐近极限由纸面论证给出。
+[原稿 003](https://a1gaoshanlaiyige.github.io/math-research-notes/003/)的构造在许多切片之间共享变量。修订稿用一次局部折叠把目标边送到六边形的一条指定边，再用两张小表协调其他切片。第 3 页的编号表列出全部 48 次查找。[原有 Lean 证明](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/fba399f2293135bff9d5c30a7f2acdfb17201c41/FORMALIZATION.md)覆盖构造和整数界。英文稿选用二次幂阶的有限域。
+
+**发布后补证**　[双对数与两个首项常数](RealBounds.md)用原仓的素数阶构造，直接在 Lean 里证明了[上述两个极值函数的下界](RealBounds.lean#L194)。另可检查[任意次序下的严格下降链](RealBounds.lean#L153)和[补谓词保留全部权重支撑的必要性](RealBounds.lean#L168)。这份补证在第三辑的固定快照之后加入。
 
 ## 2. 三层、零一线和与分母七
 
@@ -71,6 +73,6 @@ $$
 
 ## Provenance and terms
 
-The author participated in the underlying research and verification. The earlier notes used AI assistance. OpenAI Codex assisted with the three English revisions, simplified the BCK argument, derived the new facet-volume and neighbour calculations, reconstructed the one-valuation proof in Lean and implemented the independent checks. The papers have not been externally peer reviewed. The checks cover only the [specified statements and computations](VERIFY.md).
+The author participated in the underlying research and verification. The earlier notes used AI assistance. OpenAI Codex assisted with the three English revisions, simplified the BCK argument, derived the new facet-volume and neighbour calculations, reconstructed the one-valuation proof in Lean, formalized the BCK asymptotic bounds in a later supplement and implemented the independent checks. The papers have not been externally peer reviewed. The checks cover only the [specified statements and computations](VERIFY.md).
 
 © 2026 a1gaoshanlaiyige. The original manuscript text of the three preprints in this supplement is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code, including Lean and embedded code, and third-party material retain their existing terms. No additional software license is granted by this notice.
