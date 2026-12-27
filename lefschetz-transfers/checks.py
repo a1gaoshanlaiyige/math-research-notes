@@ -268,7 +268,72 @@ def pairs_cover():
     print("OK incidence Gram matrices through the 100-sheet example")
 
 
+def spectral():
+    # R8, using scaled Gaussian rational alpha=(x+iy)/k.
+    k,total = 128,0
+    for x in range(-k,2*k+1):
+        for y in range(-2*k,2*k+1):
+            u,v = sorted((x*x+y*y,(k-x)**2+y*y))
+            if 2*v>3*k*k:
+                continue
+            a,b = x*(k-x)+y*y,(k-2*x)*y
+            rhs = u*v*((k*k-u)*(k*k-v)+(u-v)**2)
+            check(rhs==(a*a+b*b)*((k*k-a)**2+b*b),"R8 identity")
+            check(4*rhs<=3*k**8,"R8 bound")
+            total += 1
+    # A genuinely nonzero square-zero reduction, as in P18.
+    # On a hyperbolic plane the primitive vector (1,c/2) has square c.
+    # This tests the lattice identity only; the matrix is a model.
+    for m in range(1,101):
+        c = 588*m
+        A = ((c//2,1),((c//2)**2,c//2))
+        for i,j in product(range(2),repeat=2):
+            check(sum(A[i][t]*A[t][j] for t in range(2))==c*A[i][j],"P18")
+        check(A[0][1]%2 and not c%2,"nontrivial mod 2")
+    print("OK",total,"Gaussian rational points in R8 and 100 lattice examples")
+
+
+def ninth():
+    # J12. Enumerate d first, including r >= 10. Use the general Macaulay
+    # expansion, independently of the closed expression in q9 section 4.
+    got = defaultdict(list)
+    for r in range(8,12):
+        for a2 in range(r,24-r):
+            b2 = a2-r
+            top = min(25,macaulay(a2,2),a2+max(0,macaulay(b2,2)-1))
+            for a3 in range(11,top+1):
+                for a4 in range(11,a3+1):
+                    h4 = 1+r+a2+a3+a4
+                    for a5 in range(10,min(18,a4)):
+                        h5 = h4+a5
+                        for d in range(79,127):
+                            if d>=h4+h5+3 and d-h5<=5*a5-15:
+                                got[r,a2,a3,a4,a5].append(d)
+    expected = {(8,12,15,15,14):[119,120], (8,12,16,15,14):[121],
+                (8,12,16,16,15):[124,125,126], (8,13,15,15,14):[121],
+                (8,13,16,16,15):[126], (9,12,15,15,14):[121]}
+    check(got==expected,"J12")
+    # J16 and the independent A coordinates. S >= 13. The five-term
+    # tail starts no earlier than alpha_9, so alpha_9 >= ceil((H4+10)/5).
+    survivors = []
+    for rA in (5,6):
+        for alpha2 in range(rA,comb(rA+1,2)+1):
+            beta2 = alpha2-rA
+            for alpha3 in range(1,min(macaulay(alpha2,2),alpha2+macaulay(beta2,2))+1):
+                for u in range(1,min(21,macaulay(alpha3,3))+1):
+                    H4 = 1+rA+alpha2+alpha3+u
+                    t = (H4+14)//5
+                    if H4<=min(42,5*u-30) and 2*H4+4*t+10<=126:
+                        survivors.append((rA,alpha2,alpha3,u,H4,t))
+    check(survivors==[(5,8,10,14,38,10)],"J16")
+    check(macaulay(3,3)==3 and macaulay(3,2)==4,"critical growth")
+    print("OK J12:",len(got),"prefixes,",sum(map(len,got.values())),
+          "degree cases; J16:",survivors)
+
+
 if __name__=="__main__":
+    ninth()
+    spectral()
     low_degree()
     group_example()
     pairs_cover()
