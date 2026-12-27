@@ -1,0 +1,6 @@
+folder	branch	commit	directory	files	new_or_modified_paths
+r6	beyond-arithmetic-round6	6bd6b3e45af688eceb2cdbe58e36731b7c0c7c7c	beyond-arithmetic	150	40
+r7	beyond-arithmetic-round7	963f583f7e3d7f7253d113f03089d8ce008e776e	beyond-arithmetic	157	47
+r8	beyond-arithmetic-round8	12626679cca72409bd1a7f0740d9c50fbf73adaf	beyond-arithmetic	196	86
+r9	beyond-arithmetic-round9	fec9a0538e28425622a81530cf5c28e23cf70267	beyond-arithmetic	203	93
+lf	research/lefschetz-transfers	425a24258f36c629645efccb7b634942deeb0a21	lefschetz-transfers	52	38

@@ -4,6 +4,15 @@
 
 原稿快照复算日期为 2026 年 12 月 15 日。环境为 macOS arm64、Lean 4.26.0、Python 3.12.16、Node.js 24.24.0。扩展计算使用 NumPy 2.3.5、SciPy 1.18.1、SymPy 1.14.0 和 mpmath。Lean 结果以声明的精确类型为准，脚本输出只覆盖相应计算。下面的复算没有逐行重证所有论文，也不构成同行评议。
 
+2026 年 12 月 28 日（UTC+8）复核了[增补原稿](supplement/README.md)及[有限概形英文修订稿](picoco/README.md)。
+
+- 解压两种格式，763 个文件逐字节相同。13 组脚本在解压目录重跑，输出与来源目录一致。第六轮另以 NumPy、SciPy 跑完扩展测试，55/55 通过。四套后续程序分别读取 37、158、90、100 份严格整数证书，范围有重叠。保留 r8 和 r9 两份不同的 verify_round9.py。
+- 在 lf/lefschetz-transfers 中以 Apple Clang 21、C++17 和 -O3 从头重算 zheng_count.cpp。280 个迹与表格逐字节相同。quartic_count.cpp 对前两个素数的 80 项吻合。Gysin 界检查了 4,214 对参数及 6,275 次严格更新。
+- [四素数查表页](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test)对照原 Python 程序测试了 13,076 个输入，含全部 8,064 个射影剩余类。阅读器内 84 份原文分别与 ZIP 比对，解析 18,328 处数学表达式，545 次文内引用均能定位。文字与公式以原稿为准。
+- [有限概形的数值部分](picoco/README.md)用 Lean 4.26.0 标准库复核。10 份公理报告只含标准公理。把长度下界或共面范围增加一，两次负例均在相应证明处失败。另用有理数上的精确秩计算检查 23 组网格的 332 次删点，以及平面三次曲线与扭三次曲线的例子。几何推理仍靠纸面证明。
+
+原稿复算命令见[Zenodo 增补的 README.txt](https://zenodo.org/records/25696114/files/README.txt?download=1)。英文修订稿有独立的[复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/picoco-checks.zip)。
+
 2026 年 12 月 27 日另行复核了两篇 Ingleton 修订稿。
 
 - [单坐标位移](ingleton/README.md)的五份 Lean 源文件给出 25 份公理报告。另有 8,531 组直接共轭检查、25 组矩阵检查及对称群枚举。
@@ -85,7 +94,7 @@ node k-theory/binary-jets/counting/check-binary-jet-counts-v2.js
 node k-theory/binary-jets/location/check-binary-jet-location.js
 ```
 
-- [Lefschetz 对应](lefschetz-transfers/verify.py)核对 32 个 Frobenius 项、6,240 个阈值测试、384 个 Whitney 次数、99 个四次 K3 极化和 24 个二次迹样例。删去根修正项后有 11 例检出差异。P50 所需的[点集命题](lefschetz-transfers/projection.md)仍待补充。
+- [Lefschetz 对应](lefschetz-transfers/verify.py)核对 32 个 Frobenius 项、6,240 个阈值测试、384 个 Whitney 次数、99 个四次 K3 极化和 24 个二次迹样例。删去根修正项后有 11 例检出差异。P50 所需的点集命题在旧快照只有[引用说明](lefschetz-transfers/projection.md)，[增补](supplement/README.md)已收入候选证明。
 - [八条探索路线](guide/explorations.md)的扩展组通过 55/55 项。需预先安装 NumPy 与 SciPy，部分矩阵计算需要较大内存。
 - [二元 jet](k-theory/binary-jets/README.md)的计数和位置脚本均通过。解开两个源包后分别运行 `node run.cjs` 和 `node run.cjs --full`，完整搜索包的 11 份峰值证书全部通过，最大位长 1024。
 

@@ -4,7 +4,7 @@
 
 环面秩、辛配对着色、接吻构型等八条路线。按题名排列，共 58 项。
 
-先读[第五轮记录](../beyond-arithmetic/README.md)。各篇讨论特例、充分条件和方法局限。
+[第五轮记录](../beyond-arithmetic/README.md)与[第六轮至第九轮增补](../supplement/README.md)分开列出。各篇讨论特例、充分条件和方法局限。
 
 - [Kaplansky 零因子猜想的一次局部检验](../beyond-arithmetic/kaplansky/NOTE.md)
 - [一次删去多个陈类的多项式比较](../beyond-arithmetic/toral-rank/TRUNCATION.md)

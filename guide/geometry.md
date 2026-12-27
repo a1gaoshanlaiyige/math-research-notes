@@ -4,6 +4,8 @@
 
 三条路线可以分开读。Gersten 稿考察一个类在多小的支撑上就能消失。Tate 系列问生成上同调类需要多少个自乘因子。Lefschetz 系列研究怎样从曲面上的代数对应得到三维簇上的逆算子。下文按各稿的定理陈述和证明依赖整理，未独立重证。
 
+**12 月 28 日增补。** 从[有限概形的 12、13、14 点例子](../picoco/README.md)读起。[增补导览](../supplement/README.md)列出四次 K3 的最低覆盖次数、四素数查表与整系数 Gysin 分解的后续稿件。下文保留旧快照的推导顺序。
+
 ## 1. Gersten 复形在三维的正合性
 
 [有限曲面上的横截消去，第一部定理 A、第二部定理 B](../gersten/transverse-effacement.md)
@@ -57,6 +59,6 @@ J_t=\max\big(\{1\}\cup\{j_{r,k}\mid r^k\mid\gcd(t,n)\}\big).
 
 [几何篇命题 G](../lefschetz-transfers/geometry.md)从 Picard 群由超平面类生成的光滑四次曲面出发，在其长度二 Hilbert 概形中取文中指定的三维簇。对极化参数 $N=2$，标记点的构造在每个光滑截面上给出次数 $14m$ 的覆盖，二形式的迹为原形式的 $6m$ 倍。第 6 节进一步主张当 $m\ge208$ 时 $14m$ 已是最小值。这个例子的 $B(X)$ 已有证明，这里关注的是具体覆盖和极小性。
 
-[进一步估计 P50](../lefschetz-transfers/threshold.md)将起点降至 50 的推导另以特征零的 Cayley–Bacharach 点集命题为前提。相应的[点集升维稿未随附](../lefschetz-transfers/projection.md)，这个输入仍需单独核查。两个起点都没有被断言为最佳。
+[进一步估计 P50](../lefschetz-transfers/threshold.md)将起点降至 50 的推导另以特征零的 Cayley–Bacharach 点集命题为前提。旧快照仅附[引用说明](../lefschetz-transfers/projection.md)，增补现收录[点集升维候选证明](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-projection)，这个输入仍需单独核查。两个起点都没有被断言为最佳。
 
 [返回导读](README.md) · [仓库首页](../README.md)

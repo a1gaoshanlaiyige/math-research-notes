@@ -59,7 +59,7 @@ Ingleton、信道编码、反馈、名单与检验。按题名排列，共 96 �
 - [Reusing the rare-word code, Part II](../information-theory/reusing-the-rare-word-code-part-ii.md)
 - [Sine and Airy laws for hidden Gaussian mass](../information-theory/sine-and-airy-laws-for-hidden-gaussian-mass.md)
 - [The entropy price of a logarithmic feedback gain](../information-theory/the-entropy-price-of-a-logarithmic-feedback-gain.md)
-- [The exact nilpotency-class threshold for the Ingleton inequality](../information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md) · 最小类 4 属于纸面论证
+- [The exact nilpotency-class threshold for the Ingleton inequality](../information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md) · 最小类 4 的修订稿另有 Lean 证明
 - [The exact value of one ring](../information-theory/the-exact-value-of-one-ring.md)
 - [The exact weak-flag penalty for feedback](../information-theory/the-exact-weak-flag-penalty-for-feedback.md)
 - [The logarithmic power in a hidden Gaussian tail](../information-theory/the-logarithmic-power-in-a-hidden-gaussian-tail.md)

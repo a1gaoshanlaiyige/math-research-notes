@@ -28,4 +28,4 @@
 
 - [Lean、压缩包和有限计算](REPRODUCE.md)按实验分组，源文件保留原路径。
 - [旧选集与第一代 BCK 证明](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)保留原来的公开链接，部分论文与归档重叠。
-- [点集升维稿的引用说明](lefschetz-transfers/projection.md)是编辑注记，未作为原稿列入。
+- [十二月增补](supplement/README.md)的 84 份新增或修订文字另列，含[点集命题](lefschetz-transfers/projection.md)的候选证明。

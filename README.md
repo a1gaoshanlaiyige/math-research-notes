@@ -2,9 +2,19 @@
 
 [Zenodo 原稿归档](https://doi.org/10.5281/zenodo.25258015) · [检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
 
-这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，本次归档的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
+这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，12 月 15 日快照中的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
+
+## [十二月增补 · 84 份新增或修订稿件与索引](supplement/README.md)
+
+[Zenodo · 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [全文检索与公式阅读](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) · [输入参数查 K3 四素数表](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test) · [下载五个研究目录及离线阅读页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/supplement-2026-12-28)
+
+十维底空间上的主环面丛在稿件所列条件下，陈类的独立秩一般推进至 51，奇次 Betti 数之和为 2 时至 78。另有均匀辛配对模型的极小着色规则、特定四次 K3 构造中的最低覆盖次数以及几何 Picard 数判据。见[按问题导读](supplement/README.md)和[固定版本目录](supplement/READING.tsv)。
+
+## [有限 Cayley–Bacharach 概形的曲线次数界](picoco/README.md)
+
+**12 个点达到下界，13 个点仍须共面，14 个点可以不共面。** 这里用四次式检验 Cayley–Bacharach 条件，且没有次数至多二的曲线包含整个点集。[五页英文修订稿](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/)处理一般次数和有限概形，并刻画等号。[Lean](picoco/Rectangle.lean)验证证明中的数值不等式，[精确算例](picoco/Check.py)检查删点前后的秩。中文原稿已归档，英文修订稿另行引用。
 
 ## [Ingleton 反例的最小幂零类](threshold/README.md)
 
@@ -78,9 +88,13 @@ python3 tools/check_ingleton.py
 python3 combinatorics/bck-erasure-lean/all/verify.py
 ```
 
-[复算记录](REPRODUCE.md)列出完整命令、负例和未覆盖之处。部分附件保留成稿时的“私阅”“内部稿”等字样，以便核对原始散列。它们记录成稿阶段。读到条件性稿件时，请保留前提，例如 [K3 的 50 界](lefschetz-transfers/threshold.md)依赖[未随附的点集命题](lefschetz-transfers/projection.md)。
+[复算记录](REPRODUCE.md)列出完整命令、负例和未覆盖之处。部分附件保留成稿时的“私阅”“内部稿”等字样，以便核对原始散列。它们记录成稿阶段。读到条件性稿件时，请保留前提，例如 [K3 的 50 界](lefschetz-transfers/threshold.md)以点集命题为前提。旧快照只有[引用说明](lefschetz-transfers/projection.md)，[十二月增补](supplement/README.md)收录了相应的候选证明。
 
 ## 版本和引用
+
+[Zenodo 增补 1.0.0 · DOI 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [增补的 BibTeX](supplement/zenodo-25696114.bib) · [五个来源版本](supplement/COMMITS.tsv)
+
+The [December supplement](supplement/README.md) preserves five complete research directories. The [offline reader](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) searches 84 new or revised texts. Cite the [English Cayley–Bacharach revision](picoco/README.md) separately.
 
 [Zenodo 1.0.0 · DOI 10.5281/zenodo.25258015](https://doi.org/10.5281/zenodo.25258015) · [整套归档的 BibTeX](guide/zenodo-25258015.bib)
 

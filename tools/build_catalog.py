@@ -24,8 +24,8 @@ EDITORIAL = {"lefschetz-transfers/projection.md"}
 CAUTION = {
     "number-theory/the-fifth-divisor.md": "式 (9) 的转写待核，见复算记录末节",
     "tate/quartic-characters-at-half-rank.md": "矩阵 H 的换行待核，见复算记录末节",
-    "lefschetz-transfers/threshold.md": "条件加强，点集前提未附",
-    "information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md": "最小类 4 属于纸面论证",
+    "lefschetz-transfers/threshold.md": "条件加强，增补含点集候选证明",
+    "information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md": "最小类 4 的修订稿另有 Lean 证明",
     "information-theory/finite-p-groups-violating-the-ingleton-inequality.md": "部分结论另附 Lean",
     "number-theory/tight-links-in-pratt-trees.md": "有分布假设",
     "number-theory/the-lower-tail-of-the-full-pratt-height.md": "有分布假设",
@@ -87,9 +87,9 @@ def render(records):
             f"{topics}。按题名排列，共 {len(docs)} 项。", "",
         ]
         if field=="lefschetz-transfers":
-            lines+=["[关于点集升维稿的引用说明](../lefschetz-transfers/projection.md)解释 P50 所用但未随附的输入。", ""]
+            lines+=["[旧快照的引用说明](../lefschetz-transfers/projection.md)记录了 P50 的前提。[增补](../supplement/README.md)收录相应候选证明和后续 K3 稿件。", ""]
         if field=="beyond-arithmetic":
-            lines+=["先读[第五轮记录](../beyond-arithmetic/README.md)。各篇讨论特例、充分条件和方法局限。", ""]
+            lines+=["[第五轮记录](../beyond-arithmetic/README.md)与[第六轮至第九轮增补](../supplement/README.md)分开列出。各篇讨论特例、充分条件和方法局限。", ""]
         if field=="combinatorics":
             lines+=["八位擦除以[全规模分类](../combinatorics/bck-erasure-lean/all/README.md)为准。早期范围保留作对照。", ""]
         for d in articles:
@@ -99,7 +99,7 @@ def render(records):
     main += ["","## 不随题名重复计数的材料","",
         "- [Lean、压缩包和有限计算](REPRODUCE.md)按实验分组，源文件保留原路径。",
         "- [旧选集与第一代 BCK 证明](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)保留原来的公开链接，部分论文与归档重叠。",
-        "- [点集升维稿的引用说明](lefschetz-transfers/projection.md)是编辑注记，未作为原稿列入。",
+        "- [十二月增补](supplement/README.md)的 84 份新增或修订文字另列，含[点集命题](lefschetz-transfers/projection.md)的候选证明。",
     ]
     out["CATALOG.md"]="\n".join(main)+"\n"
     return out

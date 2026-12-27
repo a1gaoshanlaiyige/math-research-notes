@@ -1,0 +1,402 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=26mm,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A sharp curve bound for finite Cayley-Bacharach schemes},
+ pdfauthor={a1gaoshanlaiyige},pdfsubject={Hilbert functions and projective curves}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\kk}{\Bbbk}
+\newcommand{\CB}{\mathrm{CB}}
+\newcommand{\soc}{\operatorname{Soc}}
+\newcommand{\len}{\operatorname{length}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\gr}{\operatorname{gr}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\title{A sharp curve bound for finite\\Cayley--Bacharach schemes}
+\author{a1gaoshanlaiyige}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $Z$ be a nonempty finite projective scheme over an algebraically
+closed field. For $\ell\ge1$, suppose every form of degree $\ell$ vanishing on any
+colength-one subscheme vanishes on $Z$. Write $a+b=\ell+3$ with
+$1\le a\le b$. If no pure curve of degree less than $a$ contains $Z$,
+then $Z$ has length at least $ab$, with equality precisely for plane
+complete intersections of type $(a,b)$. For $a\ge3$, length at most
+$ab+a-2$ still forces planarity. The proof uses persistence of a
+Hilbert function and a separator argument that excludes embedded
+points. At equality a residual scheme detects any common factor of
+the two equations. For distinct points the bound answers a question
+of Picoco.
+\end{abstract}
+
+\section{The curve bound}
+
+Work over an algebraically closed field $\kk$ of arbitrary characteristic.
+Let $Z\subset\PP^n$, $n\ge2$, be a nonempty finite scheme of length $d$.
+Write $\CB(\ell)$ for the condition
+\[
+ (I_{Z'})_\ell=(I_Z)_\ell
+ \quad\text{for every }Z'\subset Z\text{ of length }d-1,
+\]
+where $I$ denotes the saturated homogeneous ideal. This quantifier
+includes all choices at a fixed support point. A curve here is a pure
+one-dimensional closed subscheme. It may be reducible or nonreduced.
+All containments are scheme-theoretic.
+
+\begin{theorem}\label{main}
+Suppose $\ell\ge1$, $1\le a\le b$ and $a+b=\ell+3$. Let $Z$ satisfy
+$\CB(\ell)$. Assume no curve of degree less than $a$ contains $Z$.
+\begin{enumerate}
+\item The first differences of the Hilbert function of $Z$ dominate
+the coefficients of
+\[
+ (1+z+\cdots+z^{a-1})(1+z+\cdots+z^{b-1}).
+\]
+In particular $d\ge ab$.
+\item Equality holds exactly for complete intersections of degrees
+$a,b$ in a plane. Every such complete intersection satisfies the
+hypotheses.
+\item If $a\ge3$ and $d\le ab+a-2$, then $Z$ spans a plane.
+\end{enumerate}
+\end{theorem}
+
+\begin{corollary}\label{picoco}
+For $\ell\ge1$, let $\Gamma\subset\PP^n$ be a nonempty set of distinct points
+satisfying $\CB(\ell)$. For $h\ge2$, if
+$|\Gamma|<h(\ell+3-h)$, then $\Gamma$ is contained in a reduced
+curve of degree at most $h-1$.
+\end{corollary}
+
+\begin{proof}
+The inequality forces $h<\ell+3$. Order $h,\ell+3-h$ as $a\le b$.
+The first part of Theorem~\ref{main} gives a curve of degree less
+than $a$. Taking its reduced support preserves the points and cannot
+increase degree. One may add general lines to obtain degree exactly
+$h-1$.
+\end{proof}
+
+This is the bound asked for in \cite[Question~1.1]{picoco} and
+\cite[Question~0.2]{lsu}. See \cite[Theorem~1.13]{ban} for an
+asymptotic result. The use of equal successive differences to extract
+a curve is motivated by Wang's argument for a different bound
+\cite[Lemma~5.6]{wang}. We compare the differences with the diagonals
+of an $a$ by $b$ rectangle. In passing to finite schemes the key point
+is to rule out every finite-support ideal on the scheme cut out in
+low degree.
+
+\section{Separators and persistence}
+
+Choose a linear form $v$ not vanishing on the support of $Z$.
+Put $A=H^0(Z,\OO_Z)$ and let $F_i\subset A$ be the image of degree
+$i$ forms divided by $v^i$. Set $F_{-1}=0$ and write
+\[
+ H_i=\dim F_i,\qquad u_i=H_i-H_{i-1}.
+\]
+The $F_i$ form an increasing multiplicative filtration with union $A$.
+A length-one ideal of $A$ is a line in the socle of one local factor,
+zero in all the others. Every nonzero ideal contains such a line.
+Thus $\CB(\ell)$ says that $F_\ell$ contains no nonzero ideal of $A$.
+In particular $H_\ell<d$.
+
+Let $R=\kk[x_0,\ldots,x_n]$. Multiplication by $v$ is injective on
+$R/I_Z$, so $(u_i)$ is the Hilbert function of $R/(I_Z,v)$.
+Its terms sum to $d$ and are positive through degree $\ell+1$,
+since zero in any degree forces zero in all later degrees.
+We use Macaulay's growth bound and Gotzmann's persistence theorem
+in the forms given in \cite[Theorems~2.6 and 2.11]{mig}. In degree
+$q\ge1$, the Macaulay successor of $s$ is $s$ for $1\le s\le q$,
+and the successor of $q+1$ is $q+2$.
+
+\begin{lemma}\label{truncate}
+For $1\le q\le\ell$ put $J=((I_Z)_{\le q})$ and $Y=\Proj(R/J)$.
+\begin{enumerate}
+\item If $u_q=u_{q+1}=s$ with $1\le s\le q$, then $Y$ is a curve
+of degree $s$ containing $Z$.
+\item If $u_q=q+1$ and $u_{q+1}\ge q+2$, then $Y$ is a plane
+containing $Z$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Choose $D=(v=0)$ general, missing the support of $Z$ and containing
+no associated point of $Y$, including any embedded associated point.
+The $u_i$ are independent of this choice. Write $B=R/(J,v)$.
+The truncation gives $\dim B_q=u_q$ and the quotient to $R/(I_Z,v)$
+gives $\dim B_{q+1}\ge u_{q+1}$. In both cases growth is maximal.
+Since $(J,v)$ is generated in degrees at most $q$, persistence gives
+\[
+ \dim B_r=\begin{cases}
+ s &\text{in (1)},\\
+ r+1 &\text{in (2)}
+ \end{cases}\qquad (r\ge q).
+ \tag{1}
+\]
+We use regularity of $v$ on $\OO_Y$ only. No saturation assumption
+on $J$ is needed.
+
+In (1), $Y$ has dimension one and degree $s$, and $Y\cap D$ has
+length $s$. Every finite scheme of length $s$ has surjective evaluation
+from degree $s-1$ on. Indeed, after dehomogenizing, the images of
+polynomials of degree at most $r$ start in dimension one and increase
+until they fill the algebra. Equality at two consecutive steps makes
+the earlier space stable under all coordinate functions.
+
+In (2), $Y$ has dimension two and degree one. The hyperplane section
+has Hilbert polynomial $r+1$, so it is a line. Its top-dimensional
+reduced part is a line by degree one, and the kernel of restriction to
+that line has finite support and length zero by the constant term.
+Likewise, the reduced surface component of $Y$ is a plane $\Pi$.
+In both uses, an integral projective variety of degree one is linear,
+by the degree bound in its linear span.
+
+Thus in either case the map $B_r\to H^0(Y\cap D,\OO(r))$ is
+surjective for $r\ge q$, and (1) makes it an isomorphism.
+Consequently every degree $r$ equation of $Y\cap D$ in $D$ lifts
+to $J_r$. The sequence
+\[
+ 0\longrightarrow\II_Y(r-1)\xrightarrow{\ v\ }\II_Y(r)
+ \longrightarrow\II_{Y\cap D/D}(r)\longrightarrow0
+\]
+gives injections $H^1(\II_Y(r-1))\hookrightarrow H^1(\II_Y(r))$
+for $r\ge q$. Serre vanishing implies $H^1(\II_Y(q))=0$.
+
+Suppose $\OO_Y$ has a nonzero ideal sheaf $\mathcal T$ of finite
+support. If its image in $\OO_Z$ is zero, lift a nonzero section of
+$\mathcal T(q)$ to a form of degree $q$ using the vanishing just
+proved. This form belongs to $(I_Z)_q=J_q$, so it restricts to zero
+on $Y$, a contradiction. Otherwise the image contains a length-one
+ideal on $Z$. A generator lifts to a section of $\mathcal T(q)$,
+since taking sections is exact on finite support, and then to a form
+of degree $q$. Multiplication by $v^{\ell-q}$ gives a forbidden
+separator in degree $\ell$. Here we identify twists on $Z$ using $v$.
+
+This excludes all isolated and embedded points in (1). In (2) let
+$\mathcal K=\ker(\OO_Y\to\OO_\Pi)$. Restricting to $D$ stays exact
+on the left because $v$ is regular on $\OO_\Pi$. Since the section is
+the line $\Pi\cap D$, we get $\mathcal K|_D=0$. By Nakayama's lemma
+its support misses $D$, hence is finite. The preceding argument forces
+$\mathcal K=0$. Finally $J\subset I_Z$ gives $Z\subset Y$ throughout.
+\end{proof}
+
+\section{The first differences and equality}
+
+Set $L=\ell+1=a+b-2$. For $0\le i\le L$ define
+\[
+ m_i=\min\{i+1,a,L+1-i\}.
+\]
+This counts pairs $(j,k)$ with $0\le j<a$, $0\le k<b$ and $j+k=i$.
+In particular $m_i=m_{L-i}$ and $\sum_{i=0}^L m_i=ab$.
+
+\subsection*{The comparison}
+If $u_i<m_i$ at any index, then $1\le u_i\le i$. Macaulay's
+bound makes all subsequent terms nonincreasing. There are
+$L+1-i>u_i$ positive terms from $i$ through $L$, so
+\[
+ u_q=u_{q+1}=s\quad\text{for some }i\le q\le\ell,
+ \qquad 1\le s\le u_i<a.
+\]
+Lemma~\ref{truncate}(1) produces a curve of degree $s$ through $Z$,
+a contradiction. Thus $u_i\ge m_i$, which proves part 1 of
+Theorem~\ref{main}.
+
+\subsection*{A residual separator}
+Suppose $d=ab$. All differences are equal to $m_i$ through $L$
+and vanish thereafter. If $a=1$, then $H_1=2$. A finite subscheme
+of length $b$ on a line is a divisor of degree $b$, so in any plane
+through that line we have a complete intersection of type $(1,b)$.
+
+Let $a\ge2$. We have $H_1=3$, so $Z$ spans a plane with homogeneous
+coordinate ring $S$. Work in that plane and write $I$ for the ideal
+of $Z$ there. From the differences,
+\[
+ \sum_{i\ge0}H_i z^i=\frac{(1-z^a)(1-z^b)}{(1-z)^3}.
+\]
+Thus $I$ has initial degree $a$ and
+$\dim I_b=\dim S_{b-a}+1$. Take $0\ne f\in I_a$ and
+$g\in I_b\setminus fS_{b-a}$. This works also for $a=b$.
+
+If $f,g$ have a common factor, take their greatest common divisor
+$h$ of degree $c$. Then $1\le c<a$. Let $T$ be the residual scheme
+with ideal $I:h$. This ideal is saturated since $I$ is, and $T$ is
+nonempty since $h\notin I$. The coprime forms $f/h,g/h$ cut out a
+finite complete intersection containing $T$. Evaluation on that
+intersection is surjective from degree $(a-c)+(b-c)-2$ on, by the
+two-equation Koszul resolution. Since
+\[
+ (\ell-c)-\big((a-c)+(b-c)-2\big)=c-1\ge0,
+\]
+evaluation on $T$ in degree $\ell-c$ is surjective as well.
+
+Multiplication by $h$ gives an injection of $\OO_Z$-modules
+\[
+ \OO_T(\ell-c)\xrightarrow{\ \cdot h\ }\OO_Z(\ell).
+\]
+Choose a nonzero socle element at one point of $T$, zero elsewhere.
+It lifts to a form of degree $\ell-c$. After multiplication by $h$
+its image is nonzero and still killed by the local maximal ideal.
+This contradicts $\CB(\ell)$. Therefore $f,g$ are coprime. Their
+intersection contains $Z$ and has the same length $ab$, hence equals
+$Z$.
+
+\subsection*{The converse}
+For a plane complete intersection of type $(a,b)$ choose $v$ as
+before. The associated graded algebra for the degree filtration is
+\[
+ \gr_F A \simeq S/(f,g,v).
+\]
+Indeed, division by $v^i$ identifies the degree $i$ quotient by
+$v(S/(f,g))_{i-1}$ with $F_i/F_{i-1}$. The right side is an Artinian
+complete intersection in two variables. Its socle is a single line
+in degree $L$. To see this, compute the second Tor with the residue
+field over $\kk[x,y]$ in two ways. The resolution on the two forms
+gives one generator in degree $a+b$, and the Koszul complex on $x,y$
+gives the socle shifted up by two.
+
+For any nonzero ideal $U\subset A$ the filtration $U\cap F_i$ makes
+$\gr U$ a nonzero homogeneous ideal in $\gr_F A$. It therefore
+contains the socle. Thus $U$ cannot be contained in $F_{L-1}$,
+which proves $\CB(\ell)$.
+
+Finally suppose a curve $C$ of degree less than $a$ contains this
+complete intersection. Project to the plane from a general center
+disjoint from $C$ and the plane, using the identity if $n=2$. The
+map $\pi$ on $C$ is finite since the hyperplane bundle pulls back
+to an ample bundle. The structure sheaf of the scheme-theoretic
+image injects into $\pi_*\OO_C$. Any nonzero finite-support submodule
+of this algebra would generate a nonzero finite-support ideal,
+contradicting purity of $C$. The image is therefore a pure plane curve
+and comparison of Hilbert polynomials gives degree at most $\deg C$.
+The projection is an isomorphism on the original plane. A pure plane
+curve is defined by one equation, which here would have degree less
+than the initial degree $a$. This proves part 2.
+
+\section{Planarity beyond the bound}
+
+Assume $a\ge3$. If $Z$ is nonplanar, then
+\[
+ u_i\ge i+2\qquad (1\le i\le a-2).
+ \tag{2}
+\]
+Indeed, the only other possibility is $u_i=m_i=i+1$. But then
+$u_{i+1}\ge m_{i+1}=i+2$ and Lemma~\ref{truncate}(2) gives a
+plane. Consequently a nonplanar $Z$ of length at most $ab+a-2$
+would have exactly one extra unit at every index in (2), with all
+other terms at their lower bounds and no tail beyond $L$.
+
+In particular $u_L=1$ and $H_\ell=d-1$. Choose a functional
+$\lambda:A\to\kk$ with kernel $F_\ell$. The pairing
+$(x,y)\mapsto\lambda(xy)$ is nondegenerate since its radical is an
+ideal contained in $F_\ell$. The spaces $F_j,F_{\ell-j}$ are
+orthogonal, so
+\[
+ H_j+H_{\ell-j}\le d.
+\]
+Take $j=a-2$, for which $\ell-j=b-1\ge j$. By symmetry of the
+$m_i$ the baseline sums through $j$ and through $\ell-j$ add to
+$ab$. Both sums contain the full excess in (2), giving
+\[
+ ab+2(a-2)\le d=ab+a-2.
+\]
+This contradiction proves planarity. Since $u_1\ge2$, the span is
+exactly a plane, as claimed in part 3.
+
+\paragraph{Equality at a single point.}
+The ideal $(x^a,y^b)$ in a plane has length $ab$ at one point. The
+unique socle monomial after dehomogenizing is $x^{a-1}y^{b-1}$ of
+degree $\ell+1$. This illustrates why the condition on subschemes
+is useful even for a single support point.
+
+\newpage
+\section*{Twelve, thirteen and fourteen points}
+Take $(a,b)=(3,4)$, so $\ell=4$. In characteristic zero the grid
+$\{1,2,3\}\times\{1,2,3,4\}$ is a plane cubic--quartic intersection.
+Its first differences are $1,2,3,3,2,1$, with sum $12$. For a $\CB(4)$
+set on no curve of degree at most two, $13$ points still force
+planarity, but $14$ need not.
+
+For $a=3$ and any $b\ge3$, the intervening length $3b+1$ occurs
+in characteristic zero. Take
+\[
+ (1:t:t^3)\in\PP^2,\qquad t=1,2,\ldots,3b+1.
+\]
+A conic cannot contain these points because its six monomials restrict to
+distinct powers of degree at most six. A degree $b$ form restricts to
+a polynomial of degree at most $3b$ with no term in degree $3b-1$.
+Indeed the powers have exponents $i+3j$ with $i+j\le b$.
+If the polynomial vanishes at any $3b$ of our parameters without
+vanishing identically, it is proportional to the product of the
+corresponding linear factors. Their roots have nonzero sum, contrary
+to the missing coefficient. Thus these points satisfy $\CB(b)$.
+
+For $a=3$, take $3b+2$ distinct points on a twisted cubic in
+$\PP^3$. Here $\ell=b$. A degree $b$ form through any $3b+1$ of
+the points contains the twisted cubic, by restriction to $\PP^1$.
+No curve of degree at most two can contain these points. The quadrics
+through the twisted cubic cut it out, so a general such quadric
+misses the generic point of each component of any proposed curve.
+Its intersection with that curve has length at most four.
+The points span $\PP^3$. Thus for $a=3$ the planarity range cannot
+be extended even by one.
+
+\section*{Source and verification}
+
+This paper revises the two Cayley--Bacharach notes in \cite{notes}.
+The residual argument replaces the duality proof there. The author
+participated in the underlying research and verification. The original
+drafts were AI-assisted. OpenAI Codex (GPT-6) prepared the English revision,
+residual argument, plane example of length $3b+1$ and verification files.
+The \href{https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/}{companion files}
+include a Lean 4.26.0 check of the numerical comparison, the residual
+degree identity and the count in the planarity argument. The inputs
+include the small-value growth bound, exclusion of small plateaus and,
+for planarity, the conditional pairing inequality. The geometric
+arguments are outside this formalization. This preprint has not undergone
+external peer review. No priority claim is made.
+
+\begin{thebibliography}{9}\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{ban}
+I. Banerjee.
+Error terms for the motives of discriminant complements and a
+Cayley--Bacharach theorem.
+\href{https://arxiv.org/abs/2403.07272}{arXiv:2403.07272}.
+\bibitem{lsu}
+J. Levinson, D. Stapleton and B. Ullery.
+Minimal degree fibrations in curves and the asymptotic degree of
+irrationality of divisors.
+\href{https://arxiv.org/abs/2304.09963}{arXiv:2304.09963}.
+\bibitem{mig}
+J. C. Migliore.
+The geometry of Hilbert functions.
+\href{https://arxiv.org/abs/math/0502145}{arXiv:math/0502145}.
+\bibitem{picoco}
+N. Picoco.
+Geometry of points satisfying Cayley--Bacharach conditions and applications.
+\href{https://arxiv.org/abs/2201.01665}{arXiv:2201.01665}.
+\bibitem{wang}
+Y. Wang.
+Sparse supports of lattice eigenfunctions: quantitative growth and
+algebraic rigidity.
+\href{https://arxiv.org/abs/2608.01673v2}{arXiv:2608.01673v2}.
+\bibitem{notes}
+a1gaoshanlaiyige.
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/blob/425a24258f36c629645efccb7b634942deeb0a21/lefschetz-transfers/picoco-short.md}{Distinct points}
+and
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/blob/425a24258f36c629645efccb7b634942deeb0a21/lefschetz-transfers/picoco-schemes.md}{finite schemes}
+(in Chinese). \emph{Mathematical Research Notes}, December 2026
+supplement, \texttt{lefschetz-transfers}.
+\href{https://doi.org/10.5281/zenodo.25696114}{doi:10.5281/zenodo.25696114}.
+\end{thebibliography}
+\smallskip
+{\footnotesize \copyright\ 2026 a1gaoshanlaiyige.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{document}

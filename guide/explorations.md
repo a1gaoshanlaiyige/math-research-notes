@@ -4,6 +4,8 @@
 
 [第五轮总记](../beyond-arithmetic/README.md)保留各轮记录。按轮次向下读会看到较早的数值界。下列路线标出后来推进到哪里，以及计算能说明什么。这些稿件没有给出八个一般问题的完整解答。
 
+**12 月 28 日增补。** 后续[两份第九轮稿件](../supplement/README.md)分别达到 $a\le51$ 与 $h=2$ 时的 $a\le78$。另有[均匀辛配对着色分类](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#r9-ramsey-classification)与临界噪声估计。下文的数值对应第五轮快照。
+
 ## 1. 十维底空间上的环面秩
 
 先固定主丛 $T^r\to X\to B$。底空间 $B$ 是连通有限 CW 复形，满足十维有理 Poincaré 对偶且 $H^1(B;\mathbf Q)=0$。用 $a$ 表示陈类张成的有理向量空间维数，用 $h$ 表示底空间奇次有理 Betti 数之和。
