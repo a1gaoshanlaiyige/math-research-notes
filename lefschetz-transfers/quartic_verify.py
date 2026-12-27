@@ -17,12 +17,21 @@ def direct(p, n):
     """Small independent counts by meeting two lists for each y.
 
     Coordinates are coefficient tuples for F_p[u]/(u^n+a*u+b)
-    (for degree 1 use the ground field). A quadratic or cubic with
-    no ground-field root is irreducible.
+    (for degree 1 use the ground field). Check every possible monic
+    factor of degree at most half the extension degree.
     """
+    check(1 <= n <= 4, "direct enumeration range")
     if n > 1:
+        def irreducible(a, b):
+            f = [b, a]+[0]*(n-2)+[1]
+            for d in range(1, n//2+1):
+                for coeffs in product(range(p), repeat=d):
+                    _, rem = divide(f, (*coeffs, 1))
+                    if not any(v % p for v in rem):
+                        return False
+            return True
         a, b = next((a, b) for a, b in product(range(p), repeat=2)
-                    if all((x**n+a*x+b) % p for x in range(p)))
+                    if irreducible(a, b))
 
     def mul(x, y):
         z = [0]*(2*n-1)
@@ -180,7 +189,7 @@ def main():
     check(set(data) == {(p, n, t) for p in [5, 7]
                         for n in range(1, 11) for t in range(2, p)}, "coverage")
     for p in [5, 7]:
-        for n in [1, 2, 3]:
+        for n in range(1, 5 if "--deep" in sys.argv else 4):
             for t, tr in direct(p, n).items():
                 check(tr == data[p, n, t], (p, n, t, "direct"))
                 if n == 1:
@@ -188,7 +197,7 @@ def main():
     for p in [109, 113]:
         for t, tr in direct(p, 1).items():
             check(hasse(p, t) == tr % p, (p, t, "Hasse polynomial"))
-    print("independent small-field counts OK")
+    print("independent small-field counts OK through n =", 4 if "--deep" in sys.argv else 3)
     verify_p(5, 2, data, [5,5,5,7,6,2,1,2,2,4,3], 1)
     verify_p(7, 2, data, [7,0,0,-2,-1,0,-4,-1,1,0,2], 7)
     verify_p(7, 3, data, [7,0,7,-9,3,-10,4,-8,8,-4,12], 66)

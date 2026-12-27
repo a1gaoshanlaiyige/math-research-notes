@@ -134,7 +134,7 @@ clang++ -std=c++17 -O3 -Wall -Wextra quartic_count.cpp -o quartic_count
 python3 quartic_verify.py < quartic-traces.txt
 ~~~
 
-每行输出为 $p,n,t,s_n$。Python 另用有限域多项式算术，在每个 $y$ 处把 $-x^4+x^3y$ 的频数与 $c-y^3z-z^3$ 配对。独立枚举检查 $p=5,7$、$n=1,2,3$ 的全部 24 个光滑参数记录。较高扩域使用上述特征和算法，未做全空间暴力枚举。
+每行输出为 $p,n,t,s_n$。Python 另用有限域多项式算术，在每个 $y$ 处把 $-x^4+x^3y$ 的频数与 $c-y^3z-z^3$ 配对。独立枚举检查 $p=5,7$、$n=1,2,3$ 的全部 24 个光滑参数记录。如再运行 `python3 quartic_verify.py --deep < quartic-traces.txt`，还会在四次扩域逐一核对，总计 32 条记录。构造四次扩域时同时排除一次和二次因子，单独检查无根是不够的。五至十次扩域使用上述特征和算法，未做全空间暴力枚举。
 
 ## 6　不用删除例外参数的两个无限序列
 

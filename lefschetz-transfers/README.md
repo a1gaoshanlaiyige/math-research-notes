@@ -18,7 +18,19 @@ $$
 | 如何构造第一条非零迹 | [有限群与一形式](families.md) → [投影真因子与割线](pencil.md) → [任意光滑截面与最小范数](spectrum.md) |
 | 对应最少需要多少张分支 | [曲线族](slope.md) → [四次 K3 几何](geometry.md) → [Hilbert 函数](q14.md) → [十次和十一次](q10addon.md) → [九次](q9.md) |
 | 孤立的函数数据能否拼成一个对应 | [Witt 分量](witt.md) → [可数域与网格](countable.md) → [范数除子](norm.md) → [逐次插值](interpolation.md) |
-| 如何从点集恢复曲线 | [平面投影](projection.md) → [二次下界](quadratic.md) |
+| 如何从点集恢复曲线 | [Picoco 短证与临界分类](picoco-short.md) → [统一二次界](uniform-quadratic.md)，另见 [平面投影](projection.md) 和 [多纤维估计](quadratic.md) |
+| 如何选到确知 Picard 数为一的四次 K3 | [同余类、点数与显式序列](quartic-certificate.md) → [截面的 Hodge 与 Tate 类](quartic-transfer.md) |
+| 如何检验代数性 | [等权 Segre 判据](segre-line.md) · [有界变形、一形式与模二 Milnor 数据](section-tests.md) |
+
+## 本轮补充的结论和依赖
+
+**点集和 Gysin 核。** [短证](picoco-short.md) 用 Macaulay 增长定理与 Bigatti–Geramita–Migliore 定理逐项控制 Hilbert 函数的一阶差分。它给出 Picoco Question 1.1 的特征零互异点证明稿、临界完全交分类及张成维数修正。[统一二次界](uniform-quadratic.md) 先用次数 $O(m^{2/3})$ 的一个方程消去辅助纤维。对于任意光滑截面，若迹在二形式的 Gysin 核上非零，则 $d\ge m^2/4-O_{X,H}(m^{5/3})$。该界不适用于只在旧二形式上非零的迹。
+
+**四次 K3。** 对 [Zheng 铅笔](https://hexagonmath.org/2612.07734v1)，[参数证书](quartic-certificate.md) 以模 5、7 的点数证明整数 $t\equiv2,17,32\bmod35$ 时 Picard 数一及完整的 $SO_{21}$ Hodge 群。由此可将下面几何篇的 $T$ 具体取为 $T_2$ 或 $T_{-3}$。证书另给出两列可递归计算、各自两两无非零超越 Hodge 态射的参数。没有使用 Zheng 的非有效例外集。
+
+[截面篇](quartic-transfer.md) 区分基域上的 Tate 固定类与复数上的 Hodge 类。对 $t=2$、在 $\mathbf Q$ 上定义的光滑 Plücker 截面 $X$，完整线性系的函数域上泛截面的所有自乘幂满足指定基域的 Tate 满射。很一般复截面的全部自乘幂仍有行列式问题。取 $H=2A-\epsilon$、$m=1$，前 20 幂不需要外部行列式循环，采用 Zheng 的 Theorem B 所蕴含的假设 (Z) 后可推到前 542 幂。该外部假设未在本项目中独立验证。
+
+**其他检验。** [等权 Segre 稿](segre-line.md) 用 $X\times\mathbf P^1$ 上的一个逆像分量检验 $B(X)$，当 $\dim X\le4$ 时可直接在 $X^2$ 上使用等权对角检验。[截面检验稿](section-tests.md) 给出单个混合交数有界的变形判据、任意曲面覆盖的一形式迹判据及依赖模二重建预印本的双有理不变量。这些判据都保留存在性条件。
 
 ## 从构造到标准猜想
 
@@ -53,7 +65,7 @@ $$
 
 这条候选证明链给出的统一范围为 $m\ge9$。等号恢复的是两条标点曲线的截面。仅从这个形状不能指定唯一的点对映射，也不能认定每条极小对应都有相同迹。$1\le m\le8$ 的完整极小性仍待解决。
 
-另有一条独立路线。[Picoco 问题的投影稿](projection.md) 提出特征零互异点情形的证明及临界完全交分类。最值得核查的是 (P8) 如何把点上的关系延拓到可约曲线，以及 (P10)–(P11) 如何在每个奇点分支消去分母。[五十次界](threshold.md) 和 [Gysin 核的二次界](quadratic.md) 依赖这份候选证明。上表中的九次界独立于它。对一般三维簇，[曲线族篇](slope.md) 的线性范围也有独立论证。
+另有一条独立路线。[Picoco 问题的投影稿](projection.md) 提出特征零互异点情形的证明及临界完全交分类。最值得核查的是 (P8) 如何把点上的关系延拓到可约曲线，以及 (P10)–(P11) 如何在每个奇点分支消去分母。[五十次界](threshold.md) 和 [Gysin 核的二次界](quadratic.md) 原用这份候选证明。它们所需的点集结论现在也可改用 [Hilbert 函数短证](picoco-short.md)。上表中的九次界独立于它们。对一般三维簇，[曲线族篇](slope.md) 的线性范围也有独立论证。
 
 ## 有限信息能做什么
 
@@ -63,16 +75,22 @@ $$
 
 ## 复算
 
-在本目录使用 Python 3.10 或更新版本，无第三方依赖。
+下列脚本在本目录使用 Python 3.10 或更新版本，无第三方依赖。
 
 ```sh
 python3 verify.py
 python3 checks.py
 python3 decode.py
+python3 picoco_checks.py
+python3 segre_checks.py
 ```
 
 - [verify.py](verify.py) 检查 Frobenius 展开、交数和二次迹中根的导数项。
 - [checks.py](checks.py) 检查九次在内的 Hilbert 函数数值归约、阶 24 群的表示、无序点对发生矩阵、算子范数的数值估计、Hankel 样本、取模范数及次数不等式。
 - [decode.py](decode.py) 以有理数线性代数恢复二元多项式和错误位置，覆盖重合投影、带重数、空周、成片替换与缺失并存的情形。它没有实现任意簇上的主除子求解和几何分解。
+- [picoco_checks.py](picoco_checks.py) 检查逐项下界所用的系数和、相等项的数值条件及二次界的取整。
+- [segre_checks.py](segre_checks.py) 在原基上解算子方程，复核 2,080 个正系数。
+
+四次 K3 的计数另用支持 128 位整数的 C++17 编译器。完整命令与精度说明见 [参数证书 §5](quartic-certificate.md)。[quartic_count.cpp](quartic_count.cpp) 输出两素数至十次扩域的迹，[quartic_verify.py](quartic_verify.py) 独立枚举小域、检验分圆因子、判别式和平行构造的两列参数。
 
 复算只核对指定的恒等式、有限枚举与算法样本。几何上的存在性、消没、下降和单值论证仍需逐项审阅。
