@@ -1,5 +1,7 @@
 # 数学研究手稿 · Mathematical Research Notes
 
+[**论文与归档总页 · 7 篇预印本，42 页**](https://a1gaoshanlaiyige.github.io/math-research-notes/records/) · [离线合集 ZIP](https://a1gaoshanlaiyige.github.io/math-research-notes/records/preprints-2026-12.zip) · [9 条引用 · BibTeX](records/records.bib) · [RIS](records/records.ris) · [按版本引用](records/README.md)
+
 [Zenodo 原稿归档](https://doi.org/10.5281/zenodo.25258015) · [检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
 
 这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，12 月 15 日快照中的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
@@ -8,11 +10,13 @@
 
 ## [十二月增补 · 84 份新增或修订稿件与索引](supplement/README.md)
 
-[Zenodo · 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [全文检索与公式阅读](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) · [输入参数查 K3 四素数表](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test) · [下载五个研究目录及离线阅读页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/supplement-2026-12-28)
+[Zenodo · 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [全文检索与公式阅读](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) · [单色团概率试算](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/cliques.html) · [输入参数查 K3 四素数表](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test) · [下载五个研究目录及离线阅读页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/supplement-2026-12-28)
 
 十维底空间上的主环面丛在稿件所列条件下，陈类的独立秩一般推进至 51，奇次 Betti 数之和为 2 时至 78。另有均匀辛配对模型的极小着色规则、特定四次 K3 构造中的最低覆盖次数以及几何 Picard 数判据。见[按问题导读](supplement/README.md)和[固定版本目录](supplement/READING.tsv)。
 
 ## [Zheng 四次 K3 铅笔的四素数判据](k3/README.md)
+
+[Hexagon · 2612.09642v1](https://hexagonmath.org/abs/2612.09642v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09642v1)
 
 **代入一个分数，查四张余数表。** 例如 3 和 4/7 可以判定几何 Picard 数为 1。182 在两处都得到同一平方类，仍无法判定。[在线试算](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test) · [七页英文修订稿](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/) · [28 行多项式表](k3/reductions.tsv) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/k3-checks.zip)
 
@@ -102,7 +106,7 @@ python3 combinatorics/bck-erasure-lean/all/verify.py
 
 [Zenodo 增补 1.0.0 · DOI 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [增补的 BibTeX](supplement/zenodo-25696114.bib) · [五个来源版本](supplement/COMMITS.tsv)
 
-The [December supplement](supplement/README.md) preserves five complete research directories. The [offline reader](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) searches 84 new or revised texts. Cite the [English Cayley–Bacharach revision](picoco/README.md) separately.
+The [December supplement](supplement/README.md) preserves five complete research directories. The [offline reader](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) searches 84 new or revised texts. Cite the [English Cayley–Bacharach revision](picoco/README.md) and the [four-prime K3 test](k3/README.md) separately.
 
 [Zenodo 1.0.0 · DOI 10.5281/zenodo.25258015](https://doi.org/10.5281/zenodo.25258015) · [整套归档的 BibTeX](guide/zenodo-25258015.bib)
 

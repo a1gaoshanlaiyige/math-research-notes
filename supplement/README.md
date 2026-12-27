@@ -27,6 +27,10 @@
 
 ### 辛配对着色中，哪种规则使单色团概率最小？
 
+[输入 k 和 d 比较两种单色团概率](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/cliques.html) · [计数推导与复算](Cliques.md) · [另存单页](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/) · [论文与归档总页](https://a1gaoshanlaiyige.github.io/math-research-notes/records/)
+
+四点时，$d=3$ 的公平规则比椭圆规则低 $11/4096$。换成 $d=4$，椭圆规则反过来低 $7/32768$。两种具体规则的比较可直接复算。下表关于**所有**条件分布的分类还依赖工作稿中的证明。
+
 各顶点独立抽取均匀标签 $X_i\in\mathbf F_2^{2d}$，允许重复。按同一条件分布抽取翻色位 $S_i$，边色取 $B(X_i,X_j)+S_i+S_j$，其中 $B$ 为非退化交替配对。[分类稿](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#r9-ramsey-classification)在这个模型中给出下表。
 
 | 团阶 | 规则 |

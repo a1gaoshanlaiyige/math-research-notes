@@ -2,7 +2,7 @@
 
 **Four small primes for Picard number one in Zheng's quartic K3 pencil** · a1gaoshanlaiyige · 27 December 2026 (UTC)
 
-[英文阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/) · [七页 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/k3.pdf) · [TeX](k3.tex) · [BibTeX](k3.bib) · [下载复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/k3-checks.zip) · [直接输入分数](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test)
+[Hexagon · 2612.09642v1](https://hexagonmath.org/abs/2612.09642v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09642v1) · [英文阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/) · [七页 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/k3.pdf) · [TeX](k3.tex) · [BibTeX](k3.bib) · [下载复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/k3-checks.zip) · [直接输入分数](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test)
 
 给定有理数 $t\ne 0,1$，考察 [Zheng 式 (1.1)](https://hexagonmath.org/pdf/2612.07734v1#page=2) 中的四次曲面
 
