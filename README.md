@@ -6,6 +6,10 @@
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
+## [Ingleton 不等式 · 单坐标位移](ingleton/README.md)
+
+[五页英文稿](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/)从原稿 001 的奇数阶反例出发，给出一般群作用下的精确公式。两个陪集相离时，放大倍数等于标记的轨道大小。相交时，原比值不变且不超过 1。[Lean 证明](ingleton/proof/Amplification.lean#L770)给出反例的充要条件。[离线包](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton-checks.zip)含五份证明源码和两套检查。
+
 ## [第三辑 · 三篇预印本和两份复算补篇](third-look/README.md)
 
 [三个英文 PDF 和离线复算页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/third-look-2026-12-16)分别讨论 BCK 的超线性下界、三层零一线和的普适性和 105 阶圆分多面体。第三篇枚举一个极顶点的 **1,824 个邻居**。计入坐标置换后，仅这些邻居和中心就给出至少 **3,871,929,600 个非整数极顶点**。本辑另有[一次赋值检查整张乘法表的 Lean 证明](third-look/ArithmeticCertificate.lean#L773)和[曲面上本质三角形的分类复算](third-look/VERIFY.md)。
@@ -72,7 +76,7 @@ python3 combinatorics/bck-erasure-lean/all/verify.py
 
 [Zenodo 1.0.0 · DOI 10.5281/zenodo.25258015](https://doi.org/10.5281/zenodo.25258015) · [整套归档的 BibTeX](guide/zenodo-25258015.bib)
 
-该 DOI 对应 **2026 年 12 月 15 日原稿**，包括第一辑 12 篇阅读稿、[主仓快照](https://github.com/a1gaoshanlaiyige/math-research-notes/tree/e1e0c188dba4bc6b9768f0da22be53b555c63d8d)和 [BCK 选集仓快照](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/tree/fba399f2293135bff9d5c30a7f2acdfb17201c41)。三份压缩包有重叠。引用单篇时请同时注明编号或文件路径。第三辑、BCK 渐近界补证和进制密度稿各有后续版本，请按对应稿件引用。
+该 DOI 对应 **2026 年 12 月 15 日原稿**，包括第一辑 12 篇阅读稿、[主仓快照](https://github.com/a1gaoshanlaiyige/math-research-notes/tree/e1e0c188dba4bc6b9768f0da22be53b555c63d8d)和 [BCK 选集仓快照](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/tree/fba399f2293135bff9d5c30a7f2acdfb17201c41)。三份压缩包有重叠。引用单篇时请同时注明编号或文件路径。Ingleton 修订稿、第三辑、BCK 渐近界补证和进制密度稿各有后续版本，请按对应稿件引用。
 
 The [Zenodo record](https://zenodo.org/records/25258015) preserves the 15 December archive. Please cite later revisions separately. Original manuscript text in the deposit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code, including Lean and embedded code, and third-party materials retain their existing terms.
 

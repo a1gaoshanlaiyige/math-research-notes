@@ -1,0 +1,405 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=26mm,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Ingleton violations in finite p-groups by a single displacement},
+ pdfauthor={a1gaoshanlaiyige},pdfsubject={Finite groups and information inequalities}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\UT}{\mathrm{UT}}
+\newcommand{\ord}[1]{\lvert #1\rvert}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\wrp}{\mathbin{\mathrm{wr}}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{Ingleton violations in finite $p$-groups\\by a single displacement}
+\author{a1gaoshanlaiyige}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every prime $p$ and positive integer $n$, four subgroups of
+$\UT_3(\F_p)\wrp C_n$ have Ingleton product ratio $n/p^2$.
+Taking $n=p^3$ gives a finite $p$-group violating the inequality.
+The construction marks one coordinate in a permutation wreath product.
+We give an exact test for amplification. Disjoint local cosets multiply
+the ratio by the orbit size of the mark. Intersecting cosets leave the
+ratio unchanged and preclude a violation. A separate count excludes
+violations whenever two of the three pair intersections inside either
+distinguished subgroup permute. In particular neither distinguished
+subgroup can be abelian.
+\end{abstract}
+
+\section{Four questions about subgroup orders}
+
+For subgroups $H_1,H_2,H_3,H_4$ of a finite group $G$, write
+$H_I=\bigcap_{i\in I}H_i$ and $h_I=\ord{H_I}$, omitting braces and commas
+in subscripts. The group Ingleton inequality is
+\begin{equation}\label{ineq}
+  R(H_1,H_2,H_3,H_4)=
+  \frac{h_{12}h_{13}h_{14}h_{23}h_{24}}
+       {h_1h_2h_{34}h_{123}h_{124}}\le 1 .
+\end{equation}
+Indeed, for uniform $g\in G$, the tuple of left cosets $X_i=gH_i$ indexed
+by $I$ has entropy $\log[G:H_I]$. Thus
+$I(X_1;X_2\mid X_3)+I(X_1;X_2\mid X_4)+I(X_3;X_4)-I(X_1;X_2)$
+equals $-\log R$. Throughout, $R$ is the product ratio.
+
+At the end of the published version of \cite[\S5]{craven}, Craven asks
+whether a violation can occur in a nilpotent group, in a group of odd
+order, with $H_1$ abelian, or with every pair intersection of odd order.
+Our answers in that order are \emph{yes, yes, no, yes}. The first two
+questions also appear as Question~5.2 there.
+
+\begin{theorem}\label{family}
+Let $q\ge2$ and $n\ge1$ be integers. In the regular wreath product
+$\UT_3(\Z/q\Z)\wrp C_n$ of order $q^{3n}n$ there are four subgroups
+with $R=n/q^2$. The first two generate the group.
+For $q=p$ prime and $n=p^e$ the group has nilpotency class $2n$.
+\end{theorem}
+
+With $p=3$ and $n=27$ the order is $3^{84}$, the class is $54$ and
+the inequality would read $3^{61}\le3^{60}$. All pair intersections
+have odd order, including the trivial intersection of order one.
+To make them all nontrivial, adjoin a common direct factor $C_3$ to
+the ambient group and to each subgroup. Each side gains a factor $3^5$.
+For fixed $p$, letting $e$ increase gives unbounded ratios in finite
+$p$-groups.
+
+Paajanen \cite[Corollary~2.13]{paajanen} proves the inequality for
+finite $p$-groups of class strictly less than $p$. For the obstruction
+to an earlier argument for all nilpotent groups, see
+\cite[p.~3]{paajanen} and \cite[\S3.3.1]{boston}.
+The wreath products $C_p\wrp C_{p^e}$ discussed in the public preview
+of \cite[p.~5]{mergen} have abelian base. The cross term in our
+nonabelian base is essential to the count below.
+
+\section{The marked matrix group}
+
+Write $(x,y,z)$ for the entries at $(1,2)$, $(2,3)$ and $(1,3)$
+of an upper unitriangular matrix. In $K=\UT_3(\Z/q\Z)$,
+\[
+  (x,y,z)(x',y',z')=(x+x',y+y',z+z'+xy').
+\]
+Let $a=(1,0,0)$, $b=(0,1,0)$, $A=\langle a\rangle$, $B=\langle b\rangle$.
+Use $C_n=\Z/n\Z$ to index the base of $G=K^{C_n}\rtimes C_n$, with law
+\[
+ (f,k)(g,l)=((f_i g_{i-k})_i,k+l).
+\]
+Let $u$ and $v$ be the base words equal to $a$ and $b$ respectively at
+zero and to the identity elsewhere. Use the four subgroups
+\begin{equation}\label{mark}
+ H_1=A^{C_n}\rtimes C_n,\quad H_2=B^{C_n}\rtimes C_n,\quad
+ H_3=uH_2u^{-1},\quad H_4=vH_1v^{-1}.
+\end{equation}
+Each has order $nq^n$. With $[x,y]=xyx^{-1}y^{-1}$ the commutator
+$[a,b]=(0,0,1)$ supplies the third entry. Hence $A$ and $B$ generate
+$K$, and $H_1,H_2$ generate $G$ coordinate by coordinate.
+
+\paragraph{The ten counts.}
+For a fixed shift $k$, put $\delta_i=\ind_{i=0}$,
+$\eta_i=\ind_{i=k}$ and $d_i=\delta_i-\eta_i$.
+The possible entries of the base word at $i$ are
+\begin{equation}\label{rows}
+\begin{array}{c@{\qquad}l@{\qquad}l}
+ H_1 &(x_i,0,0)&\\
+ H_2 &(0,y_i,0)&\\
+ H_3 &(d_i,y_i,\delta_i y_i)&=a^{\delta_i}(0,y_i,0)a^{-\eta_i}\\
+ H_4 &(x_i,d_i,-\eta_i x_i)&=b^{\delta_i}(x_i,0,0)b^{-\eta_i}.
+\end{array}
+\end{equation}
+All free entries vary independently. The inverse conjugating word
+is shifted by $k$, which accounts for $\eta_i$.
+
+In $H_{12},H_{13},H_{24}$ there is exactly one word per shift. In
+$H_{14}$ the second entry forces $k=0$, and then the third forces
+$x_0=0$. Similarly $H_{23}$ requires $k=0$ and $y_0=0$.
+For $H_{34}$ the first two entries require $x_i=y_i=d_i$.
+If $k\ne0$, the third entries at zero would be $1$ and $0$.
+At shift zero only the identity works. Both triple intersections in
+\eqref{ineq} are trivial, since a pure shift in $H_3$ or $H_4$ has
+$k=0$. Thus
+\[
+\begin{array}{c|ccccccc}
+ I&1,2&12&13,24&14,23&34&123&124\\ \hline
+ h_I&nq^n&n&n&q^{n-1}&1&1&1 .
+\end{array}
+\]
+Substitution gives $R=n^3q^{2n-2}/(n^2q^{2n})=n/q^2$.
+Only $1\ne0$ was needed in the comparison at the marked coordinate.
+
+\paragraph{The exact class.}
+Shield \cite[Corollary~5.5]{shield} gives a general formula for the
+class of nilpotent wreath products. We include a direct argument for
+this family. Take $q=p$ prime and $n=p^e$, with $e\ge0$. Let $\tau$
+translate an array by one and set $D=1-\tau$ over $\F_p$.
+Then $D^n=1-\tau^n=0$. For the unit mass $\delta$ at zero,
+$(D^{n-1}\delta)_0=1$, because none of the translates by
+$1,\ldots,n-1$ has returned to zero.
+
+Write $\gamma_1=G$, $\gamma_{j+1}=[\gamma_j,G]$. Modulo the center
+of the base group, the two remaining arrays form an abelian base.
+In this quotient $\gamma_2$ has zero shift and both arrays lie in
+the image of $D$, since all differences $1-\tau^k$ are multiples
+of $D$. Each further commutation adds one factor of $D$. Consequently
+$\gamma_{n+1}$ lies in the center of the base. On that third array,
+commutation with base elements gives the identity and commuting with shifts
+again takes differences. Hence $\gamma_{2n+1}=1$.
+
+For the reverse bound start with the first axis at $\delta$. Bracket
+on the right $n-1$ times with the unit shift. This produces the first
+axis at $D^{n-1}\delta$. Bracket once with the second axis at $\delta$.
+The pointwise cross term gives the third axis at $\delta$. Another
+$n-1$ brackets with the shift yield a nonidentity third array at weight
+$2n$. This proves Theorem~\ref{family}.
+
+\section{What controls the multiplier?}
+
+Let $K$ and $T$ be finite groups, with $T$ acting on the right on a set
+$\Omega$ of size $n\ge1$. Fix $o\in\Omega$. In $K^\Omega\rtimes T$ use
+the law $(f,t)(g,t')=((f_i g_{i\cdot t})_i,tt')$.
+We allow kernels and several orbits. Fix $A,B\le K$ and $a\in A,b\in B$.
+Write $L(P)=P^\Omega\rtimes T$ and denote the base words supported at
+$o$ with respective values $a,b$ by $u,v$. Use
+\[
+ H=(L(A),L(B),uL(B)u^{-1},vL(A)v^{-1}),\qquad
+ U=(A,B,aBa^{-1},bAb^{-1}).
+\]
+Let $\ell_I$ denote the intersection orders in $U$ and $h_I$ those
+in $H$. Write $R_0=R(U)$, $t=\ord T$ and $s=\ord{T_o}$.
+The action $i\cdot k=i-k$ recovers the regular cyclic case.
+
+\begin{theorem}\label{amps}
+The ratio for a single marked coordinate is
+\[
+ R(H)=
+ \begin{cases}
+    (t/s)R_0 & \text{if }aB\cap bA=\varnothing,\\
+    R_0\le 1 & \text{if }aB\cap bA\ne\varnothing .
+ \end{cases}
+\]
+Thus a violation occurs precisely when $a^{-1}b\notin BA$ and
+$\ord{o\cdot T}\,R_0>1$. If $A$ and $B$ generate $K$, then $H_1$
+and $H_2$ generate the wreath product.
+\end{theorem}
+
+\begin{proof}
+For a condition $E$ set $d(E)=t$ if $E$ holds and $d(E)=s$ otherwise.
+Put
+\[
+ c=\ell_{12},\qquad x=d(b\in A),\qquad y=d(a\in B),\qquad
+ z=d(aB\cap bA\ne\varnothing).
+\]
+The following table groups the ten factors by their possible shifts.
+The middle column counts shifts. The last column counts words for
+each such shift, with the indicated subscript $I$.
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+$I$ & Shifts & Words per shift\\
+\midrule
+$1,2$ & $t$ & $\ell_I^n$\\
+$12,13,24$ & $t$ & $\ell_I c^{n-1}$\\
+$14$ & $x$ & $\ell_{14}\ell_1^{n-1}$\\
+$23$ & $y$ & $\ell_{23}\ell_2^{n-1}$\\
+$34$ & $z$ & $\ell_{34} c^{n-1}$\\
+$123$ & $y$ & $\ell_{123} c^{n-1}$\\
+$124$ & $x$ & $\ell_{124} c^{n-1}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For a shift fixing $o$, the marked coordinate sees $U$ and every
+other coordinate sees $(A,B,B,A)$. This gives the last column.
+In particular $\ell_{13}=\ell_{24}=c$, by conjugation within $A$
+and $B$. In the wreath product $u\in H_1$ and $v\in H_2$.
+Conjugation by $u$ sends $H_{12}$ to $H_{13}$, and conjugation by $v$
+sends it to $H_{24}$. Both preserve the shift, so these counts hold in
+every slice.
+
+For a shift moving $o$, the marked coordinate in $H_3$ must belong to
+$aB$, and in $H_4$ to $bA$. Thus $H_{14}$ is impossible unless $b\in A$.
+If $b\in A$, then $H_4=H_1$, so $H_{14}=H_1$ and $H_{124}=H_{12}$.
+If $b\notin A$, the triple disappears along with the pair. The same
+argument applies to $H_{23},H_{123}$ with $a$ and $B$.
+
+For $H_{34}$ moving the mark requires $aB\cap bA\ne\varnothing$.
+If $w=af=bg$ with $f\in B,g\in A$, conjugation by $w$ simultaneously
+sends $B,A$ to $U_3,U_4$, respectively. Thus $\ell_{34}=c$.
+The word marked by $w$ does the same for $H_2,H_1$, so $H_{34}$ has
+$c^n$ words per shift. This completes the table.
+
+Multiplying the word counts gives $R_0$, since the unmarked tuple
+$(A,B,B,A)$ has ratio one. The shifts contribute
+$t^3xy/(t^2zxy)=t/z$. In the overlap case,
+$\ell_{13}=\ell_{24}=\ell_{34}=c$, and
+\[
+ R_0=\frac{c\,\ell_{14}}{\ell_1\ell_{124}}\,
+      \frac{c\,\ell_{23}}{\ell_2\ell_{123}}\le1 .
+\]
+The two factors are the proportions of $A$ and $B$ occupied by
+$U_{12}U_{14}$ and $U_{12}U_{23}$. Here we used
+$\ord{PQ}=\ord P\ord Q/\ord{P\cap Q}$ for finite subgroups.
+Finally $aB\cap bA\ne\varnothing$ is equivalent to $a^{-1}b\in BA$.
+Generation follows separately in each coordinate together with $T$.
+\end{proof}
+
+\begin{corollary}\label{ifonly}
+Fix $A,B\le K$. Some choice of $a\in A,b\in B$ and regular cyclic
+action yields a violation by this construction if and only if
+$AB\ne BA$ as sets. When this holds, the same marks work for every
+sufficiently large cycle length.
+\end{corollary}
+\begin{proof}
+If $AB=BA$, every $a^{-1}b$ belongs to $BA$. Otherwise inversion
+gives $\ord{AB}=\ord{BA}$, so we may choose $a^{-1}b\in AB\setminus BA$.
+Take any $n>1/R_0$, since $R_0>0$ and the orbit size is $n$.
+\end{proof}
+
+\paragraph{A small local group.}
+In $S_3$ take $a=(12), b=(23)$ and the two subgroups they generate
+individually. Here $a^{-1}b\notin BA$. Both conjugate subgroups
+are $\langle(13)\rangle$, giving $R_0=1/8$. Thus cycles of lengths
+$7,8,9$ give ratios below, equal to and above one, respectively.
+Testing only whether $a$ and $b$ commute would be insufficient.
+For example two distinct transpositions in $A=B=S_3$ need not commute,
+but $AB=BA$.
+
+\section{An exclusion inside the distinguished subgroups}
+
+Return to arbitrary finite $G$ and arbitrary $H_i$. Two subgroups
+\emph{permute} if their set products agree in both orders, equivalently
+if their product is a subgroup. The familiar condition that $H_1H_2$
+be a subgroup implies \eqref{ineq} \cite[Condition~3]{mao}.
+Here the products occur \emph{inside} $H_1$ and $H_2$.
+
+\begin{proposition}\label{six}
+If $R>1$, no two members of $(H_{12},H_{13},H_{14})$ permute, and
+no two members of $(H_{12},H_{23},H_{24})$ permute. In particular
+neither $H_1$ nor $H_2$ is abelian.
+\end{proposition}
+
+\begin{proof}
+Write $(A,B,C,D)=(H_1,H_2,H_3,H_4)$ and
+$(P,X,Y,S,V)=(H_{12},H_{13},H_{14},H_{23},H_{24})$.
+Count the triples
+\[
+ N=\#\{(p,x,y)\in P\times X\times Y : pxy=1\}.
+\]
+This number is invariant under all permutations of the three subgroups.
+Cycling the factors and reversing them while taking inverses generate
+the permutations. If two subgroups permute, we may put them last for
+this count. For instance if $XY$ is a subgroup then
+\begin{equation}\label{lower}
+ N=\ord{P\cap XY}\ord{X\cap Y}
+  =\frac{\ord P\ord X\ord Y}{\ord{P(XY)}}
+  \ge\frac{\ord P\ord X\ord Y}{\ord A}.
+\end{equation}
+Every element of $XY$ has $\ord{X\cap Y}$ factorizations. In the last
+step we need only $P(XY)\subseteq A$.
+
+Now restore the original ordering. For each $(x,y)$ with $xy\in P$
+and every $s\in S,v\in V$, take $(sx,yv)\in C\times D$.
+The product of these two entries lies in $B$, giving at most
+$\ord B\ord{C\cap D}$ outputs. Factoring each entry shows that each
+output has at most $\ord{S\cap X}\ord{Y\cap V}$ preimages. Thus
+\begin{equation}\label{upper}
+ N\ord S\ord V\le
+   \ord B\ord{C\cap D}\ord{S\cap X}\ord{Y\cap V}.
+\end{equation}
+Combining \eqref{lower} and \eqref{upper} gives \eqref{ineq}.
+Exchanging $A$ and $B$ proves the second assertion. Inside an abelian
+group every two subgroups permute.
+\end{proof}
+
+In particular, \eqref{upper} alone gives
+$R\le\ord P\ord X\ord Y/(\ord A N)$. A violation requires fewer
+triples than the uniform ambient count inside \emph{each} of the two
+distinguished subgroups. This strengthens the cyclic exclusion of
+\cite[Corollary~2.8]{craven}.
+
+\newpage
+\section*{Verification and provenance}
+
+\paragraph{Formal scope.}
+The \href{https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/}
+{companion files} use only the Lean 4.26.0 standard library.
+They contain five source files.
+\texttt{IngletonFamily} verifies the matrix group laws, coordinate
+subgroups, counts and threshold $n\le q^2$.
+\texttt{IngletonClass} proves the exact class and gives the class-$54$
+offender. \texttt{IngletonWreath} gives a separate finite check of the
+odd-order example. \texttt{IngletonProducts} proves
+Proposition~\ref{six}. In \texttt{Amplification}, the declarations
+\texttt{all\_cases}, \texttt{amplification}, \texttt{unchanged},
+\texttt{violation\_iff} and \texttt{exists\_violation\_iff}
+cover the counts, both branches of Theorem~\ref{amps} and the cyclic
+existence criterion. The ratio identities use cross multiplication.
+The generation arguments, the entropy interpretation and the
+identification of the coordinate descriptions with the displayed
+matrix construction are given here on paper.
+
+\paragraph{Finite checks.}
+The accompanying Python script builds the conjugates in small
+wreath products, including nontransitive and nonfaithful actions, and
+independently counts coset stabilizers for larger matrix examples.
+The script also tests Proposition~\ref{six} in $S_4$ and $S_5$.
+For fixed $H_1,H_2$, sort the candidates for $H_3,H_4$ by decreasing
+$w(C)=|H_1\cap C|\,|H_2\cap C|/|H_{12}\cap C|$. Since $h_{34}\ge1$,
+a whole tail may be skipped once
+$h_{12}w(H_3)w(H_4)\le h_1h_2$. In $S_5$ the search gives 240 ordered
+violating quadruples, all of ratio $16/15$, before identifying conjugates
+or symmetries. These computations check instances only.
+
+\paragraph{Provenance.}
+This paper develops manuscript 001 of the author's archive
+\cite{notes}, in particular Sections 1, 2, 4 and 6.
+The contributor participated in the original research and verification.
+AI tools assisted the original work. OpenAI Codex prepared this English
+revision, extended the cyclic argument to arbitrary finite actions,
+derived the overlap and converse statements, wrote the additional Lean
+proof and finite checks and assisted with source comparison. The revision
+has not undergone external peer review. No priority or least-order claim
+is made.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{boston}
+N. Boston and T.-T. Nan.
+\href{https://doi.org/10.14736/kyb-2020-5-0916}{Violations of the Ingleton inequality and revising the four-atom conjecture}.
+\emph{Kybernetika} \textbf{56} (2020), 916--933.
+\bibitem{craven}
+D. A. Craven.
+\href{https://doi.org/10.1007/s00013-026-02308-0}{The Ingleton inequality holds for metacyclic groups and fails for supersoluble groups}.
+\emph{Arch. Math.} (2026), doi:10.1007/s00013-026-02308-0.
+\bibitem{mao}
+W. Mao, M. Thill and B. Hassibi.
+On the Ingleton-violations in finite groups.
+\href{https://arxiv.org/abs/1202.5599v2}{arXiv:1202.5599v2}, 2014.
+\bibitem{mergen}
+G. Mergen.
+\href{https://www.gokhanmergen.com/agentic-information-theory/papers/ingleton-odd-order-groups.pdf}{Obstructions to Ingleton violations in odd-order and finite $p$-groups}.
+Public preview, December 2026.
+\bibitem{paajanen}
+P. Paajanen.
+Finite $p$-groups, entropy vectors and the Ingleton inequality for nilpotent groups.
+\href{https://arxiv.org/abs/1308.2069}{arXiv:1308.2069}, 2013.
+\bibitem{shield}
+D. Shield.
+\href{https://doi.org/10.1017/S000497270002548X}{The class of a nilpotent wreath product}.
+\emph{Bull. Austral. Math. Soc.} \textbf{17} (1977), 53--89.
+\bibitem{notes}
+a1gaoshanlaiyige.
+Finite $p$-groups violating the Ingleton inequality.
+\emph{Mathematical Research Notes}, 001, 15 December 2026.
+\href{https://doi.org/10.5281/zenodo.25258015}{doi:10.5281/zenodo.25258015}.
+\end{thebibliography}
+\smallskip
+{\footnotesize \copyright\ 2026 a1gaoshanlaiyige.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{document}
