@@ -1,0 +1,272 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[width=155mm,height=223mm,centering]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor}
+\definecolor{ink}{RGB}{35,77,100}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+ pdftitle={A support function bound for maximal perimeters of inscribed odd stars},
+ pdfauthor={a1gaoshanlaiyige}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\av}[1]{\left\langle #1\right\rangle}
+\newcommand{\R}{\mathbb R}
+\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\N}{\mathbf n}
+\newcommand{\T}{\boldsymbol\tau}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Lq}{L_q}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A support function bound for maximal\\[4pt]
+perimeters of inscribed odd stars\par}
+\vspace{10pt}
+{\large a1gaoshanlaiyige\par}
+\smallskip
+28 December 2026
+\end{center}
+
+\begin{abstract}
+For a planar convex body, consider the longest inscribed star with an odd
+number \(q\) of vertices and step \((q-1)/2\) in boundary order.
+We compare its length with the maximal star length in a disk having the
+same perimeter as the convex body. The excess times the diameter controls the mean square derivative
+of the support function after translations are removed. The estimate holds
+for bodies with corners. We compute the exact lower bound for the relevant
+Fourier multiplier and show that the optimal geometric coefficient is
+asymptotic to \(\pi^2/(2q)\).
+\end{abstract}
+
+\section{The comparison}
+Let \(K\subset\R^2\) be compact and convex with nonempty interior. For odd
+\(q=2m+1\ge3\), define
+\[
+ \Lq(K)=\sup_{x_0,\ldots,x_{q-1}}\sum_{j=0}^{q-1}|x_{j+m}-x_j|,
+ \qquad a=\frac{m\pi}{q},\quad s=\sin a,\quad c=\cos a .
+\]
+The points are distinct and listed counterclockwise on \(\partial K\).
+All indices are cyclic. Since \(\gcd(m,q)=1\), the edges form one closed
+chain. Its order along the chain differs from boundary order for \(q>3\).
+Taking the closure of the ordered configurations leaves the supremum
+unchanged.
+
+Write \(\N(\theta)=(\cos\theta,\sin\theta)\), \(\T=\N'\), and
+\(h(\theta)=\max_{x\in K}x\cdot\N(\theta)\). Use normalized angular measure
+\(\av{g}=(2\pi)^{-1}\int_0^{2\pi}g(\theta)\,\dd\theta\). Set
+\[
+ \rho=\av h,\qquad u=h-\rho-2\av{h\cos\theta}\cos\theta
+                          -2\av{h\sin\theta}\sin\theta,\qquad D=\diam K .
+\]
+Translation affects only the first harmonics. The function \(h\) is
+Lipschitz, so \(u'\) belongs to \(L^2\). Cauchy's perimeter formula gives
+\(|\partial K|=2\pi\rho\). On a circle of radius \(\rho\) the forward
+angular gaps of the marked edges sum to \(2\pi m\), since each boundary
+gap occurs \(m\) times. Concavity of \(\sin(x/2)\) on \([0,2\pi]\) gives
+the maximum \(2qs\rho\), attained at equal spacing.
+
+\begin{theorem}\label{thm}
+For every such \(K\),
+\begin{equation}\label{bound}
+ D\big(\Lq(K)-2qs\rho\big)\ \ge\
+ A_q\av{|u'|^2},\qquad
+ A_q=\frac{q^3\sin^2(\pi/q)}{2(q+1)^2}.
+\end{equation}
+The perimeter excess vanishes exactly for disks. If \(C_q\) denotes the
+largest coefficient valid in \eqref{bound} for all \(K\), then
+\begin{equation}\label{best}
+ A_q\le C_q\le A_q/s^3,\qquad
+ C_q\sim\frac{\pi^2}{2q}\quad(q\to\infty,\ q\ \mathrm{odd}).
+\end{equation}
+\end{theorem}
+
+\newpage
+\section{From transverse displacement to a global bound}
+For almost every \(\theta\), the support point in direction \(\N(\theta)\)
+is unique and equals
+\[
+ x(\theta)=h(\theta)\N(\theta)+h'(\theta)\T(\theta).
+\]
+Indeed, at a differentiability point of \(h\), any support point \(x\)
+satisfies \(x\cdot\T(\theta)=h'(\theta)\) since \(h(\cdot)-x\cdot\N(\cdot)\)
+has a minimum there. Almost every phase gives differentiability
+at all \(q\) equally spaced normals.
+
+The resulting contacts occur in weak boundary order. To see this, approximate
+\(K\) by inscribed convex polygons converging in Hausdorff distance. As the
+normal turns, the supporting vertices of each polygon advance in boundary
+order, with either endpoint allowed at a tie. Their limits at our chosen
+normals are the unique contacts of \(K\). Polar angles about a fixed interior
+point, interior also to all sufficiently close polygons, preserve this
+weak order in the limit. Repeated angles can be separated by arbitrarily
+small ordered changes along \(\partial K\), as is seen by perturbing the
+nonnegative consecutive angular gaps toward \(2\pi/q\).
+
+For the normals \(\N_j=\N(\alpha+2\pi j/q)\), put
+\(e_j=(\N_{j+m}-\N_j)/(2s)\) and denote their contacts by \(x_j\).
+Then \(|e_j|=1\) and \(e_{j-m}-e_j=2s\N_j\). Thus
+\[
+ \sum_j e_j\cdot(x_{j+m}-x_j)=2s\sum_j h(\alpha+2\pi j/q).
+\]
+For an edge with normal angles \(\phi-a,\phi+a\), its reference direction
+is \(\T(\phi)\). The component of its chord \(y\) along \(\N(\phi)\) is
+\[
+ Th(\phi)=c[h(\phi+a)-h(\phi-a)]-s[h'(\phi+a)+h'(\phi-a)].
+\]
+Since \(|Th|^2=(|y|-\T\cdot y)(|y|+\T\cdot y)\le 2D(|y|-\T\cdot y)\),
+summing and averaging in \(\alpha\) gives
+\begin{equation}\label{chord}
+ D(\Lq(K)-2qs\rho)\ge(q/2)\av{|Th|^2}.
+\end{equation}
+This includes zero chords.
+
+\begin{lemma}\label{fourier}
+The Fourier multiplier \(\mu_n=2i[c\sin(na)-ns\cos(na)]\) of \(T\)
+vanishes at \(0,\pm1\) and satisfies
+\[
+ \min_{|n|\ge2}\frac{|\mu_n|}{|n|}=2sc\,\frac{q}{q+1},
+ \qquad\text{attained precisely at } n=\pm(q+1).
+\]
+\end{lemma}
+\begin{proof}
+By symmetry take \(n\ge2\). In the classes \(n\equiv\pm1\bmod q\)
+the ratio is \(2sc(1\mp1/n)\). Elsewhere the two grid points closest
+to \(\pi/2\) modulo \(\pi\) are excluded, since \(m\) is coprime to \(q\).
+Thus \(|\cos(na)|\ge\sin(3\pi/(2q))\ge2c\), using \(c\le1/2\).
+The grid also gives \(|\tan(na)|\le s/c\), so the ratio is at least
+\(2s|\cos(na)|(1-1/n)\ge2sc\).
+\end{proof}
+Parseval's identity in \eqref{chord} proves \eqref{bound}, since
+\(2sc=\sin(\pi/q)\). Vanishing excess forces \(u=0\), which characterizes
+a translated disk.
+
+\newpage
+\section{A single harmonic for the upper estimate}
+Fix \(q\), put \(n=q+1\), and take the support function
+\(h_t=1+t f\), where \(f(\theta)=\cos(n\theta)\).
+For \(|t|<1/(n^2-1)\) this defines a strictly convex analytic body \(K_t\).
+Indeed \(h_t+h_t''>0\), so the contact curve \(h_t\N+h_t'\T\) has
+positive speed in direction \(\T\) and turns once. The mean of \(h_t\) is
+one. We prove
+\begin{equation}\label{exp}
+ \Lq(K_t)=2qs+t^2\frac{qc^2(n-1)^2}{2s}+O_q(|t|^3).
+\end{equation}
+
+\paragraph{The order constraint.}
+Write \(H_t\) for the homogeneous extension of \(h_t\). For unit vectors
+\(e_j\) indexed in \emph{chain order}, define
+\[
+ F_t(e)=\sum_j H_t(e_{j-1}-e_j).
+\]
+Choosing \(e_j\) along successive edges of any admissible star gives
+\(\Lq(K_t)\le\max_e F_t(e)\) after taking the supremum.
+At \(t=0\), if \(\delta_j\in[0,2\pi]\) are the forward angles from
+\(e_{j-1}\) to \(e_j\), their sum is \(2\pi p\) for some integer \(p\).
+Strict concavity gives \(F_0=\sum_j2\sin(\delta_j/2)\le2q\sin(\pi p/q)
+\le2qs\). Equality requires constant increments \(2a\) or \(2\pi-2a\).
+The symmetry \(e_j\mapsto-e_{-j-1}\) interchanges these two families and
+preserves \(F_t\).
+
+By compactness and uniform convergence of \(F_t\), every maximizer for
+small \(|t|\) is close to one of those families. After the symmetry, write
+\[
+ \theta_j=\alpha+2aj,\qquad e_j=\T(\theta_j+a+v_j),
+ \qquad \sum_j v_j=0 .
+\]
+The directions of \(e_{j-1}-e_j\) have angles
+\(\theta_j+(v_{j-1}+v_j)/2\). For small \(v\) their cyclic order agrees
+with that of the \(\theta_j\), which advance by \(m\) slots. Their
+contacts on \(K_t\) therefore form an admissible star. Its perimeter
+dominates the sum of its projections \(F_t(e)\), proving equality at the
+maximum for these \(t\).
+
+\paragraph{Optimization at a fixed phase.}
+Let \(\mathcal L\) be the cycle Laplacian, \(v^\top\mathcal L v=
+\sum_j(v_j-v_{j-1})^2\). With \(f_j=f(\theta_j)\) and \(f'_j=f'(\theta_j)\),
+set \(B_j=c(f_j-f_{j+1})+s(f'_j+f'_{j+1})\).
+Expanding the exact summands
+\[
+ 2\sin\big(a+(v_j-v_{j-1})/2\big)
+ \big[1+t f\big(\theta_j+(v_{j-1}+v_j)/2\big)\big]
+\]
+and using \(\sum_j f_j=0\) gives, uniformly in \(\alpha\),
+\[
+ F_t=2qs-\tfrac s4 v^\top\mathcal L v+tB^\top v+
+ O_q(\norm v^3+|t|\norm v^2).
+\]
+On the zero-sum subspace \(\mathcal L\) is positive definite and \(B\)
+has zero sum. Comparison with \(v=0\) forces \(\norm v=O_q(|t|)\)
+at any maximizer, by absorbing the remainder into the quadratic loss.
+Completing the square gives the upper estimate below. Substituting
+\(v=(2t/s)\mathcal L^{-1}B\), which is admissible at every phase, gives
+the matching lower estimate. Thus
+\[
+ \Lq(K_t)-2qs=\frac{t^2}{s}\max_\alpha B^\top\mathcal L^{-1}B+O_q(|t|^3).
+\]
+
+\newpage
+Since \(na=a+m\pi\), the addition formulas yield
+\[
+ B_j=-2sc(n-1)\sin(n\theta_j+a).
+\]
+This sampled sine is an eigenvector of \(\mathcal L\) with eigenvalue
+\(4\sin^2(na)=4s^2\). Its squared norm is \(q/2\), since \(q\nmid2n\).
+Consequently the gain is independent of phase and
+\[
+ \frac{1}{s} B^\top\mathcal L^{-1}B
+ =\frac{q c^2(n-1)^2}{2s},
+\]
+which proves \eqref{exp}. Here \(\av{|u_t'|^2}=t^2 n^2/2\) and
+\(\diam K_t\to2\). Inserting \(K_t\) into \eqref{bound} with its best
+coefficient gives
+\[
+ C_q\le \lim_{t\to0}
+ \frac{\diam K_t\,(\Lq(K_t)-2qs)}{\av{|u_t'|^2}}
+ =\frac{2qc^2}{s}\Big(\frac q{q+1}\Big)^2=\frac{A_q}{s^3}.
+\]
+As \(q\) increases through odd integers, \(s=\cos(\pi/(2q))\to1\)
+and \(A_q\sim\pi^2/(2q)\). This proves \eqref{best}. The perturbation
+limit was taken separately for each \(q\).
+
+\section{Scope and related results}
+For triangles, \eqref{bound} gives \(A_3=81/128\). The Fourier estimate
+is sharp even on support functions, as \(h_t\) shows. The exact value
+of the geometric coefficient \(C_q\) at a fixed order remains undetermined
+by these bounds. The relative width of the interval in \eqref{best}
+is \(s^{-3}-1=3\pi^2/(8q^2)+O(q^{-4})\).
+
+For smooth, positively curved Birkhoff tables, Baranzini, Bialy and
+Sorrentino \cite[Theorem~4.1]{bbs} proved the equal-perimeter disk
+comparison for Mather's \(\beta\)-function and disk rigidity at rational
+rotation numbers in \((0,1/2)\). In their sign convention the action
+uses negative length. Our multiplier is \(-2i\,k_{m/q}(n)\) in the
+notation of their \S4.3. The corresponding resonance condition also
+appears in Gutkin's constant-angle criterion \cite[Theorem~1, Eq.~(6)]{gutkin}.
+Here the squared transverse displacement gives a quantitative bound for
+ordered stars on arbitrary convex bodies. The proof uses no smooth billiard
+dynamics. The choice of the largest step below \(q/2\) enters both the
+multiplier estimate and the description of the circle maximizers.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{bbs} S. Baranzini, M. Bialy and A. Sorrentino.
+\emph{Isoperimetric-type inequalities for Mather's \(\beta\)-function
+of convex billiards}. \href{https://arxiv.org/abs/2509.06915v2}{arXiv:2509.06915v2} (2025).
+\bibitem{gutkin} E. Gutkin. \emph{Capillary floating and the billiard ball problem}.
+\href{https://arxiv.org/abs/1012.2448}{arXiv:1012.2448} (2010).
+\end{thebibliography}
+
+\medskip\hrule\medskip
+\noindent\small\textbf{Contributions and status.}
+a1gaoshanlaiyige participated in the research and verification of the
+notes on odd stars at \href{https://doi.org/10.5281/zenodo.25698497}{Zenodo 10.5281/zenodo.25698497}. OpenAI Codex (GPT-6) performed mathematical analysis,
+prepared the English manuscript and carried out the checks.
+This work is primarily AI-generated. Only part has been checked and
+understood by a human. It has not undergone external peer review.
+No priority is claimed. The original manuscript text is licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}
