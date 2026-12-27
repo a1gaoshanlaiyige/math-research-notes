@@ -1,3 +1,42 @@
+# 数论之外 · 第七轮研究笔记
+
+2026-12-28　|　[辛配对着色完整分类](ramsey/CLASSIFICATION.md)　·　[十维两侧界](toral-rank/FOUR.md)　·　[独立秩 72](toral-rank/COUPLED.md)　·　[一般方向的自由直和项](toral-rank/FREEFLAGS.md)
+
+## 辛配对着色的极小规则只发生一次变化
+
+在 $\mathbb F_2^{2d}$ 上独立均匀取顶点标签，允许每个点按标签独立抽取一位，边色为辛配对加上两端的位。第七轮工作稿与前稿合起来给出[全部 $d\ge1,k\ge2$ 的分类](ramsey/CLASSIFICATION.md)。两点时任意规则都取等，三点时只有公平翻色最优。四点时 $d\le3$ 仍取公平翻色，$d\ge4$ 转为椭圆二次型。自五点起，每个维数都只有椭圆二次型及其整体反转最优。这是指定模型内的结论。
+
+* [两个点的延拓](ramsey/COUPLING.md)同时估计红、蓝两色，解决所有 $k\ge19$。其中 $k\ge25$ 不用有限参数枚举。
+* [保留前缀的秩增长](ramsey/PREFIXES.md)与[蓝团系数](ramsey/BLUE.md)处理 119 组参数。[按平行超平面分块](ramsey/SPAN.md)另处理七组，并证明在二元仿射空间中独立同分布抽点时，均匀分布使张成整个空间的概率最大。
+* [精确概率程序](ramsey/minimum.py)可单独输入团阶和半维数，返回全部极小规则的类型及最小概率。
+
+## 十维底空间上的主环面丛
+
+令 $T^r\to X\to B$ 为主丛，$B$ 是连通有限 CW 复形，满足十维有理 Poincaré 对偶且 $H^1(B;\mathbb Q)=0$。以 $b$ 表示总有理 Betti 数，记 $n=b_2(B)$，$h=2b_3(B)+b_5(B)$，$a$ 为独立陈类数。下表前两行假定 $n\ge6$，陈类可相关。
+
+| 已覆盖的条件 | 第六轮 | 第七轮 |
+|---|---|---|
+| 奇次稀少 | $0<h\le 5\cdot10^{-6}n$ | $0<h\le7\cdot10^{-5}n$ |
+| 奇次占优 | $h\ge 2\cdot10^6n$ | $h\ge300000n$ |
+| $h=2$ 的独立秩 | $a\le69$ | $a\le72$ |
+
+[第六轮两侧估计](toral-rank/BOTH.md)和[第七轮四方向证明](toral-rank/FOUR.md)在前两行以及 $h=0,n\ge6$ 时都给出 $b(X)>2^r$，各自的定量余量见正文。第三行在原有的[秩 69](toral-rank/SYMMETRIC.md)之后，用[投影后的对称乘法](toral-rank/COMPRESSED.md)处理 70，用[同一零化子上的相邻微分](toral-rank/COUPLED.md)处理 71 和 72。三种新秩均给出严格不等式，合并低秩时只写 $b(X)\ge2^r$。第六轮的一般奇次维数结果见[跨层分层](toral-rank/TRANSFER.md)。
+
+另有两条可单独使用的估计。[对称乘法的非线性秩界](toral-rank/SYMPROFILE.md)在中间秩上严格改进原来的线性比值。[收缩方向的自由直和项](toral-rank/FREEFLAGS.md)不要求十维或对偶性。在底空间上同调最高次数有界、$b(B)=O(r)$ 且 $b(X)/2^r=O(1)$ 时，对一般的 $\lfloor(1-\varepsilon)\log_2 r\rfloor$ 个方向，收缩作用含有一个余维为 $o(2^r)$ 的自由直和项，$0<\varepsilon<1$ 固定。余维相对于总空间上同调趋于零还需相应的下界。十维一般情形仍未解决。
+
+## 本轮复算
+
+在仓库根目录运行以下命令，只需 Python 3.10 或更高版本标准库。
+
+~~~sh
+python3 -S beyond-arithmetic/verify_round7.py
+python3 -S beyond-arithmetic/ramsey/minimum.py 10 9
+~~~
+
+第一条命令执行本轮八项核验。包括 90、119、7 三组参数范围的有理数检查，低维独立计数，Laurent 恒等式消项及界值，一般方向的有限复形测试，122,760 组对称乘法商空间例子，以及 37 份整数对偶证书。整数复核直接读入仓库中的乘子，重建约束。重新搜索浮点候选才需 NumPy、SciPy 或另一个求解器。程序核查部分代数计算与有限不等式，不能代替对各篇证明和前稿依赖的审阅。以下保留早期研究索引及当时的复算说明。
+
+---
+
 # 数论之外 · 第五轮研究笔记
 
 2026-12-12　|　[十维主定理](toral-rank/LINEAR.md)　·　[有限秩证书](toral-rank/MIDPOINTS.md)　·　[辛配对着色](ramsey/PIVOTS.md)　·　[复算入口](verify.py)

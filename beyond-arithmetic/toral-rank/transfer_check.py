@@ -8,9 +8,6 @@ from fractions import Fraction as Q
 from functools import lru_cache
 from math import comb
 
-import numpy as np
-from scipy.optimize import linprog
-
 from density_check import clear, extra_knots, strengthen
 from dual_check import _matrix, certify
 from flag_check import add, check, contraction_sum, model
@@ -96,6 +93,8 @@ class Fourth:
 @lru_cache(maxsize=24)
 def candidates(r, e):
     """Coordinates for numerical search only. See Fourth.node for exact rows."""
+    import numpy as np
+
     I, J, V = np.array([(i, j, v) for i in range(r//3, e+1) for j in range(2, i+1)
                         for v in ([i] if i < e else range(j, i+1))]).T
     beta = np.array([i/(r+1-i) for i in range(r+1)])
@@ -117,6 +116,8 @@ def candidates(r, e):
 
 
 def choose(r, e, H, T, n):
+    import numpy as np
+
     triples, ys, xd, w, u, f, I, J, V, order, R = candidates(r, e)
     zs = (f*(w*T[J]+u*n-H[I])-xd*(H[V]-R*H[e]))[order]+(1-ys)*H[e]
     hull = [(0., 0., -1)]
@@ -138,6 +139,9 @@ def choose(r, e, H, T, n):
 
 
 def suggest(names, rows, obj, r):
+    import numpy as np
+    from scipy.optimize import linprog
+
     mat, rhs, objective, _, scale, _ = _matrix(names, rows, obj, r)
     cost = np.array([objective.get(i, 0)/2**r for i in range(1, len(names))])
     for tol in (1e-9, 1e-8, 1e-7):
@@ -301,7 +305,7 @@ def branches(names, ge, obj, r, two):
     yield from products(names, m1, obj, r, False)
 
 
-def load_model(r, two):
+def load_model(r, two, *, search=True):
     if two:
         names, ge, obj = base_model(r)
         sample = two_odd
@@ -311,6 +315,8 @@ def load_model(r, two):
         extra_knots(names, ge, r)
         sample = cases
     ge.extend(midpoint_row(names, r, i) for i in range(r//2+2, r))
+    if not search:
+        return names, ge, obj
     more = []
     for label, ext, rows in sample(names, ge, obj, r):
         if label not in ("k>=6", "k1 m>k", "pair final", "k2 m<=k", "large first"):

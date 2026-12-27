@@ -6,17 +6,12 @@ the lower bound. In particular, a successful call does not certify equality.
 from fractions import Fraction
 from math import comb, isfinite
 
-import numpy as np
-from scipy.optimize import linprog
-from scipy.sparse import coo_matrix
 
-
-def _matrix(names, ge, obj, r):
+def _integer_rows(names, ge, obj, r):
     """Normalize x_j = scale[j]*z_j. Index zero is the constant, z_0 = 1."""
-    cols = len(names)
     scale = [comb(r, name[1]) if isinstance(name, tuple) and isinstance(name[0], int)
              else 1 for name in names]
-    rows, ii, jj, vv, rhs = [], [], [], [], []
+    rows = []
     active = set()
     for row in [*ge, obj]:
         if not all(type(c) is int for c in row.values()):
@@ -25,7 +20,18 @@ def _matrix(names, ge, obj, r):
         active.update(a)
         norm = max(map(abs, a.values()), default=1)
         rows.append((a, norm))
-    for i, (a, norm) in enumerate(rows[:-1]):
+    objective = rows.pop()[0]
+    return objective, rows, scale, active
+
+
+def _matrix(names, ge, obj, r):
+    import numpy as np
+    from scipy.sparse import coo_matrix
+
+    objective, rows, scale, active = _integer_rows(names, ge, obj, r)
+    cols = len(names)
+    ii, jj, vv, rhs = [], [], [], []
+    for i, (a, norm) in enumerate(rows):
         for j, v in a.items():
             if j:
                 ii.append(i)
@@ -33,11 +39,10 @@ def _matrix(names, ge, obj, r):
                 vv.append(-v/norm)
         rhs.append(a.get(0, 0)/norm)
     mat = coo_matrix((vv, (ii, jj)), shape=(len(ge), cols-1)).tocsr()
-    objective = rows.pop()[0]
     return mat, np.asarray(rhs), objective, rows, scale, active
 
 
-def _integer_bound(names, r, rows, objective, scale, active, dual, shifts, upper):
+def _integer_bound(names, r, rows, objective, scale, active, dual, shifts, upper, *, integer=False):
     """Round coefficients downward; a negative residual uses an explicit cap."""
     D = 10**18
     Q = 2**r
@@ -45,9 +50,14 @@ def _integer_bound(names, r, rows, objective, scale, active, dual, shifts, upper
     if len(rows) != len(dual):
         raise ArithmeticError("dual length")
     for (a, norm), y in zip(rows, dual):
-        if not isfinite(y):
-            raise ArithmeticError("nonfinite suggestion")
-        v = max(0, round(float(y)*D))
+        if integer:
+            if type(y) is not int or y < 0:
+                raise ArithmeticError("expected a nonnegative integer multiplier")
+            v = y
+        else:
+            if not isfinite(y):
+                raise ArithmeticError("nonfinite suggestion")
+            v = max(0, round(float(y)*D))
         if v:
             for j, w in a.items():
                 rem[j] += (-v*w)//norm
@@ -93,6 +103,9 @@ def certify(names, ge, obj, r, upper=None, shifts=None):
     raw coordinate caps by name, e.g. {"aux": {names.index(4): 1}}. Every
     such cap must hold on the mathematical objects under consideration.
     """
+    import numpy as np
+    from scipy.optimize import linprog
+
     offsets = {2: r, **(shifts or {})}
     if not all(type(v) is int and v >= 0 for v in offsets.values()):
         raise ValueError("expected nonnegative integer offsets")
