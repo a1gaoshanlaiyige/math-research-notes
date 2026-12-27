@@ -8,6 +8,12 @@
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
+## [五组数学札记 · 系数理想、凸几何、球面能量和两项复核](studies/README.md)
+
+[Zenodo · 10.5281/zenodo.25698497](https://doi.org/10.5281/zenodo.25698497) · [检索全部 61 份材料](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html) · [校订与复算范围](studies/EDITORIAL.md) · [下载归档 ZIP](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/math-notes-studies-2026-12-28.zip)
+
+怎样从子乘积读出系数理想的普通幂？凸体中的奇数阶标星，周长和平均支撑函数能差多少？球面上局部失稳的临界点附近，离开原构型要损失多少能量？本辑还复核了 Chernoff 位置密度的数值证书和 PA Wire 的八字节枚举。59 份文字中包含索引、证明片段和同题修订，另附两个源程序。
+
 ## [十二月增补 · 84 份新增或修订稿件与索引](supplement/README.md)
 
 [Zenodo · 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [全文检索与公式阅读](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) · [单色团概率试算](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/cliques.html) · [输入参数查 K3 四素数表](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test) · [下载五个研究目录及离线阅读页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/supplement-2026-12-28)

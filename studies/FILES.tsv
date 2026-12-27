@@ -1,0 +1,62 @@
+path_under_notes	topic	title	sha256	publication_copy
+README.md	Index	数学研究札记 · 系数理想、凸几何、球面能量与两项复核	6ace0b306fa32801a815d744b68af9d7461bdad7868e9a055b99f5e8690517e1	editorial
+algebra/cvv-112-s2-integral-socle.md	Coefficient ideals	Degrees (1,1,2), ordinary s=2: integral socle certificate	72ea3cf3f200b8678f168d0aab351e628991bc0279be3d02498cf315cebdb7ee	unchanged
+algebra/cvv-arbitrary-degrees-all-powers-detection.md	Coefficient ideals	From the first-power binary lemma to arbitrary lists and s	af54dfd5e2e27771d050770514063f2c7c00d8ce55e24dfadb75aaaee2169bf4	unchanged
+algebra/cvv-constant-factors-boundary.md	Coefficient ideals	CVV boundary: ordinary-power intersection with constant generic factors	ecdd0df820dc7e407139a5b69a3b69d88d5a9cad7ac2350bef059d7920c2f55d	unchanged
+algebra/cvv-deepest-term-witness.md	Coefficient ideals	An explicit witness that the deepest ordinary-power term cannot be omitted	649fc37b2575ac7ed9db6f4938417d88945ddeabc73dd749e8b13559e60371cb	unchanged
+algebra/cvv-first-power-reflection-proof.md	Coefficient ideals	First-power CVV pairing: reflected start intervals and one integral block matrix	0656cecc7da42102ea8db7a10060896ac577fe4eb67df92923590d0954fa44f5	editorial
+algebra/cvv-four-linear-integral-pairing.md	Coefficient ideals	Four generic linear polynomials: integral first-power pairing certificate	c871b90791ab787c2dea86eb3b3cdf9749941af62aca819dd26b33ebcd5eb61e	editorial
+algebra/cvv-ordinary-power-intersection-proof.md	Coefficient ideals	CVV ordinary-power intersection equality: shortest checked chain	790aeaa38a8a80418229d2b3df77d4fd033528df86d781b50c6fe76e427a352c	unchanged
+algebra/cvv-primary-source-comparison.md	Coefficient ideals	CVV 文献对照：已知、稿件主张与已核验范围	b1c6cba4d7d9c86c1ee032e4b889c3553bab33aef557b2d9cb1bd7ce5e176510	editorial
+algebra/cvv-section6-fusion-audit.md	Coefficient ideals	CVV 候选稿 §6：最低融合起点的消项复核	b0f09351666dc13562c0c5c237e1d7227287e40e164b06e072fa2e16524bc1fb	editorial
+algebra/cvv-section7-powers-audit.md	Coefficient ideals	CVV 候选稿 §7：普通幂分解的直和与包含方向	9eb7652b24474b011939c0b43d2e30b63451d5d43270a416f387c83f1d558cde	editorial
+algebra/cvv-three-factor-crosswalk.md	Coefficient ideals	CVV 原题对照：反射配对证明的 Q 就是 L(f,g,h)	9b0c4af4e42952bd4c81f54499528740272037d1ea8ea8d4d3313a9a7f321c0b	unchanged
+algebra/cvv-three-linear-all-powers-socle-proof.md	Coefficient ideals	Three generic linear factors, every ordinary s: symbolic level proof	cfe19a120acc72356827e3f0ffc05285d77ac368bd0c79a8c41317c619c08c06	editorial
+algebra/cvv-three-linear-forms.md	Coefficient ideals	Independent full socle test, three universal linear forms over F₂	5f0f297a42752ea5f3eed0dfd2d82b9415827479f5a1c268c33ab60467c5ae2e	editorial
+algebra/cvv-three-linear-powers-integral-socle.md	Coefficient ideals	Three generic linear factors: integral socle certificates for ordinary s=2,3	949e65b5de130585e140de115a64ef9d6feab85074531872342e780b809a6395	editorial
+algebra/cvv-top-degree-standalone.md	Coefficient ideals	Standalone top-degree basis of the generic Gaussian quotient	eda45a47e9eedefe81db847e99209b042e607b19d0747165aa9f47bce5815da0	editorial
+algebra/cvv-two-linear-one-arbitrary-all-powers.md	Coefficient ideals	Three generic factors of degrees (1,1,d): all ordinary s	d6c55ebb02717287e2177baf0de8ba8aad355f6d237e225597667cd087a96bbf	unchanged
+geometry/contained-disk-star-equality-stability.md	Convex geometry	圆盘内的最大星周长：等号、夹逼和近等号	e6f0694426178afc3ae388c92dfd9caf43b3ec272982f33426009f021025c243	unchanged
+geometry/disk-diameter-sharp-endpoint.md	Convex geometry	直径量出来的圆度：高阶标星的端点	b40432aae6a010fb8733e7e2ca69a5e2377d0ed70328400752862d48f5398967	unchanged
+geometry/disk-maximal-triangle-second-variation.md	Convex geometry	圆在保面积扰动下的最大三角形：二阶项	520a207050e72c13f1b4da7c7d441a407ffd812d4354a75778c63ca6f807ed00	unchanged
+geometry/disk-odd-star-joint-hausdorff-limit.md	Convex geometry	奇数标星的联合极限：阶数增加与误差缩小可以同时发生	6911be5d5193a904c3b330831592eec8d20d698af6a949f9142a62fb544dad14	unchanged
+geometry/disk-odd-star-sharp-hausdorff-constant.md	Convex geometry	任意奇数正则标星给出的最佳小误差圆度系数	f314b35f847c18dfe3c433d2aac724ed8b4c3577df11f9736d934e348b24f859	unchanged
+geometry/disk-star-length-variation-and-area-rigidity.md	Convex geometry	圆盘星形标长：一阶零空间与面积刚性	6b47b12ae02c417fe259e8282819c947442550303a292e55629b6e0cb1c627ab	unchanged
+geometry/disk-triangle-global-nonsmooth-stability.md	Convex geometry	最大内接三角周长的全局误差界：不要求光滑	113571ddbdc402e516507dd64c05b7dd77be55d0474e999a06efca14cd758d78	unchanged
+geometry/disk-triangle-local-quantitative-stability.md	Convex geometry	最大内接三角形周长：圆盘附近的定量稳定性	d6667e59e1473161ec13f4cd62ed9742a4868019863351d582f424f13a34d69f	unchanged
+geometry/disk-triangle-near-extremizer-profile.md	Convex geometry	三角周长误差达到极限时，凸体像什么？	94084854b92541501384b0c4ad453bb4560960460875dd7d99ed1c93ed77a579	unchanged
+geometry/disk-triangle-sharp-hausdorff-constant.md	Convex geometry	最大内接三角形周长反演圆度：最优渐近常数	1b8a962e0c47e59b38cc4ad2e02dee6b4aa999b6195f9b402130e98a139f99fb	unchanged
+geometry/ellipse-triangle-pentagram-all-axis-ratios.md	Convex geometry	一次三角形测量、一次五角星测量，识别任意椭圆	dd1c358ebb8375e34aea0cc43fce9acc62affe70ce98d5c2544b7ad1fb5cb9d6	unchanged
+geometry/ellipse-two-lengths-sharp-stability.md	Convex geometry	两个周长反演椭圆轴比：全局稳定性和最优指数	d7310290e5e82ad952afb6daa1aafd2e49be28eb9cf145f017fb21c51141fd45	unchanged
+geometry/ellipse-two-marked-lengths-15-7-5.md	Convex geometry	两次周长测量识别椭圆：53 可降至 15、7、5	e4cfad3f284752103275196a23da502533a170e2f2e62d267e41d04a6d517a48	unchanged
+geometry/ellipse-two-marked-lengths.md	Convex geometry	两条标记周长确定椭圆	20905486b55457e186b41b372340a845c00e2e229670902c0da54bae3525bea7	unchanged
+geometry/finite-star-lengths-nonrigidity.md	Convex geometry	椭圆族外的明确反例：圆与解析非椭圆共享两个最大周长	5286e37738c64f7dba0ee1e64f0987d7e702845ebee735961ed9f1e3b40dd493	unchanged
+geometry/odd-star-perimeter-mean-support-gap.md	Convex geometry	任意奇数阶标星周长相对平均支撑线的误差界	4de269f9cf2317fc9694e4b607fa3386aafa5d214180f842162ee30c34aa8abd	unchanged
+geometry/roundness-from-perimeters.md	Convex geometry	从最大内接周长推断圆度 / Roundness from maximal inscribed perimeters	8ff1a1b81be19f1424c20915362f8dec72b7a32a07700bc777aa113f6c07cb19	unchanged
+geometry/spherical-chord-energy-local-proof.md	Spherical energy	球面弦长幂和：平衡正交单形的无约束局部极值	9dba1034e7740f6898adbd04b30ee2872adec9c2969ab6867ae14bf06ca5b437	unchanged
+geometry/spherical-chord-energy.md	Spherical energy	球面弦长正幂和：适用范围	fb78e2047c990c2ad2823e3322a9cd052fdaee92d5ddd07666784ead3a7a662b	unchanged
+geometry/spherical-energy-cubic-barrier-leading-constant.md	Spherical energy	三次分支 k≥3：弦长和 minimax 势垒的领先常数	d064b0d336ef10126fbfae79ec8bafd8cf1f5426293439e0f5662ef390360e65	unchanged
+geometry/spherical-energy-cubic-constant-all-pair-counts.md	Spherical energy	球面三次势垒：任意至少三对对跖点的显式常数	d5e30a33a7ad2b3bf63104c9adf9292261f6fa4b1a6e0f6c46988e8e0e386783	unchanged
+geometry/spherical-energy-cubic-constant-four-pairs.md	Spherical energy	四对对跖点加正则单形：三次势垒的精确常数	06555b9953e3aa7ed98d8444d26f63f5d9f05374c4c882ed09c557345ff79f7f	unchanged
+geometry/spherical-energy-cubic-constant-single-pair.md	Spherical energy	恰一对对跖点：真实 Schur 边界的三次势垒常数	428a5103f633360004b3feb9e86ccba90750b4ed3ac4856dd691c99ec6d19594	unchanged
+geometry/spherical-energy-cubic-constant-three-pairs-tetrahedron.md	Spherical energy	四面体加三对对跖点：三次势垒常数的闭式	b354725331d58037954d9cd2473e5e39caa60a8316b31d164f3272b443ecc31d	unchanged
+geometry/spherical-energy-cubic-constant-three-pairs.md	Spherical energy	三对对跖点加任意正则单形：三次势垒常数与极值方向	274b4242e73b8e0ef56659755ed1d90df9506ffc205411a433ded834ab44611d	unchanged
+geometry/spherical-energy-imbalanced-hessian.md	Spherical energy	不均衡正交单形：球面弦长和的精确二阶反例	4a48abd5644096a3996fff091d2096448b1f8570338f19209eafe60738177d72	unchanged
+geometry/spherical-energy-instability-at-criticality.md	Spherical energy	球面弦长能量：临界点本身也失稳	55d295ce62d154809224dc24c8937730eadc36e82b44358e043fb45c49372dd0	unchanged
+geometry/spherical-energy-near-threshold-minimax-barrier.md	Spherical energy	球面弦长幂和：跨过局部稳定区的最小暂时损失	c8f9ea871b5e1953d1b73e6190b78b74987a3443c1e57402801adebf097c15c9	unchanged
+geometry/spherical-energy-one-simplex-antipodal-thresholds.md	Spherical energy	一个 M 点单形加 k 个对跖点对：弦长幂和的局部 Hessian 分类	58e8dcaa295bacaf594eed83f5fbaf654816b13ffbc095d2d0619f50069a4b11	unchanged
+geometry/spherical-energy-quartic-barrier-leading-constant.md	Spherical energy	两对对跖点：四次势垒的精确变分常数	a5faa87fe33466f9d34bdb3001d4091f740cba98ff9d77088b811804b4e5100b	unchanged
+geometry/spherical-energy-quartic-constant-two-pairs-all-simplices.md	Spherical energy	两对对跖点的临界势垒：任意 M≥4 的完整约化四次式	eff6e176f399746aec8a3235a6bcdd7af3bedc730da8548c723a85584748d00f	unchanged
+geometry/spherical-energy-quartic-constant-two-pairs-tetrahedron.md	Spherical energy	四面体加两对对跖点：四次势垒的闭式	340559c8f2e6db10156dea10e105548500e169b75f431bcce4b5d2fe225b6ab0	unchanged
+geometry/spherical-energy-stability-radius-near-threshold.md	Spherical energy	单形加对跖组：临界点稳定侧的最近改进距离	08dc6a3d44a56ae8f6795aab947199d24bf8e28a30b5fb00b782473d0ab23969	unchanged
+geometry/triangle-perimeter-mean-support-gap.md	Convex geometry	最大内接三角周长与平均支撑线的定量差	e2ae9703756c9b77e2e7661f631a9b110abddaec8903095190665066589b37fa	unchanged
+logic/pa-eight-byte-audit.md	PA Wire	PA Wire v0.2：严格八字节全量语法复核	21f86fc68603a1acbfbc521a397d2c29b654d7c6b60666764c9ddb23c7d9be40	unchanged
+logic/pa-five-byte-audit.md	PA Wire	PA Wire v0.2：五字节有限审计	5062aa6b6f011043c0acc2b78301aeb4c30b46a1146e90f60052020fd40ef240	unchanged
+logic/pa-four-byte-audit.md	PA Wire	PA Wire v0.2：四字节有限审计复核	c99ed94f2dda354cade8c68a407b823ddd1e48e34496333aa6e51cc6fa6f9173	editorial
+logic/pa-seven-byte-audit.md	PA Wire	PA Wire v0.2：七字节穷尽与最短跨行引用	398e8ac7579fd116c2b5e20bcdb25ae6db7807cc169bf3a8fb5e44cbba2046f2	unchanged
+logic/pa-six-byte-audit.md	PA Wire	PA Wire v0.2：严格六字节审计	ef4c5dc9686d4661ec227d152882dd47f173f497fc6757aa7573957d7f073260	unchanged
+logic/pa-three-byte-audit.md	PA Wire	PA 风格证明检查器：三字节有限复核	1feb404235b5407f42ed7a0d5c6508a57a229f32e57e643569c3c547c1796c43	editorial
+logic/pa-wire-audit8-standalone.py	PA Wire	PA Wire enumerator	1f8d2ab646003f85e3412a98dda773877cd78d25e0bd4a836b72232320349b5f	unchanged
+probability/chernoff-audit.md	Chernoff	Chernoff 峰位置密度：复核记录	e9d4de30dfb325c9575225972c38c41450439a5b9f47d0887f141779ebcb7eb7	unchanged
+probability/chernoff-certificate.js	Chernoff	Integer interval certificate	f174831043cedbdf605804957c5a210a14b7b9417c84b34f1cefb1acde44ad4a	unchanged
+probability/chernoff-location-audit-appendix.md	Chernoff	复核附录：Chernoff 位置密度的最优高斯因子	52a5af791656efa62a6bf9bccb89ca830e63f6ee374a8577a2db67c69b2190fe	unchanged

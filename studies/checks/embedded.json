@@ -1,0 +1,274 @@
+{
+  "cvv-112-s2-integral-socle#1": {
+    "sha256": "a4994e101b69a956f367e66b25d4ef34ca6a579f79226ae2d573e3908477dc9e",
+    "rows": [
+      {
+        "m": [
+          1,
+          1,
+          2
+        ],
+        "s": 2,
+        "d": 4,
+        "D": [
+          4,
+          4,
+          3
+        ],
+        "subsetInfo": [
+          {
+            "blocks": "1",
+            "exp": 5,
+            "generatorProducts": 6
+          },
+          {
+            "blocks": "2",
+            "exp": 5,
+            "generatorProducts": 6
+          },
+          {
+            "blocks": "12",
+            "exp": 4,
+            "generatorProducts": 15
+          },
+          {
+            "blocks": "3",
+            "exp": 4,
+            "generatorProducts": 15
+          },
+          {
+            "blocks": "13",
+            "exp": 3,
+            "generatorProducts": 20
+          },
+          {
+            "blocks": "23",
+            "exp": 3,
+            "generatorProducts": 20
+          },
+          {
+            "blocks": "123",
+            "exp": 2,
+            "generatorProducts": 15
+          }
+        ],
+        "boxes": 100,
+        "ambientRows": 4500,
+        "relationRows": 4260,
+        "relationRank": 2220,
+        "quotientRank": 2280,
+        "stackRank": 2275,
+        "nonzeroStacks": 99,
+        "socle": [
+          {
+            "multidegree": [
+              4,
+              4,
+              3
+            ],
+            "rank": 5
+          }
+        ],
+        "hilbertByTotal": [
+          1,
+          7,
+          28,
+          84,
+          195,
+          369,
+          533,
+          527,
+          356,
+          140,
+          35,
+          5
+        ]
+      }
+    ]
+  },
+  "cvv-four-linear-integral-pairing#1": {
+    "sha256": "e4251168dcc079ba1dd7f281624dce485e45ddf1123b25ce2a0ea74cb7c64058",
+    "rows": [
+      {
+        "n": 3,
+        "s": 1,
+        "length": 96,
+        "multidegrees": 27,
+        "nonzeroMultidegrees": 27,
+        "rawRelations": 216,
+        "traceRank": 96,
+        "hilbertByTotal": [
+          1,
+          6,
+          21,
+          40,
+          21,
+          6,
+          1
+        ],
+        "circularResidueClasses": 16,
+        "circularRanks": [
+          6
+        ]
+      },
+      {
+        "n": 4,
+        "s": 1,
+        "length": 3000,
+        "multidegrees": 256,
+        "nonzeroMultidegrees": 256,
+        "rawRelations": 23280,
+        "traceRank": 3000,
+        "hilbertByTotal": [
+          1,
+          8,
+          36,
+          120,
+          305,
+          608,
+          844,
+          608,
+          305,
+          120,
+          36,
+          8,
+          1
+        ],
+        "circularResidueClasses": 125,
+        "circularRanks": [
+          24
+        ]
+      }
+    ]
+  },
+  "cvv-three-linear-forms#1": {
+    "sha256": "b0b667cfb0d15bdfac4d32d1f0ec15a369939b8e227251474ee5d3dedeb2858e",
+    "rows": [
+      {
+        "s": 1,
+        "L": 96,
+        "soc": [
+          [
+            [
+              2,
+              2,
+              2
+            ],
+            1
+          ]
+        ]
+      },
+      {
+        "s": 2,
+        "L": 660,
+        "soc": [
+          [
+            [
+              3,
+              3,
+              3
+            ],
+            4
+          ]
+        ]
+      },
+      {
+        "s": 3,
+        "L": 2610,
+        "soc": [
+          [
+            [
+              4,
+              4,
+              4
+            ],
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  "cvv-three-linear-forms#2": {
+    "sha256": "50a1649d1701b469b0974061632acdf10108498c90fe47412a188834afc6ff8a",
+    "rows": [
+      {
+        "length": 96,
+        "pieces": 27,
+        "hilbert": [
+          1,
+          2,
+          3,
+          2,
+          4,
+          6,
+          3,
+          6,
+          3,
+          2,
+          4,
+          6,
+          4,
+          4,
+          4,
+          6,
+          4,
+          2,
+          3,
+          6,
+          3,
+          6,
+          4,
+          2,
+          3,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  "cvv-three-linear-powers-integral-socle#1": {
+    "sha256": "2e49773eff225bb2a9d49daf923c6c79d56699dc1a392d4906ace934dc9bbed8",
+    "rows": [
+      {
+        "s": 2,
+        "listedGeneratorProducts": 55,
+        "boxes": 64,
+        "total": 660,
+        "relationRows": 570,
+        "relationRank": 340,
+        "stackRank": 656,
+        "nonzeroStacks": 63,
+        "socle": [
+          {
+            "d": [
+              3,
+              3,
+              3
+            ],
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "s": 3,
+        "listedGeneratorProducts": 83,
+        "boxes": 125,
+        "total": 2610,
+        "relationRows": 1215,
+        "relationRank": 765,
+        "stackRank": 2600,
+        "nonzeroStacks": 124,
+        "socle": [
+          {
+            "d": [
+              4,
+              4,
+              4
+            ],
+            "rank": 10
+          }
+        ]
+      }
+    ]
+  }
+}
