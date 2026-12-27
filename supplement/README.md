@@ -1,6 +1,6 @@
 # 十二月增补 · Torus bundles, symplectic colorings and algebraic geometry
 
-[中英导览](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/) · [全文检索 84 份稿件](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) · [离线阅读页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/supplement-2026-12-28/research-supplement.html) · [完整 ZIP](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/supplement-2026-12-28/math-notes-supplement-2026-12-28.zip) · [Zenodo · 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [BibTeX](zenodo-25696114.bib)
+[中英导览与离线阅读页 1.1](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/) · [全文检索 84 份稿件](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) · [离线阅读页 1.0](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/supplement-2026-12-28/research-supplement.html) · [完整 ZIP](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/supplement-2026-12-28/math-notes-supplement-2026-12-28.zip) · [Zenodo · 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [BibTeX](zenodo-25696114.bib)
 
 **a1gaoshanlaiyige**　2026 年 12 月 28 日（UTC+8）　原稿增补 1.0.0
 
@@ -40,6 +40,7 @@
 ### 四次 K3 的哪些数值可以复查？
 
 - [输入有理数查四素数表](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test)。在 Zheng 铅笔中，按[命题 Z1](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-zheng-residues)，两个不同的判别式平方类足以推出几何 Picard 数为 1。$t=3$ 得到 $-66,-187$。$t=182$ 虽命中两次，却都给出 $-1$，故仍未定。判据覆盖 5,005 个整数剩余类中的 2,261 个，以及 8,064 个射影剩余类中的 3,094 个。
+- [四素数判据英文修订稿](../k3/README.md)给出全部 28 个光滑余数的多项式、按高度排序的覆盖密度和[复算程序](../k3/Check.py)。154 个迹另经[直接数点](../k3/Direct.cpp)核对。两份中文原稿已归档，英文修订稿另行引用。
 - [覆盖次数主稿及附记](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-q14)、[10 和 11](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-q10addon)、[9](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-q9)依次处理指定四次 K3 构造中，旧二形式的迹非零时第一投影的最低次数。稿件合在一起主张 $m\ge9$ 时为 $14m$。这里不包括 $m=1,\ldots,8$，也未解决一般 Lefschetz 标准猜想。
 - [Gysin 稿](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-gysin-surfaces)另给出渐近下界。源与目标三维簇相同且序列中每项的作用都无法经所述整系数对应分解时，$\liminf d/m^2\ge(33+12\sqrt6)/100$。
 - [投影升维候选证明](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-projection)补上旧快照 P50 所用的点集前提，尤其需审读第 3、4 节。旧快照的[引用说明](../lefschetz-transfers/projection.md)保留原状。

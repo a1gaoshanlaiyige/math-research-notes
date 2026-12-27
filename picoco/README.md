@@ -2,7 +2,7 @@
 
 **A sharp curve bound for finite Cayley–Bacharach schemes** · a1gaoshanlaiyige · 27 December 2026 (UTC)
 
-[英文阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/) · [五页 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/picoco.pdf) · [TeX](picoco.tex) · [BibTeX](picoco.bib) · [下载复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/picoco-checks.zip)
+[Hexagon · 2612.09621v1](https://hexagonmath.org/abs/2612.09621v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09621v1) · [英文阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/) · [五页 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/picoco.pdf) · [TeX](picoco.tex) · [BibTeX](picoco.bib) · [下载复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/picoco-checks.zip)
 
 ## 从 12、13、14 看边界
 

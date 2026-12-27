@@ -12,7 +12,15 @@
 
 十维底空间上的主环面丛在稿件所列条件下，陈类的独立秩一般推进至 51，奇次 Betti 数之和为 2 时至 78。另有均匀辛配对模型的极小着色规则、特定四次 K3 构造中的最低覆盖次数以及几何 Picard 数判据。见[按问题导读](supplement/README.md)和[固定版本目录](supplement/READING.tsv)。
 
+## [Zheng 四次 K3 铅笔的四素数判据](k3/README.md)
+
+**代入一个分数，查四张余数表。** 例如 3 和 4/7 可以判定几何 Picard 数为 1。182 在两处都得到同一平方类，仍无法判定。[在线试算](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test) · [七页英文修订稿](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/) · [28 行多项式表](k3/reductions.tsv) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/k3/k3-checks.zip)
+
+四素数判据覆盖模 5,005 的 2,261 个整数类。按高度排序时，有理数的通过密度为 221/576。全部 280 个迹已用原公式重算，其中 154 个另经[有限域直接数点](k3/Direct.cpp)核对。
+
 ## [有限 Cayley–Bacharach 概形的曲线次数界](picoco/README.md)
+
+[Hexagon · 2612.09621v1](https://hexagonmath.org/abs/2612.09621v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09621v1)
 
 **12 个点达到下界，13 个点仍须共面，14 个点可以不共面。** 这里用四次式检验 Cayley–Bacharach 条件，且没有次数至多二的曲线包含整个点集。[五页英文修订稿](https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/)处理一般次数和有限概形，并刻画等号。[Lean](picoco/Rectangle.lean)验证证明中的数值不等式，[精确算例](picoco/Check.py)检查删点前后的秩。中文原稿已归档，英文修订稿另行引用。
 
