@@ -32,6 +32,19 @@ $$
 
 **其他检验。** [等权 Segre 稿](segre-line.md) 用 $X\times\mathbf P^1$ 上的一个逆像分量检验 $B(X)$，当 $\dim X\le4$ 时可直接在 $X^2$ 上使用等权对角检验。[截面检验稿](section-tests.md) 给出单个混合交数有界的变形判据、任意曲面覆盖的一形式迹判据及依赖模二重建预印本的双有理不变量。这些判据都保留存在性条件。
 
+## 有限概形、二次界和四素数证书
+
+下列是待复核的研究稿。各篇把引用的外部输入和本文推导分开，尚未完成优先权调查。
+
+| 研究问题 | 新稿的结论与范围 |
+|---|---|
+| [Picoco 的有限概形版本](picoco-schemes.md) | 对所有余长一子概形要求 Cayley–Bacharach 条件。给出任意特征的临界完全交分类。在 $a+b=l+3,\ 3\le a\le b$ 且无低于 $a$ 次的纯曲线时，长度至多 $ab+a-2$ 仍强制共面。 |
+| [曲面次数与二次界](gysin-surfaces.md) | 对不能在全纯二形式上整系数地经 Gysin 分解的对应，当源与承载截面的三维簇相同时给出 $\liminf d/m^2\ge (33+12\sqrt6)/100$。证明也处理不同源。 |
+| [标点模型](zheng-transfer.md)与[显式起点](gysin-effective.md) | 给出 Chow 对应等式。$N=2$、Picard 数一等假设下，$m\ge110$ 且 $d\le m^2$ 可统一分解。表中参数同一时作用是标准迹的整数倍，不同且超越 Hodge 同态为零时在全部全纯二形式上消失。 |
+| [四个小素数](zheng-residues.md) | 查模 $5,7,11,13$ 的判别式平方类，覆盖 $2261/5005$ 的整数余数，给出 Picard 数一和 $\mathrm{SO}_{21}$ Hodge 群。 |
+| [局部惯性](zheng-inertia.md) | 显式选出同密度的两两不同源正整数集。有理数版本另用 Zheng 的无穷远单值谱。 |
+| [混合乘积极值](zheng-products.md) | 在该整数证书内，求出全正交群直积可用的最多参数数目。上界 $5005$ 时为 $503$，一般首项为 $(31723/43200)N/\log N$。给出行列式关系何时在混合乘积中出现。 |
+
 ## 从构造到标准猜想
 
 **有限覆盖。** [有限群篇 §6](families.md) 在椭圆曲线四重积的光滑除子上取阶 24 的群商，再解消。例中 $q(X)=0$、$h^{2,0}(X)=1$，没有到正几何亏格曲面的占优有理映射。覆盖上到同一张曲面的两个映射分别取 $(x_1,x_2-x_3)$ 和 $(x_1,x_2+x_3)$，迹从零变成 $8\omega$。借中间商对任意光滑充足截面得到整对应，迹系数恰为第一投影次数的一半。
@@ -92,5 +105,9 @@ python3 segre_checks.py
 - [segre_checks.py](segre_checks.py) 在原基上解算子方程，复核 2,080 个正系数。
 
 四次 K3 的计数另用支持 128 位整数的 C++17 编译器。完整命令与精度说明见 [参数证书 §5](quartic-certificate.md)。[quartic_count.cpp](quartic_count.cpp) 输出两素数至十次扩域的迹，[quartic_verify.py](quartic_verify.py) 独立枚举小域、检验分圆因子、判别式和平行构造的两列参数。
+
+四素数与几何界脚本另需 SymPy。在本目录运行 `python3 check_gysin.py` 与 `python3 check_zheng.py`。前者还检查平面单项式概形，后者使用[已保存的 280 行迹表](zheng_traces.txt)。加 `--recount` 可用支持 OpenMP 的 g++ 从头运行[计数器](zheng_count.cpp)，说明见[四素数篇 §5](zheng-residues.md)。
+
+要直接尝试参数，用 [quartic_parameters.py](quartic_parameters.py)。例如 `python3 quartic_parameters.py 2 3 6 7 17 7/2` 输出通过的约化和两个惯性集合的成员资格，未通过表示本表无法判定。执行 `python3 quartic_parameters.py --bound 5005 --list` 会列出实现正交群直积极值的 $503$ 个参数。
 
 复算只核对指定的恒等式、有限枚举与算法样本。几何上的存在性、消没、下降和单值论证仍需逐项审阅。
