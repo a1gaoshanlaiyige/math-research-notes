@@ -10,7 +10,7 @@
 
 [三个英文 PDF 和离线复算页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/third-look-2026-12-16)分别讨论 BCK 的超线性下界、三层零一线和的普适性和 105 阶圆分多面体。第三篇枚举一个极顶点的 **1,824 个邻居**。计入坐标置换后，仅这些邻居和中心就给出至少 **3,871,929,600 个非整数极顶点**。本辑另有[一次赋值检查整张乘法表的 Lean 证明](third-look/ArithmeticCertificate.lean#L773)和[曲面上本质三角形的分类复算](third-look/VERIFY.md)。
 
-**Hexagon 预印本**　[BCK 与 BoolBCK · 2612.02819v1](https://hexagonmath.org/abs/2612.02819v1)
+**Hexagon 预印本**　[BCK 与 BoolBCK · 2612.02819v1](https://hexagonmath.org/abs/2612.02819v1) · [运输多面体 · 2612.09506v1](https://hexagonmath.org/abs/2612.09506v1) · [105 阶圆分多面体 · 2612.09509v1](https://hexagonmath.org/abs/2612.09509v1)
 
 第三辑发布后补入了 [BCK 的 Lean 证明](third-look/RealBounds.md)。它从原仓的整数界推出自然对数下的两个首项常数 $1/3$ 和 $1/9$，也验证了严格下降链和补谓词的权重支撑结论。
 
