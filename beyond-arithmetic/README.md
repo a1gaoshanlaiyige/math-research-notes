@@ -1,3 +1,53 @@
+# 数论之外 · 第九轮研究笔记
+
+2026-12-28　|　[十维主丛的矩阵铅笔](toral-rank/PENCIL78.md)　·　[中间乘法判据](toral-rank/CENTER.md)　·　[翻色的临界尺度](ramsey/NOISE.md)　·　[临界区间的最优构造](ramsey/RIGIDITY.md)　·　[复算入口](verify_round9.py)
+
+## 十维主环面丛
+
+令 $T^r\to X\to B$ 为主丛，底空间 $B$ 连通、有限 CW，满足十维有理 Poincaré 对偶和 $H^1(B;\mathbb Q)=0$。写 $b$ 为总有理 Betti 数，$n=b_2(B)$，$h=2b_3(B)+b_5(B)$，$a$ 为陈类的独立秩。
+
+| 条件 | 第八轮累计范围 | 第九轮累计范围 | 本轮证明 |
+|---|---|---|---|
+| $h=2$ | $a\le74$ | $a\le78$ | [两个乘法元的矩阵铅笔](toral-rank/PENCIL78.md)，$73\le a\le78$ 得严格不等式 |
+| 任意 $h$，只限制独立秩 | $a\le50$ | $a\le50$ | 沿用[第八轮有限秩结果](toral-rank/FINITE49.md) |
+| 任意 $h$，另有中间乘法条件 | — | 所有独立秩 | [第四列平移与消元](toral-rank/CENTER.md)，$a\ge49$ 时用下述判据 |
+
+表中累计范围均指 $b(X)\ge2^r$。第一行对 73、74 给出了另一种证法，另存证书。原先逐个乘以六次类时，先把第一个像整体投掉，可能损失了第二个像中的信息。现在同时看两个乘法元。若两像有交，交中的元素须满足一批双收缩方程。将算子化为 Jordan 块，便能用外幂中不能同时出现的指标对来估计解空间的维数。
+
+**一个只看杯积的检验。** 对陈类空间中的 $w$，写 $M(w):H^4(B)\to H^6(B)$ 为乘以 $w$，下文用有理系数。若 $a\ge49$ 且有 $e$ 使 $M(e)$ 可逆，令 $A_w=M(e)^{-1}M(w)$。则
+$$
+ \dim\sum_{u,w}\operatorname{im}[A_u,A_w]\le\frac{14n}{5\sqrt a}
+ \quad\Longrightarrow\quad b(X)>2^r .
+$$
+特别地，所有 $A_w$ 可交换，或 $eH^2(B)$ 在 $H^4(B)$ 中的余维不超过同一上界，均已足够。无可逆元的版本使用外幂上收缩矩阵的秩，见 [CENTER](toral-rank/CENTER.md)。另一篇[对比奇偶分裂模型](toral-rank/PARITY.md)从有限链模型入手，对比较过程允许非零的核与余核。两篇均未假定 $h$ 的大小，也均未证明任意主丛都通过其检验。
+
+## 辛配对着色在固定错配率下的最小损失
+
+沿用[第七轮分类](ramsey/CLASSIFICATION.md)。在 $\mathbb F_2^{2d}$ 上均匀独立取 $k$ 个标签，允许各点依标签独立抽一位，边色为辛配对加两端的位。令 $s=2^d$，$e$ 为与最近椭圆规则（可整体反转）的单点错配率。$p_*$ 为不限制错配率时最小的单色团概率。以下只讨论这个模型。
+
+* [稳定性尺度](ramsey/STABILITY.md)给出固定 $e$ 下最小相对增量 $(p_M-p_*)/p_*$ 的量级 $\min(1,2^k/s)\min(1,ke)$，适用于 $k\ge5$ 以及 $k=4,d\ge4$。
+* [独立噪声](ramsey/NOISE.md)证明，沿 $k,d\to\infty$ 的序列，独立翻转对所有 $0<e\le1/2$ 一致渐近最优，当且仅当 $k=o(s)$。在 $k=s,\ e=1/s$ 时，仅在一个最大全奇异子空间的正交补内公平翻转，可使增量比独立翻转低约 $13.46\%$。
+* [三角形的符号积](ramsey/TRIANGLE.md)控制两个二阶矩并刻画等号。[近等号刚性](ramsey/RIGIDITY.md)进一步证明，固定 $0<\lambda\le1/14$，令 $e=\lambda/k$，$k\ge\lambda s$，$d\to\infty$。只在上述正交补内以概率 $\lambda s/(2k)$ 翻转达到精确的渐近最优值。对同样达到此极限的任何规则，条件于发生错配，标签分布在总变差意义下趋近某个这类陪集上的均匀分布。
+
+把单色团概率的最小增量除以一个固定非常量错误模式所引起的红团增量，记为 $M_{k,d}(e)/D_R$。分子分母均按 [NOISE](ramsey/NOISE.md) 乘以相同的 $2^{\binom k2}$。小参数定理给出的极限在 $\lambda\downarrow0$ 时展开为 $\lambda-3\lambda^2/4+\lambda^3/2+O(\lambda^4)$。在 $k=s,\ e=1/s$ 时，[二阶矩](ramsey/CRITICAL.md)、[局部最优性](ramsey/RIGIDITY.md)和[四阶矩](ramsey/HERMITE.md)给出
+$$
+ 0.54558<\liminf\frac{M_{s,d}(1/s)}{D_R}
+ \le \limsup\frac{M_{s,d}(1/s)}{D_R}<0.54703 .
+$$
+此处尚未证明全局极限存在。独立噪声在同一单位下的极限为 $1-\exp(-1)$。
+
+## 本轮复算
+
+在仓库根目录用 Python 3.10 或更高版本运行
+
+~~~sh
+python3 -S beyond-arithmetic/verify_round9.py
+~~~
+
+程序只用标准库。其中 [pencil78_replay.py](toral-rank/pencil78_replay.py) 按原约束重建 100 份整数证书。另有 975 个独立秩的有理数检验、9,516 项谱序列消元测试、65,550 个非空等权支撑的枚举及带权抽查。整数证书中的比值只用于反设下推出矛盾。各稿均为 AI 辅助研究工作稿，未经独立同行评审，复算没有形式化核验所用的几何和代数论证。以下保留前几轮的原始索引及其当时的进展。
+
+---
+
 # 数论之外 · 第八轮研究笔记
 
 2026-12-28　|　[一般独立秩 50](toral-rank/FINITE49.md)　·　[两个奇次类时的独立秩 74](toral-rank/MIDDLE73.md)　·　[五次杯积与三方向估计](toral-rank/BRIDGE.md)　·　[复算入口](verify_round8.py)
