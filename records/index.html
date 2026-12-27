@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Papers and archives · a1gaoshanlaiyige</title><meta name="description" content="7 mathematics preprints on Hexagon, two original research archives on Zenodo, and links to proofs, computational checks and citations."><link rel="canonical" href="https://a1gaoshanlaiyige.github.io/math-research-notes/records/"><link rel="icon" href="../assets/mark.svg"><meta property="og:type" content="website"><meta property="og:title" content="Papers and archives · a1gaoshanlaiyige"><meta property="og:description" content="7 mathematics preprints on Hexagon, two original research archives on Zenodo, and links to proofs, computational checks and citations.">
+<script>try{const l=localStorage.getItem("mrn-language")||navigator.language;if(/^zh/i.test(l))document.documentElement.lang="zh-Hans"}catch{if(/^zh/i.test(navigator.language))document.documentElement.lang="zh-Hans"}</script>
+<style>@font-face{font-family:Screen;src:url(../assets/inter.woff) format("woff");font-display:swap}
+@font-face{font-family:Label;src:url(../assets/dm.woff) format("woff");font-display:swap}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+body{margin:0;background:#fcfcfa;color:#191c25;font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+:root{--blue:#2342a8;--ink:#191c25;--faint:#d6d9e0;--quiet:#565e6d;--sans:Screen,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans CJK SC",Arial,sans-serif;--serif:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;--mono:Label,"SFMono-Regular",Consolas,monospace}
+html[lang=zh-Hans] .en,html[lang=en] .zh,[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+button,summary{cursor:pointer;color:inherit;font:inherit}
+button{background:transparent;border:0;padding:0}
+a:hover,button:hover,summary:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+h1,h2,h3,p,ol,pre,dl,dd{margin:0}
+h1,h2,h3{font:400 1em/1.15 var(--serif);text-wrap:balance}
+.mono,time,.id{font:12px/1.6 var(--mono);font-variant-numeric:tabular-nums}
+.mono{letter-spacing:.06em;text-transform:uppercase}
+.shell{width:min(1100px,88%);margin:0 auto}
+header{border-bottom:1px solid var(--faint)}
+.topbar,.brand,.links,.actions,.section-title,footer,.edition,.citehead{display:flex;align-items:center;gap:20px}
+.topbar{white-space:nowrap;min-height:74px;gap:26px;font-size:14px}
+.brand{margin-right:auto;gap:10px;font-size:17px;font-weight:600;letter-spacing:-.03em}
+.brand i{font-style:normal;font-weight:400;color:#9ca3b0}
+.brand svg{width:34px;height:34px}
+#lang{border-left:1px solid var(--faint);padding:3px 0 3px 24px}
+.cover{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(306px,1fr);align-items:center;gap:8%;padding:49px 0 52px}
+.edition{gap:14px;color:var(--quiet)}
+.edition b{color:var(--blue);font-weight:400}
+.edition i{flex:0 0 36px;height:1px;background:#9fa9bc}
+h1{font-size:clamp(53px,5.6vw,78px);letter-spacing:-.055em;line-height:1.01;margin:21px 0 24px}
+h1 .zh{font-size:.9em;letter-spacing:-.05em;line-height:1.34}
+.cover p{max-width:49ch;color:var(--quiet);font-size:16px;line-height:1.74}
+.cover p .zh{line-height:1.94}
+.actions,.links{color:var(--blue);gap:13px 23px;flex-wrap:wrap;font-size:14px}
+.actions{margin-top:26px;font-weight:500}
+.primary{display:inline-flex;align-items:center;gap:14px;border-radius:6px;background:var(--blue);color:white;padding:12px 17px}
+.primary:hover{background:#172f86;color:white;text-decoration:none}
+.primary small{font:11px var(--mono);color:#e3e9ff}
+nav .mono{color:var(--quiet);display:flex;justify-content:space-between;padding:0 0 10px}
+nav ol{padding:0;list-style:none;border-top:1px solid var(--ink)}
+nav a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:6px;border-bottom:1px solid var(--faint);padding:9px 0;font-size:14px}
+nav em,nav strong{font:12px/1.5 var(--mono);color:var(--blue);font-weight:400}
+nav strong{color:var(--quiet)}
+nav a:hover{background:#f1f3fa;text-decoration:none}
+.section-title{justify-content:space-between;border-top:1px solid var(--ink);border-bottom:1px solid var(--faint);padding:19px 0 18px}
+.section-title .mono{color:var(--blue)}
+.section-title h2{font-size:28px;letter-spacing:-.018em}
+.record{display:grid;grid-template-columns:minmax(172px,23%) minmax(0,1fr);gap:36px;padding:32px 0 35px;border-bottom:1px solid var(--faint);break-inside:avoid}
+.record:last-child{border-bottom:0}
+.record:target{background:linear-gradient(90deg,#f0f3ff 0,transparent 93%);box-shadow:-13px 0 0 #f0f3ff,-15px 0 0 var(--blue)}
+.id{font-size:14px;color:var(--blue);font-weight:500;overflow-wrap:anywhere}
+.number{font-size:12px;margin-bottom:5px;color:var(--quiet)}
+.sub{margin-top:8px}
+time,.sub{display:block;color:var(--quiet);font-size:12px}
+h3{font-size:clamp(25px,2.5vw,34px);letter-spacing:-.024em;line-height:1.19}
+h3 .zh{font-size:.86em;line-height:1.44;letter-spacing:0}
+.english{font:italic 16px/1.5 var(--serif);color:var(--quiet);margin-top:4px}
+.summary{font-size:16px;line-height:1.72;margin:11px 0 14px;max-width:75ch;color:#393f4b}
+.summary .zh{line-height:1.86;font-size:15px}
+.links{gap:9px 21px}
+.links .pdf{font-weight:600}
+.links a{padding:2px 0}
+details{margin:11px 0 0;max-width:100%}
+summary{font-size:13px;color:var(--quiet);width:max-content;max-width:100%}
+.citehead{margin-top:13px;gap:18px;font-size:13px;color:var(--blue);flex-wrap:wrap}
+.citehead output{color:var(--quiet)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.6 var(--mono);background:#f1f3f7;padding:16px;margin-top:10px;user-select:all}
+.archive h3{font:500 20px/1.55 var(--sans);letter-spacing:-.02em}
+.archive .english{font:17px/1.45 var(--serif)}
+.about{border-top:1px solid var(--ink);padding:26px 0 34px}
+.about h2{font-size:25px;margin-bottom:9px}
+.about p{font-size:14px;color:var(--quiet);line-height:1.75;margin-bottom:9px;max-width:95ch}
+.about p a{color:var(--blue)}
+footer{justify-content:space-between;border-top:1px solid var(--faint);padding:21px 0 44px;font-size:13px;flex-wrap:wrap}
+footer .mono{text-transform:none;letter-spacing:0}
+@media(max-width:870px){
+ .cover{gap:38px;grid-template-columns:minmax(0,1fr);padding:36px 0 35px}
+ .cover p{max-width:70ch}
+ .record{gap:23px;grid-template-columns:152px minmax(0,1fr)}
+ .topbar{min-height:67px;gap:18px}
+ .id{font-size:13px}
+ h1 br{display:none}
+}
+@media(max-width:680px){
+ .shell{width:89.5%}
+ .record{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0 27px}
+ .left{display:flex;align-items:baseline;gap:6px 13px;flex-wrap:wrap}
+ .number,.sub{margin:0}
+ .left .number{display:none}
+ .brand{font-size:15px;gap:7px}
+ .brand svg{width:28px;height:28px}
+ .brand i,.marktail{display:none}
+ .topbar{gap:14px;font-size:13px}
+ #lang{padding-left:14px}
+ .cover{gap:30px;padding:30px 0 35px}
+ .cover p,.summary{font-size:15px}
+ .actions{gap:16px;margin-top:22px}
+ .primary{padding:10px 13px;gap:10px}
+ .section-title h2{font-size:24px}
+ .section-title .mono{font-size:11px}
+ h1{font-size:clamp(38px,10.7vw,59px);line-height:1.08;margin:16px 0}
+ h3{line-height:1.24}
+ .links{gap:8px 16px}
+ .english{font-size:15px}
+ .record:target{box-shadow:-9px 0 0 #f0f3ff}
+ .summary .zh{font-size:15px}.links a,summary,.citehead button,.citehead a{min-height:32px;line-height:1.65;padding:6px 0}.links{row-gap:2px}.actions a{padding-block:10px}
+}
+@media(max-width:460px){header .git{display:none}}
+@media(max-width:375px){.primary small{display:none}.brand{font-size:14px;gap:5px}.brand svg{width:23px;height:23px}.topbar{gap:10px}#lang{padding-left:10px}.actions{gap:13px}.edition i{flex-basis:16px}.section-title{gap:10px}.section-title .mono{letter-spacing:0}}
+@media print{
+ header,nav,footer,.actions,details,.links{display:none}.shell{width:100%}.cover{display:block;padding:14px 0}.record{padding:14px 0}h1{font-size:28pt}.record h3{font-size:15pt}.summary,.summary .zh{font-size:10pt}.record:target{background:none;box-shadow:none}body{background:white}
+}
+</style></head>
+<body id="top"><header><div class="shell topbar">
+<a class="brand" href="https://a1gaoshanlaiyige.github.io/math-research-notes/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-18 -18 36 36" fill="none" stroke="#2544ae" stroke-width="2.2"><ellipse cx="0" cy="-3" rx="7.2" ry="13"/><ellipse cx="0" cy="-3" rx="7.2" ry="13" transform="rotate(120)"/><ellipse cx="0" cy="-3" rx="7.2" ry="13" transform="rotate(240)"/></svg><span>a1gaoshanlaiyige</span><i>/</i><span class="marktail">math</span></a>
+<a href="#archives"><span class="en" lang="en">Archives</span><span class="zh" lang="zh-Hans">原稿归档</span></a><a class="git" href="https://github.com/a1gaoshanlaiyige/math-research-notes">GitHub ↗</a>
+<button id="lang" type="button"><span class="en" lang="en">中文</span><span class="zh" lang="zh-Hans">EN</span></button></div></header>
+<main class="shell">
+<div class="cover">
+<div><div class="mono edition"><b><span class="en" lang="en">Mathematics</span><span class="zh" lang="zh-Hans">数学研究</span></b><i></i><span class="en" lang="en">December 2026</span><span class="zh" lang="zh-Hans">2026 年 12 月</span></div>
+<h1><span class="en" lang="en">Papers and <br>archives</span><span class="zh" lang="zh-Hans">论文与研究归档</span></h1>
+<p><span class="en" lang="en">7 English preprints, 42 pages. Choose a paper to read the result and inspect the checks. The two Zenodo records preserve the underlying research notes.</span><span class="zh" lang="zh-Hans">7 篇英文预印本，共 42 页。按问题选读，查看每篇的核验范围和复算材料。两份 Zenodo 记录保存原始研究稿。</span></p>
+<div class="actions"><a href="preprints-2026-12.zip" download class="primary"><span class="en" lang="en">Get all PDFs</span><span class="zh" lang="zh-Hans">打包下载论文</span><small>ZIP ↓</small></a><a href="records.bib" download><span class="en" lang="en">BibTeX ↓</span><span class="zh" lang="zh-Hans">BibTeX ↓</span></a><a href="records.ris" download><span class="en" lang="en">RIS ↓</span><span class="zh" lang="zh-Hans">RIS ↓</span></a></div></div>
+<nav aria-label="Contents"><div class="mono"><span class="en" lang="en">Choose a paper</span><span class="zh" lang="zh-Hans">按主题跳转</span><span class="en" lang="en">Pages</span><span class="zh" lang="zh-Hans">页数</span></div><ol><li><a href="#threshold"><em>01</em><span><span class="en" lang="en">Ingleton · class four</span><span class="zh" lang="zh-Hans">Ingleton 最小幂零类</span></span><strong>7</strong></a></li><li><a href="#ingleton"><em>02</em><span><span class="en" lang="en">One displacement</span><span class="zh" lang="zh-Hans">单坐标位移</span></span><strong>5</strong></a></li><li><a href="#picoco"><em>03</em><span><span class="en" lang="en">Finite schemes</span><span class="zh" lang="zh-Hans">有限概形</span></span><strong>5</strong></a></li><li><a href="#k3"><em>04</em><span><span class="en" lang="en">Quartic K3</span><span class="zh" lang="zh-Hans">四次 K3</span></span><strong>7</strong></a></li><li><a href="#facet105"><em>05</em><span><span class="en" lang="en">Cyclotomic polytopes</span><span class="zh" lang="zh-Hans">圆分多面体</span></span><strong>8</strong></a></li><li><a href="#slim"><em>06</em><span><span class="en" lang="en">Transportation</span><span class="zh" lang="zh-Hans">运输多面体</span></span><strong>6</strong></a></li><li><a href="#bck"><em>07</em><span><span class="en" lang="en">Non-redundancy</span><span class="zh" lang="zh-Hans">约束非冗余</span></span><strong>4</strong></a></li></ol></nav></div>
+<div id="papers"><div class="section-title"><h2><span class="en" lang="en">Preprints</span><span class="zh" lang="zh-Hans">英文预印本</span></h2><span class="mono">Hexagon &nbsp; / &nbsp; v1</span></div>
+<section class="record" id="threshold">
+<div class="left"><div class="mono number">01 &nbsp; / &nbsp; math.GR</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.09558v1">2612.09558v1 ↗</a>
+<time datetime="2026-12-27">2026-12-27</time>
+<div class="sub">MSC 20D15 &nbsp; · &nbsp; <span class="en" lang="en">7 pp.</span><span class="zh" lang="zh-Hans">7 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.09558v1"><span class="en" lang="en">The exact nilpotency-class threshold for the Ingleton inequality</span><span class="zh" lang="zh-Hans">有限幂零群违反 Ingleton 不等式的最低幂零类恰为 4</span></a></h3><p class="zh english" lang="en">The exact nilpotency-class threshold for the Ingleton inequality</p>
+<p class="summary"><span class="en" lang="en">At class at most three, every quadruple of subgroups satisfies the inequality. A group of order 2²¹ and class four gives ratio two. Lean checks both bounds. The minimum group order is a separate question.</span><span class="zh" lang="zh-Hans">幂零类至多为 3 时，任选四个子群都满足不等式。一个 2²¹ 阶、幂零类为 4 的群给出比值 2 的反例。上下界均有 Lean 证明。最小群阶仍是另一个问题。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.09558v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/tree/9c3b60dcd7f270d773a4d486ef0ba3aa71e1c926/threshold"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/9c3b60dcd7f270d773a4d486ef0ba3aa71e1c926/threshold/Threshold.lean#L45"><span class="en" lang="en">Lean theorem</span><span class="zh" lang="zh-Hans">Lean 定理</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.09558v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.09558v1,
+  title={{The exact nilpotency-class threshold for the Ingleton inequality}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.09558v1},
+  howpublished={Hexagon preprint hexagon:2612.09558v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16; Lean Lean 4.26.0},
+  url={https://hexagonmath.org/abs/2612.09558v1}
+}</pre></details></div></section><section class="record" id="ingleton">
+<div class="left"><div class="mono number">02 &nbsp; / &nbsp; math.GR</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.09533v1">2612.09533v1 ↗</a>
+<time datetime="2026-12-27">2026-12-27</time>
+<div class="sub">MSC 20D15 &nbsp; · &nbsp; <span class="en" lang="en">5 pp.</span><span class="zh" lang="zh-Hans">5 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.09533v1"><span class="en" lang="en">Ingleton violations in finite p-groups by a single displacement</span><span class="zh" lang="zh-Hans">有限 p 群中的 Ingleton 反例与单坐标位移</span></a></h3><p class="zh english" lang="en">Ingleton violations in finite p-groups by a single displacement</p>
+<p class="summary"><span class="en" lang="en">Mark one coordinate in a wreath product. Disjoint local cosets multiply the ratio by the orbit size. If they intersect, the ratio stays fixed and cannot exceed one. Lean checks both cases.</span><span class="zh" lang="zh-Hans">在置换圈积中标出一个坐标。两个局部陪集相离时，比值乘以该坐标的轨道大小。相交时，比值保持不变且不超过 1。两种情形均有 Lean 证明。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.09533v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/tree/69e314559dacc6cccc12cd2fe3d9710a0d351402/ingleton"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/69e314559dacc6cccc12cd2fe3d9710a0d351402/ingleton/proof/Amplification.lean#L770"><span class="en" lang="en">Lean criterion</span><span class="zh" lang="zh-Hans">Lean 判据</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.09533v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.09533v1,
+  title={{Ingleton violations in finite p-groups by a single displacement}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.09533v1},
+  howpublished={Hexagon preprint hexagon:2612.09533v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16; Lean Lean 4.26.0},
+  url={https://hexagonmath.org/abs/2612.09533v1}
+}</pre></details></div></section><section class="record" id="picoco">
+<div class="left"><div class="mono number">03 &nbsp; / &nbsp; math.AG</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.09621v1">2612.09621v1 ↗</a>
+<time datetime="2026-12-27">2026-12-27</time>
+<div class="sub">MSC 14M10 &nbsp; · &nbsp; <span class="en" lang="en">5 pp.</span><span class="zh" lang="zh-Hans">5 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.09621v1"><span class="en" lang="en">A sharp curve bound for finite Cayley-Bacharach schemes</span><span class="zh" lang="zh-Hans">有限 Cayley–Bacharach 概形的曲线次数界</span></a></h3><p class="zh english" lang="en">A sharp curve bound for finite Cayley-Bacharach schemes</p>
+<p class="summary"><span class="en" lang="en">For the quartic condition on distinct points, suppose no curve of degree at most two contains the set. Twelve points attain the bound. Thirteen still force a plane. Fourteen can span space. The paper treats finite schemes. Lean checks the numerical argument.</span><span class="zh" lang="zh-Hans">以四次式检验互异点的 Cayley–Bacharach 条件，且点集不在任何次数至多二的曲线上。12 点达到下界，13 点仍然共面，14 点可以张成三维空间。正文讨论有限概形。Lean 核查数值部分。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.09621v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/picoco/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/tree/a8fd04a5191a2812b183d577ebbeb66aee47f1d0/picoco"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#lf-geom-picoco-schemes"><span class="en" lang="en">Chinese original</span><span class="zh" lang="zh-Hans">中文原稿</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.09621v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.09621v1,
+  title={{A sharp curve bound for finite Cayley-Bacharach schemes}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.09621v1},
+  howpublished={Hexagon preprint hexagon:2612.09621v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Lean Lean 4.26.0; Python Software Foundation Python 3.12.16},
+  url={https://hexagonmath.org/abs/2612.09621v1}
+}</pre></details></div></section><section class="record" id="k3">
+<div class="left"><div class="mono number">04 &nbsp; / &nbsp; math.AG</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.09642v1">2612.09642v1 ↗</a>
+<time datetime="2026-12-27">2026-12-27</time>
+<div class="sub">MSC 14J28 &nbsp; · &nbsp; <span class="en" lang="en">7 pp.</span><span class="zh" lang="zh-Hans">7 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.09642v1"><span class="en" lang="en">Four small primes for Picard number one in Zheng's quartic K3 pencil</span><span class="zh" lang="zh-Hans">Zheng 四次 K3 铅笔的四素数判据</span></a></h3><p class="zh english" lang="en">Four small primes for Picard number one in Zheng's quartic K3 pencil</p>
+<p class="summary"><span class="en" lang="en">The test certifies geometric Picard number one in 2,261 of 5,005 integer classes. Two distinct discriminant square classes are needed. All 280 traces were recomputed, with 154 checked by direct enumeration.</span><span class="zh" lang="zh-Hans">在 5,005 个整数剩余类中，判据能确定 2,261 类的几何 Picard 数为 1。必须得到两个不同的判别式平方类。已重算全部 280 个迹，其中 154 个另经直接数点核对。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.09642v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/k3/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/tree/80f4d3915e788cd52f9561cf41ec29a0f692a5a5/k3"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html#test"><span class="en" lang="en">Try a fraction</span><span class="zh" lang="zh-Hans">输入分数</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.09642v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.09642v1,
+  title={{Four small primes for Picard number one in Zheng's quartic K3 pencil}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.09642v1},
+  howpublished={Hexagon preprint hexagon:2612.09642v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16; Apple Apple Clang 21.0.0},
+  url={https://hexagonmath.org/abs/2612.09642v1}
+}</pre></details></div></section><section class="record" id="facet105">
+<div class="left"><div class="mono number">05 &nbsp; / &nbsp; math.CO</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.09509v1">2612.09509v1 ↗</a>
+<time datetime="2026-12-27">2026-12-27</time>
+<div class="sub">MSC 52B20 &nbsp; · &nbsp; <span class="en" lang="en">8 pp.</span><span class="zh" lang="zh-Hans">8 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.09509v1"><span class="en" lang="en">A vertex and its neighbours in the polar of the 105th cyclotomic polytope</span><span class="zh" lang="zh-Hans">105 阶圆分多面体的极多面体中一个顶点及其邻点</span></a></h3><p class="zh english" lang="en">A vertex and its neighbours in the polar of the 105th cyclotomic polytope</p>
+<p class="summary"><span class="en" lang="en">A facet of lattice height two has normalized volume 2,221. An exact computation finds 1,824 edges at the dual vertex. The data table includes the centre and all its neighbours.</span><span class="zh" lang="zh-Hans">一个余维一面格高为 2，归一化体积为 2,221。精确计算找到其对偶顶点处的 1,824 条边。交互表含中心顶点及其全部邻点。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.09509v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/facet105/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/6c1170921cbc11d82460a100f3f29b4b394cb732/third-look/VERIFY.md"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/polar105.html"><span class="en" lang="en">Explore 1,825 rows</span><span class="zh" lang="zh-Hans">查 1,825 行数据</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.09509v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.09509v1,
+  title={{A vertex and its neighbours in the polar of the 105th cyclotomic polytope}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.09509v1},
+  howpublished={Hexagon preprint hexagon:2612.09509v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16; Lean Lean 4.26.0},
+  url={https://hexagonmath.org/abs/2612.09509v1}
+}</pre></details></div></section><section class="record" id="slim">
+<div class="left"><div class="mono number">06 &nbsp; / &nbsp; math.CO</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.09506v1">2612.09506v1 ↗</a>
+<time datetime="2026-12-27">2026-12-27</time>
+<div class="sub">MSC 52B12 &nbsp; · &nbsp; <span class="en" lang="en">6 pp.</span><span class="zh" lang="zh-Hans">6 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.09506v1"><span class="en" lang="en">Universality of slim transportation polytopes with zero-one line sums</span><span class="zh" lang="zh-Hans">零一线和的三层运输多面体具有普适性</span></a></h3><p class="zh english" lang="en">Universality of slim transportation polytopes with zero-one line sums</p>
+<p class="summary"><span class="en" lang="en">Every nonempty rational polytope is rationally affinely isomorphic to an entire three-layer transportation polytope with line sums zero or one. The example uses denominator seven.</span><span class="zh" lang="zh-Hans">每个非空有理多面体都与某个三层、线和仅取 0 或 1 的运输多面体整体有理仿射同构。文中给出分母为 7 的算例。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.09506v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/slim/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/6c1170921cbc11d82460a100f3f29b4b394cb732/third-look/VERIFY.md"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.09506v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.09506v1,
+  title={{Universality of slim transportation polytopes with zero-one line sums}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.09506v1},
+  howpublished={Hexagon preprint hexagon:2612.09506v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16},
+  url={https://hexagonmath.org/abs/2612.09506v1}
+}</pre></details></div></section><section class="record" id="bck">
+<div class="left"><div class="mono number">07 &nbsp; / &nbsp; cs.DM</div>
+<a class="id" href="https://hexagonmath.org/abs/2612.02819v1">2612.02819v1 ↗</a>
+<time datetime="2026-12-16">2026-12-16</time>
+<div class="sub">MSC 68R05 &nbsp; · &nbsp; <span class="en" lang="en">4 pp.</span><span class="zh" lang="zh-Hans">4 页</span></div></div><div><h3><a href="https://hexagonmath.org/abs/2612.02819v1"><span class="en" lang="en">Superlinear lower bounds for BCK and BoolBCK non-redundancy</span><span class="zh" lang="zh-Hans">BCK 与 BoolBCK 非冗余约束数的超线性下界</span></a></h3><p class="zh english" lang="en">Superlinear lower bounds for BCK and BoolBCK non-redundancy</p>
+<p class="summary"><span class="en" lang="en">Every constraint can be violated on its own, yet the number of constraints grows faster than linearly. The separate Lean proof uses the earlier prime construction to obtain both asymptotic lower bounds.</span><span class="zh" lang="zh-Hans">每条约束都能被单独违反，约束总数却可以超线性增长。独立的 Lean 证明沿用较早的素数构造，核验两个渐近下界。</span></p><div class="links"><a href="https://hexagonmath.org/pdf/2612.02819v1" class="pdf"><span class="en" lang="en">PDF ↗</span><span class="zh" lang="zh-Hans">PDF ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/bck/"><span class="en" lang="en">Reading edition</span><span class="zh" lang="zh-Hans">双语导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/6c1170921cbc11d82460a100f3f29b4b394cb732/third-look/VERIFY.md"><span class="en" lang="en">Proofs &amp; checks ↗</span><span class="zh" lang="zh-Hans">证明与复算 ↗</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/92b901ac954a8ddaae78a10a2baea3fa4357868f/third-look/RealBounds.md"><span class="en" lang="en">Lean proof</span><span class="zh" lang="zh-Hans">Lean 补证</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><a href="https://hexagonmath.org/api/bibtex/2612.02819v1"><span class="en" lang="en">Platform BibTeX ↗</span><span class="zh" lang="zh-Hans">平台 BibTeX ↗</span></a><output aria-live="polite"></output></div>
+<pre>@misc{hexagon:2612.02819v1,
+  title={{Superlinear lower bounds for BCK and BoolBCK non-redundancy}},
+  author={{a1gaoshanlaiyige}},
+  key={hexagon:2612.02819v1},
+  howpublished={Hexagon preprint hexagon:2612.02819v1},
+  year={2026},
+  note={Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Lean Lean 4.26.0; Python Software Foundation Python 3.12.16},
+  url={https://hexagonmath.org/abs/2612.02819v1}
+}</pre></details></div></section></div>
+<div id="archives"><div class="section-title"><h2><span class="en" lang="en">Research archives</span><span class="zh" lang="zh-Hans">原始研究归档</span></h2><span class="mono">Zenodo &nbsp; / &nbsp; DOI</span></div>
+<section class="record archive" id="archive">
+<div class="left"><div class="mono number">Zenodo &nbsp; / &nbsp; 1.0.0</div><a class="id" href="https://doi.org/10.5281/zenodo.25258015">10.5281/zenodo.25258015 ↗</a><time datetime="2026-12-15">2026-12-15</time></div>
+<div><h3><a href="https://doi.org/10.5281/zenodo.25258015"><span class="en" lang="en">Original archive</span><span class="zh" lang="zh-Hans">原稿归档</span></a></h3>
+<p class="english" lang="en">Mathematical Research Notes: Manuscripts, Lean Proofs and Computational Checks (December 2026)</p>
+<p class="summary"><span class="en" lang="en">The main snapshot has 818 catalog entries across 15 subjects. The BCK companion repository has a separate snapshot. The bilingual site introduces twelve manuscripts.</span><span class="zh" lang="zh-Hans">主仓快照分 15 个方向，含 818 条目录记录。BCK 配套仓另有快照。中英导览选读其中 12 篇。</span></p>
+<div class="links"><a href="https://doi.org/10.5281/zenodo.25258015"><span class="en" lang="en">Zenodo ↗</span><span class="zh" lang="zh-Hans">Zenodo ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/"><span class="en" lang="en">Reader</span><span class="zh" lang="zh-Hans">中英导读</span></a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15"><span class="en" lang="en">Archive downloads</span><span class="zh" lang="zh-Hans">快照下载</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><output aria-live="polite"></output></div>
+<pre>@misc{a1gaoshanlaiyige2026researchnotes,
+  author = {{a1gaoshanlaiyige}},
+  title = {{Mathematical Research Notes: Manuscripts, Lean Proofs and Computational Checks (December 2026)}},
+  year = {2026},
+  month = dec,
+  publisher = {Zenodo},
+  version = {1.0.0},
+  doi = {10.5281/zenodo.25258015},
+  url = {https://doi.org/10.5281/zenodo.25258015}
+}</pre></details></div></section><section class="record archive" id="supplement">
+<div class="left"><div class="mono number">Zenodo &nbsp; / &nbsp; 1.0.0</div><a class="id" href="https://doi.org/10.5281/zenodo.25696114">10.5281/zenodo.25696114 ↗</a><time datetime="2026-12-27">2026-12-27</time></div>
+<div><h3><a href="https://doi.org/10.5281/zenodo.25696114"><span class="en" lang="en">December supplement</span><span class="zh" lang="zh-Hans">十二月增补</span></a></h3>
+<p class="english" lang="en">Mathematical Research Notes: Torus Bundles, Symplectic Colorings and Algebraic Geometry (December 2026 Supplement)</p>
+<p class="summary"><span class="en" lang="en">Five research directories preserve 758 source files. Compared with the first snapshot, 84 texts are new or revised, including four indexes. This DOI supplements the original archive.</span><span class="zh" lang="zh-Hans">保留五个研究目录的 758 份来源文件。相对原快照，按内容计有 84 份新增或修订文字，含 4 份轮次索引。此 DOI 为独立增补。</span></p>
+<div class="links"><a href="https://doi.org/10.5281/zenodo.25696114"><span class="en" lang="en">Zenodo ↗</span><span class="zh" lang="zh-Hans">Zenodo ↗</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/"><span class="en" lang="en">Reader</span><span class="zh" lang="zh-Hans">中英导读</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html"><span class="en" lang="en">Search 84 texts</span><span class="zh" lang="zh-Hans">检索 84 份原稿</span></a></div><details><summary><span class="en" lang="en">Cite with BibTeX</span><span class="zh" lang="zh-Hans">引用这条记录 · BibTeX</span></summary>
+<div class="citehead"><button data-copy hidden type="button"><span class="en" lang="en">Copy entry</span><span class="zh" lang="zh-Hans">复制本条</span></button><output aria-live="polite"></output></div>
+<pre>@misc{a1gaoshanlaiyige2026supplement,
+  author = {{a1gaoshanlaiyige}},
+  title = {{Mathematical Research Notes: Torus Bundles, Symplectic Colorings and Algebraic Geometry (December 2026 Supplement)}},
+  year = {2026},
+  month = dec,
+  publisher = {Zenodo},
+  version = {1.0.0},
+  doi = {10.5281/zenodo.25696114},
+  url = {https://doi.org/10.5281/zenodo.25696114}
+}</pre></details></div></section></div>
+<section class="about"><h2><span class="en" lang="en">Versions and credit</span><span class="zh" lang="zh-Hans">版本与署名</span></h2>
+<p><span class="en" lang="en">Cite the numbered Hexagon version for the English text. Cite the relevant Zenodo DOI for archived manuscripts and computations. The dates above are UTC publication dates for preprints and issued dates for DOI records. The BibTeX and RIS files include all 9 records.</span><span class="zh" lang="zh-Hans">引用英文稿时请选择带版本号的 Hexagon 记录。引用原始手稿和计算材料时请选择对应的 Zenodo DOI。预印本日期采用 UTC，归档日期按 DOI 登记。BibTeX 和 RIS 各含 9 条记录。</span></p>
+<p><span class="en" lang="en">The contributor participated in researching and checking the originals. The English texts are primarily AI-generated, with partial human review and understanding. See each record for its tool disclosures. Repository screening is separate from peer review. No external peer review or priority is claimed.</span><span class="zh" lang="zh-Hans">署名者参与了原稿研究与核验。英文稿主要由 AI 撰写，部分内容经过人工核查和理解，所用工具见各平台记录。预印本平台审核与同行评议分开。未经外部同行评议，不主张优先权。</span></p>
+<p>© 2026 a1gaoshanlaiyige · <span class="en" lang="en">Manuscript text</span><span class="zh" lang="zh-Hans">文稿</span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · <span class="en" lang="en">Code and third-party materials retain their existing terms. The ZIP includes the unmodified Hexagon PDFs and citations.</span><span class="zh" lang="zh-Hans">代码与第三方材料保留原条款。ZIP 收录未经修改的 Hexagon 版 PDF 和引用文件。</span></p>
+<div class="links"><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/cliques.html"><span class="en" lang="en">Monochromatic clique calculator →</span><span class="zh" lang="zh-Hans">辛配对着色试算 →</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/third-look/density/"><span class="en" lang="en">Radix density · GitHub only →</span><span class="zh" lang="zh-Hans">进制密度补篇 · 仅 GitHub →</span></a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/"><span class="en" lang="en">Twelve original manuscripts →</span><span class="zh" lang="zh-Hans">第一辑 12 篇原稿 →</span></a><a href="SHA256SUMS.txt"><span class="en" lang="en">SHA-256</span><span class="zh" lang="zh-Hans">SHA-256</span></a></div></section>
+</main>
+<footer class="shell"><a class="mono" href="https://github.com/a1gaoshanlaiyige/math-research-notes">a1gaoshanlaiyige / math</a><a href="#top"><span class="en" lang="en">Back to top ↑</span><span class="zh" lang="zh-Hans">回到顶部 ↑</span></a></footer>
+<script>(() => {
+ const root=document.documentElement, toggle=document.getElementById("lang");
+ const zh=()=>root.lang==="zh-Hans";
+ const label=()=>toggle.setAttribute("aria-label",zh()?"Switch to English":"切换为中文");
+ const reset=()=>document.querySelectorAll("output").forEach(o=>o.textContent="");
+ toggle.onclick=()=>{
+   root.lang=zh()?"en":"zh-Hans";
+   try{localStorage.setItem("mrn-language",root.lang)}catch{}
+   reset();label();
+ };
+ label();
+ for (const button of document.querySelectorAll("[data-copy]")){
+   button.hidden=false;
+   button.addEventListener("click",async()=>{
+     const wrap=button.closest("details"), out=wrap.querySelector("output"), value=wrap.querySelector("pre");
+     reset();
+     try{
+       await navigator.clipboard.writeText(value.textContent);
+       out.textContent=zh()?"已复制":"Copied";
+     }catch{
+       const range=document.createRange(), sel=window.getSelection();
+       range.selectNodeContents(value);sel.removeAllRanges();sel.addRange(range);
+       out.textContent=zh()?"已选中，请手动复制":"Selected for manual copy";
+     }
+   });
+ }
+})();
+</script></body></html>
