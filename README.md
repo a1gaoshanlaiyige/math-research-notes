@@ -12,6 +12,8 @@
 
 ## [Ingleton 不等式 · 单坐标位移](ingleton/README.md)
 
+[Hexagon · 2612.09533v1](https://hexagonmath.org/abs/2612.09533v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09533v1)
+
 [五页英文稿](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/)从原稿 001 的奇数阶反例出发，给出一般群作用下的精确公式。两个陪集相离时，放大倍数等于标记的轨道大小。相交时，原比值不变且不超过 1。[Lean 证明](ingleton/proof/Amplification.lean#L770)给出反例的充要条件。[离线包](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton-checks.zip)含五份证明源码和两套检查。
 
 ## [第三辑 · 三篇预印本和两份复算补篇](third-look/README.md)

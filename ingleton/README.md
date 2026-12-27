@@ -2,7 +2,7 @@
 
 *Ingleton violations in finite p-groups by a single displacement* · a1gaoshanlaiyige · 27 December 2026 (UTC)
 
-[阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/) · [5 页英文 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton.pdf) · [TeX](ingleton.tex) · [BibTeX](ingleton.bib) · [独立复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton-checks.zip) · [原稿 001](https://a1gaoshanlaiyige.github.io/math-research-notes/001/)
+[Hexagon · 2612.09533v1](https://hexagonmath.org/abs/2612.09533v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09533v1) · [阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/) · [5 页英文 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton.pdf) · [TeX](ingleton.tex) · [BibTeX](ingleton.bib) · [独立复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton-checks.zip) · [原稿 001](https://a1gaoshanlaiyige.github.io/math-research-notes/001/)
 
 在 27 个位置上放置三阶上单位三角矩阵，元素取遍模三剩余类。让循环群轮换这些位置。四个子群中的两个只需在同一位置做共轭，就能使两边的乘积分别成为 $3^{61}$ 和 $3^{60}$。这个群的阶是 $3^{84}$，幂零类是 54。每个素数都可以这样构造反例。
 
