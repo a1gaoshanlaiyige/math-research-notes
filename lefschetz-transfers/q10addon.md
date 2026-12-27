@@ -15,7 +15,7 @@ h_j=h_P(j),\qquad a_j=h_j-h_{j-1},\qquad
 h_{-1}=0,\qquad r=a_1=\dim\Pi,\qquad\Pi=\langle P\rangle
 $$
 
-为 $H$ 嵌入的记号。定理 H 第 2–4 节在这里仍然适用。特别是
+为 $H$ 嵌入的记号。定理 H 第 2–4 节在这里仍然适用。具体地，(H3) 的 $et\le13$ 只用到 $d\le14m$ 和 $m>0$。排除直线分组只需 $m+2>3$，而 (H4) 至 (H8b) 中的维数与消没计算不再使用 $m$ 的下界。特别是
 
 $$
 \dim(X\cap\Pi)\le1,\qquad
