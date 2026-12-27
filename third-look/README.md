@@ -8,7 +8,7 @@
 
 | 问题 | 研究稿 | 直接检查 |
 | --- | --- | --- |
-| 每条约束都能单独违反，约束总数可以超线性吗？ | [BCK，4 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/bck.pdf) · [TeX](bck.tex) | [构造整份赋值](verify_bck.py) · [Lean 渐近界](RealBounds.md) |
+| 每条约束都能单独违反，约束总数可以超线性吗？ | [BCK，4 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/bck.pdf) · [TeX](bck.tex) · [Hexagon 2612.02819v1](https://hexagonmath.org/abs/2612.02819v1) | [构造整份赋值](verify_bck.py) · [Lean 渐近界](RealBounds.md) |
 | 三层零一线和能表示任意有理多面体吗？ | [运输多面体，6 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/slim.pdf) · [TeX](slim.tex) | [从三组边际恢复所有允许格](check_slim.py) |
 | 105 阶圆分多面体的一个极顶点连着多少条边？ | [圆分格，8 页](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/facet105.pdf) · [TeX](facet105.tex) | [离线查表](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/polar105.html) · [CSV](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/third-look-2026-12-16/polar105-star.csv) |
 | 仅用一次赋值关系，能检查多大一张乘法表？ | [变底 Büchi 算术](../logic/one-valuation-and-a-product-table.md) | [Lean 定理 1](ArithmeticCertificate.lean#L773) · [有限检查](check_valuation.py) |
