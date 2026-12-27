@@ -6,6 +6,10 @@
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
+## [Ingleton 反例的最小幂零类](threshold/README.md)
+
+**最低幂零类恰为 4。** 任意有限幂零群只要类至多为 3，任选四个子群都满足 Ingleton 不等式。一个 $2^{21}$ 阶的四类群给出比值 2 的反例。[七页英文稿](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/)第 6 页列出十个因子。[Lean 主定理](threshold/Threshold.lean#L45)覆盖上下界，[同一见证的计数](threshold/Threshold.lean#L28)包含群阶、幂零类、四个子群的阶和两边的乘积。[复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/threshold-checks.zip)附源码、依赖版本和两项负例检查。这里没有断言最小群阶。
+
 ## [Ingleton 不等式 · 单坐标位移](ingleton/README.md)
 
 [五页英文稿](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/)从原稿 001 的奇数阶反例出发，给出一般群作用下的精确公式。两个陪集相离时，放大倍数等于标记的轨道大小。相交时，原比值不变且不超过 1。[Lean 证明](ingleton/proof/Amplification.lean#L770)给出反例的充要条件。[离线包](https://a1gaoshanlaiyige.github.io/math-research-notes/ingleton/ingleton-checks.zip)含五份证明源码和两套检查。
@@ -32,7 +36,7 @@
 
 [构造稿](information-theory/finite-p-groups-violating-the-ingleton-inequality.md)给出一个 $3^{84}$ 阶、幂零类为 54 的群。四个子群的交集计数让两边分别等于 $3^{61}$ 和 $3^{60}$，比值为 3。这个例子同时对应 [Craven 正式刊本第 5 节](https://link.springer.com/article/10.1007/s00013-026-02308-0)关于幂零群和奇数阶群的问题。
 
-[Lean 声明](information-theory/lean/ingleton-family/IngletonClass.lean#L506)把群阶、幂零类、六个交集的奇偶性及不等式的违反写在同一个命题里。另有一篇[最小幂零类为 4 的候选证明](information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md)，其中压缩构造与全体低类群的下界仍靠纸面论证。
+[Lean 声明](information-theory/lean/ingleton-family/IngletonClass.lean#L506)把群阶、幂零类、六个交集的奇偶性及不等式的违反写在同一个命题里。[原稿 002](information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md)的幂零类下界及四类例子已另行[形式化](threshold/README.md)。
 
 ### 2. 13 个变量，为什么有时能保留第 16 行？
 
@@ -76,7 +80,7 @@ python3 combinatorics/bck-erasure-lean/all/verify.py
 
 [Zenodo 1.0.0 · DOI 10.5281/zenodo.25258015](https://doi.org/10.5281/zenodo.25258015) · [整套归档的 BibTeX](guide/zenodo-25258015.bib)
 
-该 DOI 对应 **2026 年 12 月 15 日原稿**，包括第一辑 12 篇阅读稿、[主仓快照](https://github.com/a1gaoshanlaiyige/math-research-notes/tree/e1e0c188dba4bc6b9768f0da22be53b555c63d8d)和 [BCK 选集仓快照](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/tree/fba399f2293135bff9d5c30a7f2acdfb17201c41)。三份压缩包有重叠。引用单篇时请同时注明编号或文件路径。Ingleton 修订稿、第三辑、BCK 渐近界补证和进制密度稿各有后续版本，请按对应稿件引用。
+该 DOI 对应 **2026 年 12 月 15 日原稿**，包括第一辑 12 篇阅读稿、[主仓快照](https://github.com/a1gaoshanlaiyige/math-research-notes/tree/e1e0c188dba4bc6b9768f0da22be53b555c63d8d)和 [BCK 选集仓快照](https://github.com/a1gaoshanlaiyige/bck-nonredundancy/tree/fba399f2293135bff9d5c30a7f2acdfb17201c41)。三份压缩包有重叠。引用单篇时请同时注明编号或文件路径。两篇 Ingleton 修订稿、第三辑、BCK 渐近界补证和进制密度稿各有后续版本，请按对应稿件引用。
 
 The [Zenodo record](https://zenodo.org/records/25258015) preserves the 15 December archive. Please cite later revisions separately. Original manuscript text in the deposit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code, including Lean and embedded code, and third-party materials retain their existing terms.
 

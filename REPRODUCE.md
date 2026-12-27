@@ -2,7 +2,12 @@
 
 [首页](README.md) · [分科目录](CATALOG.md) · [正文代码清单](COMPUTATIONS.md)
 
-本轮复算日期为 2026 年 12 月 15 日。环境为 macOS arm64、Lean 4.26.0、Python 3.12.16、Node.js 24.24.0。扩展计算使用 NumPy 2.3.5、SciPy 1.18.1、SymPy 1.14.0 和 mpmath。Lean 结果以声明的精确类型为准，脚本输出只覆盖相应计算。下面的复算没有逐行重证所有论文，也不构成同行评议。
+原稿快照复算日期为 2026 年 12 月 15 日。环境为 macOS arm64、Lean 4.26.0、Python 3.12.16、Node.js 24.24.0。扩展计算使用 NumPy 2.3.5、SciPy 1.18.1、SymPy 1.14.0 和 mpmath。Lean 结果以声明的精确类型为准，脚本输出只覆盖相应计算。下面的复算没有逐行重证所有论文，也不构成同行评议。
+
+2026 年 12 月 27 日另行复核了两篇 Ingleton 修订稿。
+
+- [单坐标位移](ingleton/README.md)的五份 Lean 源文件给出 25 份公理报告。另有 8,531 组直接共轭检查、25 组矩阵检查及对称群枚举。
+- [最小幂零类](threshold/README.md)在 Lean 4.26.0 及固定版本 Mathlib 上从空目录重编，21 份公理报告均只含标准公理。把门槛 4 改为 3、比值 2 改为 3，分别在相应定理报错。程序独立复核二元、三元压缩构造。
 
 [第三辑的独立复算说明](third-look/VERIFY.md)另记 2026 年 12 月 16 日的检查。包括三个预印本的表格核对、1,824 个相邻极顶点的枚举、三种曲面的逐行对照和一份独立重建的 Lean 证明。
 
@@ -34,7 +39,7 @@ python3 tools/check_ingleton.py
 | [IngletonClass](information-theory/lean/ingleton-family/IngletonClass.md) | 同一循环族的幂零类。特别是[第 506 行的见证](information-theory/lean/ingleton-family/IngletonClass.lean#L506)同时包含群阶、54 类和六个奇数阶交集。 |
 | [IngletonProducts](information-theory/lean/ingleton-products/README.md) | 六种充分的子群乘积条件及阿贝尔子群排除判据。 |
 
-代码自行定义群律和计数。可将定义对照[长稿第 1 节](information-theory/finite-p-groups-violating-the-ingleton-inequality.md)。[最小幂零类为 4 的稿件](information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md)还要用到压缩构造和全体低类群的排除论证。这两部分仍属论文论证。
+代码自行定义群律和计数。可将定义对照[长稿第 1 节](information-theory/finite-p-groups-violating-the-ingleton-inequality.md)。[最小幂零类为 4 的稿件](information-theory/the-exact-nilpotency-class-threshold-for-the-ingleton-inequality.md)还要用到压缩构造和全体低类群的排除论证。两部分在原稿快照中只有纸面证明，后续发布的 [Lean 主定理](threshold/Threshold.lean#L45)已覆盖二者。
 
 ## BCK 八位擦除
 
