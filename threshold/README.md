@@ -2,7 +2,7 @@
 
 *The exact nilpotency-class threshold for the Ingleton inequality* · a1gaoshanlaiyige · 27 December 2026 (UTC)
 
-[阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/) · [7 页英文 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/threshold.pdf) · [TeX](threshold.tex) · [BibTeX](threshold.bib) · [独立复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/threshold-checks.zip) · [原稿 002](https://a1gaoshanlaiyige.github.io/math-research-notes/002/)
+[Hexagon · 2612.09558v1](https://hexagonmath.org/abs/2612.09558v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09558v1) · [阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/) · [7 页英文 PDF](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/threshold.pdf) · [TeX](threshold.tex) · [BibTeX](threshold.bib) · [独立复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/threshold-checks.zip) · [原稿 002](https://a1gaoshanlaiyige.github.io/math-research-notes/002/)
 
 **有限幂零群中，违反 Ingleton 不等式的最低幂零类恰为 4。** 对任何幂零类至多 3 的有限群及其任意四个子群，不等式都成立。没有额外的素数、指数或中心条件。反向用一个 $2^{21}$ 阶的四类群。下面两行是文中式 (1) 的五个因子和乘积。
 

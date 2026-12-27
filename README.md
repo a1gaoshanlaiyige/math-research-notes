@@ -8,6 +8,8 @@
 
 ## [Ingleton 反例的最小幂零类](threshold/README.md)
 
+[Hexagon · 2612.09558v1](https://hexagonmath.org/abs/2612.09558v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09558v1)
+
 **最低幂零类恰为 4。** 任意有限幂零群只要类至多为 3，任选四个子群都满足 Ingleton 不等式。一个 $2^{21}$ 阶的四类群给出比值 2 的反例。[七页英文稿](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/)第 6 页列出十个因子。[Lean 主定理](threshold/Threshold.lean#L45)覆盖上下界，[同一见证的计数](threshold/Threshold.lean#L28)包含群阶、幂零类、四个子群的阶和两边的乘积。[复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/threshold/threshold-checks.zip)附源码、依赖版本和两项负例检查。这里没有断言最小群阶。
 
 ## [Ingleton 不等式 · 单坐标位移](ingleton/README.md)
