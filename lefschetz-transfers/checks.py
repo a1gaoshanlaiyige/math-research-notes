@@ -1,5 +1,5 @@
 """Exact, dependency-free checks for the follow-up research notes. Python 3.10+."""
-from itertools import product
+from itertools import product, combinations, permutations
 from math import comb, gcd
 from collections import defaultdict
 
@@ -174,7 +174,104 @@ def norm():
     print("OK",n,"signed or modular cycles, minimum observed distance",minimum,"of",J*L)
 
 
+def low_degree():
+    """T3,T5,T6,T7, using only necessary conditions on the first six entries."""
+    count = strengthened = 0
+    for s in (11,12):
+        cap = 140 if s==11 else 154
+        for r in range(1,19):
+            for a2 in range(1,min(69,comb(r+1,2))+1):
+                h2 = 1+r+a2
+                for a3 in range(1,min(macaulay(a2,2),cap//2-h2-2)+1):
+                    for a4 in range(1,a3+1):
+                        for a5 in range(1,min(a4,cap//2-h2-a3-a4)+1):
+                            if a4==a5<=17:
+                                continue
+                            h5 = h2+a3+a4+a5
+                            if r==4 and h2+a3>=33:
+                                continue  # two or fewer cubics, T1
+                            for t in range(1,a5+1):
+                                if t==a5<=17 or (t<=17 and t<s-5):
+                                    continue
+                                # Maximal sum after h5 (s=11) or h6 (s=12).
+                                tail = 6*t if t>=18 else 6*t-(15 if s==11 else 21)
+                                shift = 1 if s==11 else t
+                                if 2*h5+shift>cap or h5+int(s==11)>tail:
+                                    continue
+                                count += 1
+                                check(2*h5>=102 and r<=12 and h5<=69 and a3<=25
+                                      and a5<=17, "T11")
+                                if s==11 and (2*h5+3>cap or h5+3>tail):
+                                    continue
+                                b2 = a2-r
+                                if b2<0 or a3-a2>max(0,macaulay(b2,2)-1):
+                                    continue
+                                strengthened += 1
+                                check(r<=6, "T18")
+    check(count>0 and strengthened>0, "nonvacuous checks")
+    print("OK T11 and T18:",count,"and",strengthened,"necessary prefixes")
+
+
+def group_example():
+    def signed(g,i):
+        return g[i-1] if i>0 else -g[-i-1]
+    def closure(gens):
+        group = {(1,2,3,4)}
+        while True:
+            more = {tuple(signed(g,i) for i in h) for g in group for h in gens}
+            if more<=group:
+                return group
+            group.update(more)
+    I,J,C = (-2,1,-4,3),(-3,4,1,-2),(1,3,4,2)
+    group = closure([I,J,C])
+    sub = closure([(-1,-2,-3,-4),C])
+    check(len(group)==24 and len(sub)==6 and sub<=group,"group orders")
+    pairs = list(combinations(range(1,5),2))
+    beta = (1,1,1,-1,1,-1)
+    def transfer(coef):
+        out = [0]*6
+        for g in group:
+            for (i,j),z in zip(pairs,coef):
+                u,v = g[i-1],g[j-1]
+                pair = tuple(sorted((abs(u),abs(v))))
+                out[pairs.index(pair)] += z*(1 if u*v>0 else -1)*(1 if abs(u)<abs(v) else -1)
+        return tuple(out)
+    for i in range(6):
+        check(transfer([int(j==i) for j in range(6)])==tuple(4*beta[i]*v for v in beta),
+              "invariant projection")
+    for a,b,n in [(-1,0,0),(1,0,8),(1,1,12)]:
+        check(transfer([1,a,b,0,0,0])==tuple(n*v for v in beta),"A10")
+    for g in group-sub:
+        A = [(1,0,0,0),(0,1,1,1),
+             tuple(int(abs(g[0])==j)*(1 if g[0]>0 else -1) for j in range(1,5)),
+             tuple(int(j in g[1:])-int(-j in g[1:]) for j in range(1,5))]
+        det = 0
+        for p in permutations(range(4)):
+            z = (-1)**sum(p[i]>p[j] for i,j in combinations(range(4),2))
+            for i in range(4):
+                z *= A[i][p[i]]
+            det += z
+        check(abs(det)==2,"A16")
+    print("OK order 24, transfer factors 0, 8, 12 and all 18 determinants")
+
+
+def pairs_cover():
+    for n in [*range(4,18),100]:
+        pairs = list(combinations(range(n),2))
+        for i,j in product([0,1],repeat=2):
+            def entry(a,b):
+                return sum(((a in p)==(i==0)) and ((b in p)==(j==0)) for p in pairs)
+            v,w = (2,n-2)[i],(2,n-2)[j]
+            check((entry(0,0)-entry(0,1))*n*(n-1)
+                  ==len(pairs)*(int(i==j)*v*n-v*w),"P1")
+    check((len(pairs),12*(n-1),6*(n-2))==(4950,1188,588),"P7")
+    print("OK incidence Gram matrices through the 100-sheet example")
+
+
 if __name__=="__main__":
+    low_degree()
+    group_example()
+    pairs_cover()
     hankel()
     hilbert()
     norm()
