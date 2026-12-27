@@ -16,6 +16,10 @@
 
 沿凸体边界选五点，隔一个点连一条边。与同周长圆盘相比，能画出的最长五角星会多出多少？对每个奇数阶 q，支撑函数给出一个定量下界，边界有角也适用。几何最佳系数随阶数增加渐近于 π²/(2q)。[英文修订稿 · 4 页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#odd-star-perimeter-mean-support-gap)
 
+## [双中心化矩阵三次和的精确上界与稳定性](cubic/README.md)
+
+每行、每列的和都等于零，所有元素的平方和为 1。把元素逐个立方后相加，最大能有多大？只有 3 × 3 打破乘积公式。3 × 4 的最大值仍符合公式，但秩一、秩二都能取到。[英文修订稿 · 8 页](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/cubic-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#spherical-energy-cubic-constant-all-pair-counts)
+
 ## [五组数学札记 · 系数理想、凸几何、球面能量和两项复核](studies/README.md)
 
 [Zenodo · 10.5281/zenodo.25698497](https://doi.org/10.5281/zenodo.25698497) · [检索全部 61 份材料](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html) · [校订与复算范围](studies/EDITORIAL.md) · [下载归档 ZIP](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/math-notes-studies-2026-12-28.zip)

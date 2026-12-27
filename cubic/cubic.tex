@@ -1,0 +1,491 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[width=155mm,height=223mm,centering]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor}
+\definecolor{ink}{RGB}{35,77,100}
+\usepackage[colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink,
+ pdftitle={Sharp cubic bounds and stability for doubly centered matrices},
+ pdfauthor={a1gaoshanlaiyige}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\la}{\lambda}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{^{\mathsf T}}
+\newcommand{\bp}{b_p^{(k)}}
+\newcommand{\bq}{b_q^{(m)}}
+\newcommand{\Sp}{\bp(\bq)\tr}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sharp cubic bounds and stability\\[4pt]
+for doubly centered matrices\par}
+\vspace{10pt}
+{\large a1gaoshanlaiyige\par}
+\smallskip
+28 December 2026
+\end{center}
+
+\begin{abstract}
+How large can the sum of the cubes of the entries of a real matrix be
+when every row and column sums to zero and the Frobenius norm is one?
+We determine the maximum and all equality cases. The sharp one-dimensional
+constants multiply except in size \(3\times3\). In size \(3\times4\),
+both ranks one and two attain the maximum. If both dimensions are
+at least three and their sum is at least eight, the squared distance
+to a maximizing product is at most 2400 times the relative deficit.
+We deduce a sharp skewness bound for permutation sums.
+\end{abstract}
+
+\section{The extremal problem}
+Call a real \(k\times m\) matrix \(A\) \emph{centered} if \(A\one=0\)
+and \(A\tr\one=0\). Use the Euclidean inner product on entries,
+with norm \(\norm\cdot\). For \(k,m\ge2\) put
+\[
+ T(A)=\sum_{i,j} A_{ij}^3,\qquad
+ \la_n=\frac{n-2}{\sqrt{n(n-1)}},\qquad
+ b_p^{(n)}=\frac{n e_p-\one}{\sqrt{n(n-1)}} .
+\]
+The vector \(b_p^{(n)}\) has zero sum, norm one and cubic sum
+\(\la_n\), the sharp third moment in this normalization
+\cite[Eq.~(4)]{sharma}. The product \(P_{pq}=\Sp\) therefore gives
+\(T(P_{pq})=\la_k\la_m\). We may transpose to arrange \(k\le m\).
+
+\begin{theorem}\label{main}
+Let \(2\le k\le m\). For centered \(A\) of norm one the maximum of \(T(A)\) is
+\[
+ \begin{cases}
+  1/\sqrt{18}, & k=m=3,\\
+  \la_k\la_m, & \text{otherwise}.
+ \end{cases}
+\]
+If \(k=2\), the cubic vanishes identically. For \(k=m=3\), the
+maximizers are the row and column permutations of
+\((3I-\one\one\tr)/\sqrt{18}\). For \((k,m)=(3,4)\), the maximizers
+form the two-parameter family in Section~\ref{small}.
+
+In the remaining range \(4\le k\le m\) or \(k=3,\ m\ge5\), put
+\(\alpha=\la_k\la_m\). The only maximizers are the \(P_{pq}\), and
+\begin{equation}\label{st}
+ \min_{p,q}\norm{A-P_{pq}}^2\le 2400\left(1-\frac{T(A)}{\alpha}\right).
+\end{equation}
+\end{theorem}
+Negation gives all minima. The coefficient in \eqref{st} is not optimized.
+
+\newpage
+\section{Centering the squares}
+We first record a proof of the classical fourth moment estimate
+\cite{dalen}. For \(x\in\R^n\) with \(\sum_i x_i=0\), let
+\(S=\sum_i x_i^2\). Then
+\begin{equation}\label{quartic}
+ \sum_i x_i^4\le H_n S^2,\qquad
+ H_n=\frac{n^2-3n+3}{n(n-1)}=\la_n^2+\frac1n .
+\end{equation}
+Indeed, expansion gives
+\begin{align*}
+ &\sum_{i,j}(x_i-x_j)^2\left[(n-2)(S-x_i^2-x_j^2)-(x_i+x_j)^2\right]\\
+ &\hspace{35mm}=2\left[(n^2-3n+3)S^2-n(n-1)\sum_i x_i^4\right].
+\end{align*}
+Each off-diagonal term is nonnegative by Cauchy--Schwarz on the
+remaining \(n-2\) entries, and the diagonal terms vanish. Equality
+holds at \(b_p^{(n)}\). We will not need the equality conditions in
+\eqref{quartic}.
+
+For the rest of the proof, \(A\) is centered of norm one. Write
+\(B_{ij}=A_{ij}^2\), and let \(r_i=\sum_j B_{ij}\), \(c_j=\sum_i B_{ij}\).
+Both \(r\) and \(c\) are probability vectors. Set
+\[
+ R=\norm r^2,\qquad C=\norm c^2,\qquad U=\norm B^2 .
+\]
+Applying \eqref{quartic} to every row and every column yields
+\begin{equation}\label{rc}
+ U\le H_m R,\qquad U\le H_k C .
+\end{equation}
+The same argument controls the error in replacing \(B\) by the
+product of its margins. For each \(j\) with \(c_j>0\) write
+\(v_j=B_{\cdot j}/c_j\). Then \(\sum c_j v_j=r\) and
+\(\norm{v_j}^2\le H_k\). Omitting zero columns, we get
+\begin{align}
+ V:=\norm{B-rc\tr}^2
+ &=\sum_j c_j^2\norm{v_j-r}^2
+ \le\sum_j c_j\norm{v_j-r}^2 \notag\\
+ &=\sum_j c_j\norm{v_j}^2-R\le H_k-R .\label{variance}
+\end{align}
+Transposing gives \(V\le H_m-C\).
+
+Let \(Z\) be the orthogonal projection of \(B\) onto centered matrices.
+Explicitly,
+\[
+ Z_{ij}=B_{ij}-\frac{r_i}{m}-\frac{c_j}{k}+\frac1{km}.
+\]
+Its margins vanish. The subtracted terms are constant along rows
+or columns, hence orthogonal to every centered matrix. Thus
+\begin{equation}\label{orth}
+ T(A)=\ip AZ,\qquad
+ \norm Z^2=\ip BZ= U-\frac Rm-\frac Ck+\frac1{km}.
+\end{equation}
+These variance bounds will also control the shape of near maximizers.
+
+\newpage
+\section{The maximum and the product approximation}\label{regular}
+For this section and Section~\ref{stab} assume \(4\le k\le m\) or
+\(k=3,\ m\ge5\). Put
+\[
+ g=H_kH_m-\frac{H_k}{m}-\frac{H_m}{k}=\alpha^2-\frac1{km}.
+\]
+It is positive since \(n\la_n^2=(n-2)^2/(n-1)\) increases from
+\(1/2\) at \(n=3\) to \(4/3\) at \(4\) and \(9/4\) at \(5\). In particular
+\(km\alpha^2\ge9/8\).
+
+Multiply the bounds in \eqref{rc} by \(1-1/(kH_k)\) and \(1/(kH_k)\),
+respectively. Both weights are nonnegative. Substitution into
+\eqref{orth} cancels the \(C\) term and gives
+\begin{equation}\label{gap}
+ T(A)^2\le\norm Z^2\le\alpha^2-g(1-R/H_k)\le\alpha^2 .
+\end{equation}
+More precisely, the slack in the middle inequality is
+\[
+ \alpha^2-g(1-R/H_k)-\norm Z^2
+ =\left(1-\frac1{kH_k}\right)(H_mR-U)+\frac{H_kC-U}{kH_k}.
+\]
+The estimate with \(C/H_m\) in place of \(R/H_k\) also holds. The
+products \(P_{pq}\) attain the bound. To recover a product from \(A\),
+define
+\[
+ D=(r-\one/k)(c-\one/m)\tr,\qquad Q=D/\alpha,\qquad
+ \eps=1-T(A)/\alpha .
+\]
+
+\begin{lemma}\label{d}
+For the above sizes,
+\begin{align}
+ \norm{\alpha A-Z}^2+ \frac g{H_k} V
+ &\le 2\alpha^2\eps,\label{res}\\
+ \norm{A-Q}^2&\le 2(1+H_k/g)\eps .\label{rank}
+\end{align}
+\end{lemma}
+\begin{proof}
+Expand the squared norm in \eqref{res}, using \eqref{orth},
+\eqref{gap} and \(V\le H_k-R\). Since \(Z-D=B-rc\tr\), apply
+\(\norm{X+Y}^2\le (1+1/t)(\norm X^2+t\norm Y^2)\) with
+\(X=\alpha A-Z,\ Y=Z-D,\ t=g/H_k\). Division by \(\alpha^2\)
+gives \eqref{rank}.
+\end{proof}
+
+If \(T(A)=\alpha\), \eqref{gap} and its transpose force
+\(R=H_k,\ C=H_m\), and \eqref{rank} gives \(\alpha A=D\).
+Taking the squared norm of row \(i\) and using
+\(\norm{c-\one/m}^2=H_m-1/m=\la_m^2\), we find
+\[
+ (r_i-1/k)^2=\la_k^2 r_i,\qquad
+ r_i\in\left\{\frac{k-1}{k},\,\frac1{k(k-1)}\right\}.
+\]
+As \(\sum_i r_i=1\), exactly one entry, say \(r_p\), takes the
+larger value. Thus \(r-\one/k=\la_k\bp\), and likewise
+\(c-\one/m=\la_m\bq\). It follows that \(A=P_{pq}\).
+
+\newpage
+\section{Small dimensions and all remaining equality cases}\label{small}
+If \(k=2\), the rows are negatives of each other. It remains to
+consider \(k=3,\ m\in\{3,4\}\). In each column use the coordinates
+\[
+ x_j=A_{1j},\qquad y_j=A_{2j}-A_{3j},\qquad
+ z_j=\frac{\sqrt3\,x_j+\mathrm i y_j}{\sqrt2}.
+\]
+The column is \((x_j,(-x_j+y_j)/2,(-x_j-y_j)/2)\tr\).
+Its squared norm is \((3x_j^2+y_j^2)/2\) and its cubic sum is
+\(3(x_j^3-x_j y_j^2)/4\). Therefore the problem becomes
+\begin{equation}\label{complex}
+ \sum_j z_j=0,\qquad \sum_j |z_j|^2=1,\qquad
+ T(A)=\frac1{\sqrt6}\operatorname{Re}\sum_j z_j^3 .
+\end{equation}
+This is an isometric real change of coordinates. Rank one corresponds
+to the \(z_j\) lying on a single real line through the origin.
+
+\paragraph{Three columns.}
+The zero sum gives \(\sum_j z_j^3=3z_1z_2z_3\). By the arithmetic
+and geometric mean inequality,
+\[
+ \operatorname{Re}(3z_1z_2z_3)\le 3|z_1z_2z_3|\le 1/\sqrt3 .
+\]
+Positive equality requires \(|z_j|=1/\sqrt3\) for all \(j\) and
+\(z_1z_2z_3>0\) real. Three equal-length nonzero vectors summing
+to zero form an equilateral triple. Writing the phases as
+\(u,u\omega,u\omega^2\) with \(\omega=\exp(2\pi\mathrm i/3)\),
+the product condition gives \(u^3=1\). This gives precisely the
+permutations of the normalized centered identity in Theorem~\ref{main}.
+The value \(1/\sqrt{18}\) exceeds \(\la_3^2=1/6\).
+
+\paragraph{Four columns.}
+Put \(w_j=z_1+z_{j+1}\) for \(1\le j\le3\). The inverse relation is
+\[
+ \begin{pmatrix}z_1\\z_2\\z_3\\z_4\end{pmatrix}
+ =\frac12\begin{pmatrix}
+  1&1&1\\1&-1&-1\\-1&1&-1\\-1&-1&1
+ \end{pmatrix}
+ \begin{pmatrix}w_1\\w_2\\w_3\end{pmatrix}.
+\]
+Its columns are orthonormal, and expansion yields
+\(\sum z_j^3=3w_1w_2w_3\). The preceding inequality gives
+\(T(A)\le1/\sqrt{18}=\la_3\la_4\). All maximizers are given by
+\[
+ (w_1,w_2,w_3)=\frac1{\sqrt3}
+ \big(e^{\mathrm i s}, e^{\mathrm i t},e^{-\mathrm i(s+t)}\big),
+ \qquad s,t\in\R/(2\pi\mathbb Z).
+\]
+For example, \((s,t)=(0,0)\) gives rank one and \((0,\pi/2)\)
+gives rank two. Here \(g=-1/36\), so the positive coefficient
+used in \eqref{gap} is absent.
+
+\newpage
+\section{Distance to a maximizing matrix}\label{stab}
+Return to the sizes of Section~\ref{regular}. The explicit product \(Q\)
+need not have norm one. We control its length and its cubic sum before
+choosing two distinguished coordinates.
+
+\paragraph{Length and distance.}
+Write \(Q=uv\tr\), where
+\(u=(r-\one/k)/\la_k\) and \(v=(c-\one/m)/\la_m\).
+Each factor has zero sum. Also,
+\[
+ 1-\norm u^2=(H_k-R)/\la_k^2,\qquad
+ 1-\norm v^2=(H_m-C)/\la_m^2 ,
+\]
+so their norms are at most one. From \eqref{gap},
+\(g(1-R/H_k)\le\alpha^2-T(A)^2\le2\alpha^2\eps\),
+and similarly for \(C\). Hence
+\[
+ 1-\norm Q^2\le (1-\norm u^2)+(1-\norm v^2)
+ \le \frac{2\alpha^2}g
+ \left(\frac{H_k}{\la_k^2}+\frac{H_m}{\la_m^2}\right)\eps .
+\]
+We have \(g\ge\alpha^2/9\). The ratio
+\(H_n/\la_n^2=1+(n-1)/(n-2)^2\) decreases for \(n\ge3\), and
+\(\la_n^2\) increases. If \(k\ge4\), the sum of ratios is at most
+\(7/2\), and \(H_k/g\le9(7/4)/\la_4^2=189/4\).
+If \(k=3,\ m\ge5\), the sum is at most \(3+3/2\), and
+\(H_k/g\le9\cdot 3/\la_5^2=60\). By \eqref{rank} we obtain
+\begin{equation}\label{numbers}
+ 1-\norm Q^2\le81\eps,\qquad d^2:=\norm{Q-A}^2\le122\eps .
+\end{equation}
+
+\paragraph{Cubic comparison.}
+For any centered \(E,X\), projection of the entrywise square of
+\(E/\norm E\) and \eqref{gap} give
+\(\big|\sum E_{ij}^2X_{ij}\big|\le\alpha\norm E^2\norm X\).
+This also holds for \(E=0\). With \(E=Q-A\), expand exactly:
+\[
+ T(Q)= T(A)+3\ip ZE+\sum_{i,j} E_{ij}^2(2A_{ij}+Q_{ij}).
+\]
+The last term is at least \(-3\alpha d^2\).
+Since \(2\ip AE=\norm Q^2-1-d^2\), the linear term is controlled by
+\[
+ \frac{\ip ZE}{\alpha}\ge
+ \ip AE-4\norm{Z/\alpha-A}^2-\frac{d^2}{16}
+ \ge\frac{\norm Q^2-1-d^2}2-8\eps-\frac{d^2}{16},
+\]
+where the last inequality uses \eqref{res}. Thus
+\begin{equation}\label{compare}
+ 1-\frac{T(Q)}\alpha
+ \le25\eps+\frac32(1-\norm Q^2)+\frac{75}{16}d^2
+ \le\frac{5747}{8}\eps .
+\end{equation}
+
+\newpage
+\paragraph{Choosing the coordinates.}
+We need a one-sided bound that keeps track of the largest coordinate.
+
+\begin{lemma}\label{round}
+Let \(x\in\R^n,\ n\ge3,\ \sum_i x_i=0,\ \norm x\le1\).
+Choose \(p\) maximizing \(x_p\). Then
+\[
+ t(x):=\sum_i x_i^3
+ \le\la_n\ip{x}{b_p^{(n)}},\qquad \ip{x}{b_p^{(n)}}\ge0.
+\]
+\end{lemma}
+\begin{proof}
+Write \(M=x_p\ge0\), \(S=\norm x^2\). Applying Cauchy--Schwarz to
+the other coordinates gives \(nM^2\le(n-1)S\). Expand
+\(\sum_i(M-x_i)((n-1)x_i+M)^2\ge0\) to obtain
+\[
+ (n-1)^2t(x)
+ \le(n-1)(n-3)MS+nM^3
+ \le(n-1)(n-2)MS .
+\]
+The claim follows from \(S\le1\) and
+\(\la_n\ip{x}{b_p^{(n)}}=(n-2)M/(n-1)\).
+\end{proof}
+
+If \(t(u)\) and \(t(v)\) are both negative, negate both factors of
+\(Q\). If their product is nonnegative and one vanishes, the next
+inequality is automatic. Choosing the largest coordinates after this
+possible sign change gives, by Lemma~\ref{round},
+\[
+ T(Q)=t(u)t(v)\le\alpha\ip{Q}{P_{pq}} .
+\]
+Indeed, if the product is negative the right side is nonnegative.
+Consequently
+\(\norm{Q-P_{pq}}^2\le2(1-T(Q)/\alpha)\).
+The weighted triangle inequality and \eqref{numbers}--\eqref{compare}
+now give
+\[
+ \norm{A-P_{pq}}^2
+ \le\frac92 d^2+\frac97\norm{Q-P_{pq}}^2
+ \le\left(\frac92\cdot122+\frac97\cdot\frac{5747}{4}\right)\eps
+ \le2400\eps .
+\]
+This completes Theorem~\ref{main}.
+
+The nearest product can also be found without constructing \(Q\).
+For every centered \(A\) we have
+\[
+ \ip{A}{P_{pq}}=\sqrt{\frac{km}{(k-1)(m-1)}}\, A_{pq}.
+\]
+It suffices to select a largest entry of \(A\). In particular
+\eqref{st} bounds how far that entry can fall below the largest
+possible value.
+
+\paragraph{Order of the deficit.}
+The exponent in \eqref{st} cannot be increased. Fix \(p,q\), and put
+\(w=(e_i-e_j)/\sqrt2\) for distinct \(i,j\ne p\). Along
+\(A(t)=(\bp\cos t+w\sin t)(\bq)\tr\) we have
+\[
+ \frac{T(A(t))}{\alpha}
+ =\cos^3 t-\frac3{k-2}\cos t\,\sin^2 t .
+\]
+For small \(t\), \(P_{pq}\) remains the nearest of the finitely many
+maximizers. The squared distance is \(2-2\cos t\sim t^2\), while
+the relative deficit is asymptotic to \(3kt^2/(2(k-2))\).
+
+\newpage
+\section{Two applications}\label{applications}
+\subsection{Skewness of permutation sums}
+Fix \(3\le k\le m\). Let \(\pi\) be a uniform injection of
+\(\{1,\ldots,k\}\) into \(\{1,\ldots,m\}\). For a nonzero centered
+matrix \(A\), put \(Y_A=\sum_i A_{i,\pi(i)}\). This variable has
+mean zero. Pad \(A\) with zero rows to obtain a square centered
+array and restrict a uniform permutation to the first \(k\) indices.
+The moment identities of Ellis, Filmus and Friedgut
+\cite[Lemma~5]{eff} give
+\[
+ \E Y_A^2=\frac{\norm A^2}{m-1},\qquad
+ \E Y_A^3=\frac{m\,T(A)}{(m-1)(m-2)}.
+\]
+In particular \(W_A=\sqrt{m-1}\,Y_A/\norm A\) is standardized.
+Theorem~\ref{main} implies the following statement.
+
+\begin{corollary}
+The largest skewness \(\E W_A^3\) among these arrays is
+\[
+ \sigma_{k,m}=
+ \begin{cases}
+  1, &k=m=3,\\
+  \sqrt m\,\la_k,&\text{otherwise}.
+ \end{cases}
+\]
+The equality cases are positive multiples of the maximizing matrices
+in Theorem~\ref{main}. In the range of \eqref{st},
+\[
+ \min_{p,q}\E\big[(W_A-W_{P_{pq}})^2\big]\le
+ 2400\left(1-\frac{\E W_A^3}{\sigma_{k,m}}\right).
+\]
+\end{corollary}
+Indeed the second moment identity applied to \(A/\norm A-P_{pq}\)
+gives the distance exactly. More explicitly,
+\(W_{P_{pq}}=\sqrt m\,(\bp)_i\) if \(\pi(i)=q\), with value
+zero if \(q\) does not occur. Each possible row \(i\) has probability
+\(1/m\) of being chosen by this rule.
+
+For \(k=m=n\ge4\), any nonconstant
+permutation sum can first be centered by subtracting the row and
+column means of the array and adding the grand mean. This subtracts a
+constant from the sum. The sharp positive skewness is
+\((n-2)/\sqrt{n-1}\). It is realized by the standardized indicators
+\((n\mathbf{1}_{\{\pi(p)=q\}}-1)/\sqrt{n-1}\).
+
+\subsection{Simplex coordinates}
+Let \(p_1,\ldots,p_m\) be the vertices of a centered regular simplex
+of unit vectors in \(\R^{m-1}\). For vectors \(z_i\) in that space
+with \(\sum_i z_i=0\) and \(2\sum_i\norm{z_i}^2=1\), put
+\(X_{ij}=\ip{z_i}{p_j}\). The Gram matrix of the simplex is
+\(m(I-\one\one\tr/m)/(m-1)\), so the coordinate map is a scaled
+isometry onto the zero-sum hyperplane. Thus \(X\) runs through all
+centered matrices of squared norm \(m/(2(m-1))\). For \(k\ge3,\ m\ge4\)
+the maximum of \(\sum_{ij}\ip{z_i}{p_j}^3\) is
+\((m/(2(m-1)))^{3/2}\la_k\la_m\), using transposition if needed.
+This is the cubic calculation in the spherical energy notes
+\cite{notes}. No assertion about globally optimal point configurations
+is needed.
+
+\newpage
+\section{Verification and provenance}\label{verification}
+The accompanying
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/tree/main/cubic}{source package}
+contains a Lean 4.26.0 development, a dependency lock and independent
+integer checks. The main Lean statements are in the namespace
+\texttt{Cubic}. Here is the correspondence.
+
+\begin{itemize}
+\item \texttt{upper} gives the squared bound for all \(k,m\ge2\)
+over a linearly ordered field. Over the reals, \texttt{sharp}
+constructs a matrix attaining the nonnegative maximum and bounds
+every absolute cubic sum by this value.
+\item \texttt{positive\_equality} characterizes the product maximizers.
+\texttt{equality\_three} and \texttt{equality\_four} express the two
+exceptional equality criteria in real coordinates. They test the three
+squared moduli, the vanishing imaginary part and the sign of the real
+part. The complex parametrizations in Section~\ref{small} are their
+geometric interpretation.
+\item \texttt{stability} bounds the error of the explicit product in
+\eqref{rank}, before division by \(\alpha^2\).
+\texttt{uniform\_stability} proves \eqref{st} with existentially
+quantified indices. The order example and the applications in
+Section~\ref{applications} are outside the formalization.
+\end{itemize}
+
+The build checks 18 Lean inputs and reports dependencies of 68 theorems
+on the standard axioms of Lean. Three intentionally false variants are
+rejected. Separately, \texttt{check.py} completes the last row and column
+of 27,076 nonzero ternary blocks, adds 624 tests in size \(3\times3\)
+and checks 900 constructed examples. It evaluates both permutation
+moment formulas by enumerating 32,488 injections across 45 arrays.
+These finite checks use exact arithmetic.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{dalen} J. Dal\'en. Algebraic bounds on standardized sample moments.
+\emph{Statistics \& Probability Letters} \textbf{5} (1987), 329--331.
+\href{https://doi.org/10.1016/0167-7152(87)90005-8}{doi:10.1016/0167-7152(87)90005-8}.
+\bibitem{eff} D. Ellis, Y. Filmus and E. Friedgut.
+A quasi-stability result for dictatorships in \(S_n\).
+Version of 30 June 2017, Lemma~5.
+\href{https://arxiv.org/abs/1209.5557v8}{arXiv:1209.5557v8}.
+\bibitem{sharma} R. Sharma and R. Bhandari.
+Skewness, kurtosis and Newton's inequality.
+\emph{Rocky Mountain J. Math.} \textbf{45} (2015), no.~5.
+\href{https://doi.org/10.1216/RMJ-2015-45-5-1639}{doi:10.1216/RMJ-2015-45-5-1639}.
+\bibitem{notes} a1gaoshanlaiyige. Spherical energy notes in \emph{Mathematical Research
+Notes: Coefficient Ideals, Convex Geometry, Spherical Energy and Two
+Verification Studies} (2026). \href{https://doi.org/10.5281/zenodo.25698497}{\mbox{Zenodo 10.5281/zenodo.25698497}}.
+\end{thebibliography}
+
+\medskip\hrule\medskip
+\noindent\small\textbf{Contributions and status.}
+a1gaoshanlaiyige participated in the research and verification of the
+original notes. OpenAI Codex (GPT-6) reworked the proof, derived the
+quantitative estimates and the permutation application, wrote the
+English paper and produced the Lean and Python checks. This revision
+is primarily AI-generated. Only part has been checked and understood
+by a human. There has been no external peer review. No priority is
+claimed. The original manuscript text is licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}

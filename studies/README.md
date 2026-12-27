@@ -2,7 +2,7 @@
 
 [导读与引用](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/) · [检索 61 个文件](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html) · [下载 ZIP](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/math-notes-studies-2026-12-28.zip) · [Zenodo 1.0.0](https://doi.org/10.5281/zenodo.25698497) · [BibTeX](zenodo-25698497.bib) · [全库论文与引用](../records/README.md)
 
-另行引用的英文修订稿 · [系数理想的普通幂](../coefficients/README.md) · [奇数阶标星周长](../stars/README.md)
+另行引用的英文修订稿 · [系数理想的普通幂](../coefficients/README.md) · [奇数阶标星周长](../stars/README.md) · [矩阵三次和](../cubic/README.md)
 
 **请先读[校订与复算范围](EDITORIAL.md)**。本辑收录 59 份文字和 2 个程序，其中有 1 份索引、同题修订及复核记录。下表按主题计文件。[清单](FILES.tsv)列出每份公开副本的摘要和编辑情况。阅读器可以检索全文、显示公式和下载单个源文件。
 

@@ -1,0 +1,10 @@
+2 x 4: 26 matrices, 0 positive nonzero equality cases
+3 x 3: 80 matrices, 0 positive nonzero equality cases
+3 x 4: 728 matrices, 1 positive nonzero equality cases
+3 x 5: 6560 matrices, 1 positive nonzero equality cases
+4 x 4: 19682 matrices, 1 positive nonzero equality cases
+Nonzero completed ternary blocks: 27076
+Extra 3 x 3 grid: 624 nonzero matrices, six positive maximizers
+Product, perturbation and rank-two tests: 900
+Injection moment checks: 45 arrays, 32488 injections
+All exact checks passed.
