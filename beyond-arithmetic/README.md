@@ -1,3 +1,54 @@
+# 数论之外 · 第九轮研究笔记
+
+2026-12-28　|　[秩 51 分支汇总](toral-rank/FOUR51.md)　·　[四方向估计](toral-rank/CASCADE.md)　·　[大秩估计](toral-rank/TWOSTEP.md)　·　[方向子空间](toral-rank/DIRECTION.md)　·　[复算入口](verify_round9.py)
+
+## 十维主环面丛的一般独立秩推进到 51
+
+设 $T^r\to X\to B$ 为主环面丛，$B$ 是连通有限 CW 复形，满足十维有理 Poincaré 对偶，且 $H^1(B;\mathbb Q)=0$。记 $b(X)$ 为总有理 Betti 数，$a$ 为陈类在 $H^2(B;\mathbb Q)$ 中张成的维数。写
+$$
+ n=b_2(B),\qquad m=b_3(B),\qquad 2k=b_5(B),\qquad h=2m+2k.
+$$
+
+本轮给出 $a=51$ 时 $b(X)>2^r$ 的候选证明。结合前稿得到
+$$
+ \boxed{a\le51\quad\Longrightarrow\quad b(X)\ge2^r,\qquad
+ 25\le a\le51\quad\Longrightarrow\quad b(X)>2^r.}
+$$
+这里 $a$ 只数线性无关的陈类，右端指数用的是环面本身的维数 $r$。$h=0,2$ 由[纯偶取等判据](toral-rank/MODULES.md)与[两个奇次类的估计](toral-rank/PAIRS.md)处理。其余情况分成三组。
+
+| 条件 | 关键步骤 | 新整数证书 |
+|---|---|---:|
+| $h=4$ | [第三个二次乘法元](toral-rank/FOUR51.md)与逐格支撑上界 | 30 |
+| $h\ge6,\ k\le2$ | [除去二次系数的零化子](toral-rank/FINITE51.md)，再估计相邻外次数的核 | 36 |
+| $k\ge3$ | [将奇次乘法像分成根基和非退化商](toral-rank/MOVING51.md)，在极端情形找出共同超平面 | 24 |
+
+90 份证书中最紧的一份出现在 $m=k=4$，即 $b_3=4,b_5=8$。它给出的下界超过 $1.000891\cdot2^{51}$。部分分支使用反设，不能把证书读数解释成实际丛的统一超额。
+
+## 两个与独立秩无关的区间
+
+以下每行都给出 $b(X)>(1+10^{-6})2^r$，无需额外的五次杯积条件。
+
+| 适用范围 | 奇次维数满足其一即可 | 推导 |
+|---|---|---|
+| $n\ge6$ | $h\le n/2000$ 或 $h\ge49000n$ | [逐个方向代入矩阵](toral-rank/CASCADE.md) |
+| $n\ge10^9$ | $h\le0.0014n$ 或 $h\ge18000n$ | [两方向余项、带权缩放及四阶矩](toral-rank/TWOSTEP.md) |
+
+[方向子空间估计](toral-rank/DIRECTION.md)另给出低列收缩秩的一个下界。其多项式算例中，逐个乘法元投影的读数至多为 504，新下界为 738，有理数消元得到实际秩 756。该算例只用于比较线性代数方法。
+
+## 复算及边界
+
+在仓库根目录运行
+
+~~~sh
+python3 -S beyond-arithmetic/verify_round9.py
+~~~
+
+只需 Python 标准库。程序重建秩表并复算三组整数证书，再检查多项式算例、方向计数和常数。拓扑模型、过滤论证、各分支的覆盖及前稿引理仍需数学审阅。本轮是 AI 辅助的研究工作稿，尚未独立外审。
+
+下一般独立秩为 52。$h=2$ 时仍保留[第八轮的 $a\le74$ 范围](toral-rank/MIDDLE73.md)，$a=75$ 未获得完整证书。以下保留第八轮及更早轮次的索引。
+
+---
+
 # 数论之外 · 第八轮研究笔记
 
 2026-12-28　|　[一般独立秩 50](toral-rank/FINITE49.md)　·　[两个奇次类时的独立秩 74](toral-rank/MIDDLE73.md)　·　[五次杯积与三方向估计](toral-rank/BRIDGE.md)　·　[复算入口](verify_round8.py)
