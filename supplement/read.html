@@ -14,6 +14,7 @@ body,h1,h2,p,ol{margin:0}
 button,input,select{border:0;border-radius:0;background:none;color:inherit;font:inherit;min-width:0;padding:0}
 button,select{cursor:pointer}
 :focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+mark{color:inherit;background:#f9e6ac;border-radius:2px}.folio p+p{margin-top:6px}.row{flex-wrap:wrap}.row .links{margin-inline-start:auto}
 main:focus,aside:focus{outline:0}
 a,button{color:var(--blue);text-decoration:none}
 a:hover,button:hover{text-decoration:underline;text-underline-offset:.2em}
@@ -134,7 +135,7 @@ th{color:var(--dim);font-size:.93em;font-weight:500;background:#f1f3f8}
 @media print{header,aside,.pager,.row,.examples,.links,#filterBlock{display:none!important}.layout{display:block}main{padding:0;width:100%}.equation,.informula,.tablewrap{overflow:visible}body{background:white}article{font-size:11pt}.notes{break-inside:avoid}}
 </style></head>
 <body>
-<a class="skip" href="#tools">跳到检索 / Search</a>
+<a class="skip" id="jumpSearch" href="#tools">跳到检索 / Search</a>
 <header>
 <div class="bar">
 <a class="brand" href="#home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-18 -18 36 36" fill="none" stroke="#2544ae" stroke-width="2.2"><ellipse cx="0" cy="-3" rx="7.2" ry="13"/><ellipse cx="0" cy="-3" rx="7.2" ry="13" transform="rotate(120)"/><ellipse cx="0" cy="-3" rx="7.2" ry="13" transform="rotate(240)"/></svg><strong><span class="zh">数学研究手稿</span><span class="en">Mathematical Research Notes</span></strong><span class="slash">/</span><span class="edition"><span class="zh">十二月增补</span><span class="en">December supplement</span></span></a>
@@ -155,7 +156,7 @@ th{color:var(--dim);font-size:.93em;font-weight:500;background:#f1f3f8}
 <noscript>启用 JavaScript 即可离线查阅全部文稿。<a href="https://doi.org/10.5281/zenodo.25696114">Zenodo 下载 · Download</a></noscript>
 <section id="home">
 <div class="tag kicker"><span class="zh">2026 年 12 月 28 日 · 北京时间</span><span class="en">28 DEC 2026 · UTC+8</span></div>
-<h1><span class="zh">从一页找到五个分支</span><span class="en">Five branches of research</span></h1>
+<h1><span class="zh">环面丛、着色与代数几何</span><span class="en">Torus bundles, colorings and algebraic geometry</span></h1>
 <p class="lead"><span class="zh">这 84 份中文手稿和索引都能离线读。选一个题目开始，或搜索正文。遇到同名文件，分支编号可以帮你区分版本。</span><span class="en">Search 84 Chinese texts and index revisions offline. Branch labels distinguish parallel versions. Use the reading routes below or open the full index.</span></p>
 <div class="links"><a href="#lf-geom-picoco-schemes"><span class="zh">读有限概形稿</span><span class="en">Read the finite schemes note</span> →</a><a href="#test"><span class="zh">试算四次 K3</span><span class="en">Test a quartic K3 parameter</span> →</a></div>
 <section class="route"><div class="num">01</div><div><h2><span class="zh">12、13、14 个点</span><span class="en">Twelve, thirteen and fourteen points</span></h2>
@@ -186,12 +187,12 @@ th{color:var(--dim);font-size:.93em;font-weight:500;background:#f1f3f8}
 <div class="links"><a href="#lf-geom-zheng-residues"><span class="zh">读命题 Z1 与表格</span><span class="en">Read Proposition Z1</span> →</a><a href="#lf-geom-zheng-products"><span class="zh">直积极值</span><span class="en">Product bounds</span> →</a><a href="https://github.com/a1gaoshanlaiyige/math-research-notes/blob/425a24258f36c629645efccb7b634942deeb0a21/lefschetz-transfers/quartic_parameters.py">Python ↗</a></div>
 </section>
 <section id="paper" hidden>
-<div class="row"><a href="#home" class="back">← <span class="zh">导览</span><span class="en">Overview</span></a><div class="links"><button id="mode"></button><a id="perma" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+<div class="row"><a href="#home" class="back">← <span class="zh">导览</span><span class="en">Overview</span></a><div class="links"><button id="mode"></button><a id="save" download><span class="zh">保存原文 ↓</span><span class="en">Save .md ↓</span></a><a id="perma" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
 <p class="tag kicker" id="where"></p><article id="content" lang="zh-Hans"></article>
-<footer class="folio"><strong>SHA-256</strong> <span id="hash"></span></footer>
+<footer class="folio"><p><span class="zh">引用本篇</span><span class="en">Cite this text</span> · a1gaoshanlaiyige · <a href="https://doi.org/10.5281/zenodo.25696114">10.5281/zenodo.25696114</a> · v1.0.0</p><p><a id="origin" target="_blank" rel="noopener noreferrer"><span id="branchName"></span> ↗</a></p><p><strong>SHA-256</strong> <span id="hash"></span></p></footer>
 <div class="pager"><a id="previous"></a><a id="following"></a></div>
 </section>
-<footer class="notes"><p><span class="zh">作者为 a1gaoshanlaiyige。五个目录按内容去重，保留 84 份相对旧版新增或修订的文字，含四份轮次索引。中文原稿保留成稿时的进度说明，后续进展见导览。</span><span class="en">By a1gaoshanlaiyige. This edition covers 84 new or revised texts, including four round indexes. Earlier statements of progress remain as written.</span></p>
+<footer class="notes"><p><span class="zh">阅读器 1.1 · 作者为 a1gaoshanlaiyige。五个目录按内容去重，保留 84 份相对旧版新增或修订的文字，含四份轮次索引。中文原稿保留成稿时的进度说明，后续进展见导览。</span><span class="en">Reader 1.1 · By a1gaoshanlaiyige. This edition covers 84 new or revised texts, including four round indexes. Earlier statements of progress remain as written.</span></p>
 <p><span class="zh">作者参与了原稿的研究和核验。探索、写作和计算有 AI 辅助，OpenAI Codex 编制了检索页和查表程序。公式由 KaTeX 转为 MathML，可切换到原始 Markdown 核对。工作稿未经外部同行评议，不主张优先权。</span><span class="en">The author participated in research and verification. AI assisted exploration, writing and checks. OpenAI Codex prepared the reader and lookup. KaTeX converted formulas to MathML. Compare the Markdown source as needed. These drafts have not been externally peer reviewed. No priority claim is made.</span></p>
 <p><span class="zh">原创文稿采用</span><span class="en">Original manuscript text is licensed under</span> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><span class="zh">。代码及第三方材料沿用原许可。页内检索、原稿和参数计算均可离线使用，外部链接需要联网。</span><span class="en">. Code and third-party materials retain their existing terms. Search, texts and the calculator work offline. External links need a connection.</span></p>
 <div class="links"><a href="https://doi.org/10.5281/zenodo.25696114">Zenodo · 10.5281/zenodo.25696114 ↗</a><a href="https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/"><span class="zh">增补主页</span><span class="en">Supplement home</span> ↗</a></div></footer>
@@ -264,6 +265,18 @@ function refresh(){
  const query=norm($('q').value.trim()), terms=query.split(' ').filter(Boolean);
  const a=$('area').value, br=$('branch').value;
  filtered=docs.filter(d=>(a==='all'||d.group===a)&&(br==='all'||d.folders.includes(br))&&terms.every(q=>d.index.includes(q)));
+ if(terms.length){
+   const score=d=>{
+     const path=norm(d.path),name=path.split('/').pop(),stem=name.replace(/\.md$/,''),heading=norm(d.title);
+     if([name,stem,path,heading].includes(query))return 0;
+     if(terms.every(q=>name.includes(q)))return 1;
+     if(terms.every(q=>heading.includes(q)))return 2;
+     if(terms.every(q=>(path+' '+heading).includes(q)))return 3;
+     return 4
+   };
+   const rank=new Map(filtered.map(d=>[d,score(d)]));
+   filtered.sort((a,b)=>rank.get(a)-rank.get(b))
+ }
  const list=$('list'), frag=document.createDocumentFragment();
  $('count').textContent=filtered.length+' / '+docs.length+t(' 份 · 输入多个词可交叉检索',' texts · combine words to filter');
  if(!filtered.length){let li=document.createElement('li');li.className='empty';li.textContent=t('没有匹配的文稿。换个词，或者重置筛选。','No matching note. Try another term or reset the filters.');frag.append(li)}
@@ -275,7 +288,8 @@ function refresh(){
     let name=document.createElement('span');name.lang='zh-Hans';name.textContent=title(d);a.append(mini,name);
     if(query){
       let txt=d.raw.replace(/\s+/g,' '),ix=txt.toLowerCase().indexOf(terms[0]);
-      if(ix>=0){let excerpt=document.createElement('span');excerpt.className='snip';excerpt.textContent=(ix>25?'…':'')+txt.slice(Math.max(0,ix-25),ix+54)+'…';a.append(excerpt)}
+      if(norm(d.path.split('/').pop())===query)ix=-1;
+      if(ix>=0){let excerpt=document.createElement('span');excerpt.className='snip';const match=document.createElement('mark');match.textContent=txt.slice(ix,ix+terms[0].length);const end=ix+terms[0].length;excerpt.append((ix>25?'…':'')+txt.slice(Math.max(0,ix-25),ix),match,txt.slice(end,end+45)+(end+45<txt.length?'…':''));a.append(excerpt)}
     }
     li.append(a);frag.append(li);
  }
@@ -294,7 +308,7 @@ function test(){
  }
  const same=r.hits>=2&&r.distinct.length===1;
  $('verdict').textContent=r.pass?t('通过 · 几何 Picard 数为 1','Pass · geometric Picard number 1'):t('未定 · 证据不足','Inconclusive');
- $('detail').textContent='t = '+r.t+'  ·  '+t(r.hits+' 个素数命中，得到 '+r.distinct.length+' 个不同平方类。',r.hits+' prime hits and '+r.distinct.length+' distinct square classes. ')+(same?t('两处平方类相同，不能重复计数。','The two square classes coincide.'):'');
+ $('detail').textContent='t = '+r.t+'  ·  '+t(r.hits+' 个素数命中，得到 '+r.distinct.length+' 个不同平方类。',r.hits+(r.hits===1?' prime hit and ':' prime hits and ')+r.distinct.length+(r.distinct.length===1?' distinct square class. ':' distinct square classes. '))+(same?t('两处平方类相同，不能重复计数。','The two square classes coincide.'):'');
  const seen=new Set();
  for(const row of r.rows){
   const inf=row.residue===null,have=row.disc!==null,dup=have&&seen.has(row.disc),tr=document.createElement('tr');
@@ -315,6 +329,11 @@ async function loadDoc(d,turn){
  const n=$('content');n.replaceChildren();setMode();
  $('where').textContent=t(...areas[d.group])+'   /   '+d.folders.join(' · ').toUpperCase()+'   /   '+d.path;
  $('perma').href=d.url;$('hash').textContent=d.sha256;
+ const save=$('save');
+ save.href='data:text/markdown;charset=utf-8,'+encodeURIComponent(d.raw);
+ save.download=d.path.split('/').pop();
+ $('branchName').textContent=d.folders.join(' · ').toUpperCase()+' / '+d.path;
+ $('origin').href=d.url;
  if(!raw){
   try {
     const body=await unpack(d.html);if(turn!==seq)return;
@@ -331,7 +350,7 @@ async function loadDoc(d,turn){
 }
 async function go(scroll=true){
  const turn=++seq;let key=location.hash.slice(1);
- if(key==='tools'){setPane(true);return}
+ if(key==='tools'){setPane(true);try{history.replaceState(null,'','#'+(selected||view))}catch(e){}return}
  let d=byId.get(key);
  if(selected!==key)raw=false;
  selected=d?d.id:'';
@@ -355,6 +374,7 @@ function lang(){
  go(false);if(wasOpen)setPane(true);
 }
 $('toggle').onclick=()=>setPane(!openIndex);
+$('jumpSearch').onclick=e=>{e.preventDefault();setPane(true)};
 $('lang').onclick=()=>{en=!en;try{localStorage.setItem('mrn-language',en?'en':'zh-Hans')}catch(e){}lang()};
 $('q').oninput=refresh;$('area').onchange=refresh;$('branch').onchange=refresh;
 $('q').onkeydown=e=>{if(e.key==='Enter'&&filtered.length){const hash='#'+filtered[0].id;if(location.hash===hash)go();else location.hash=hash}};

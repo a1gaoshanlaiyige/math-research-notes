@@ -1,0 +1,465 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[left=25mm,right=25mm,top=24mm,bottom=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Four small primes for Picard number one in Zheng's quartic K3 pencil},
+ pdfauthor={a1gaoshanlaiyige},pdfsubject={Algebraic geometry and arithmetic of K3 surfaces}}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\HH}{H^2_{\text{\'et}}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{\vspace{-10mm}Four small primes for Picard number one\\in Zheng's quartic K3 pencil}
+\author{a1gaoshanlaiyige}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an explicit sufficient condition for geometric Picard number one
+in a quartic K3 pencil of Zheng. It compares discriminant square classes
+at $5,7,11,13$ and certifies $2261$ of the $5005$ integer residue classes.
+Among reduced fractions ordered by height the test succeeds with density
+$221/576$. We tabulate the local polynomials, derive a point count including
+the coordinate strata, and check 154 of the 280 traces by direct enumeration.
+\end{abstract}
+
+\section{A test for a given parameter}
+Put $c=27/256$. For $t\in\QQ\setminus\{0,1\}$ consider the quartic
+\begin{equation}\label{pencil}
+ S_t:\qquad -x^4+x^3y+y^3z+z^3w=c^7t w^4\qquad\text{in }\PP^3.
+\end{equation}
+Zheng introduced this pencil in \cite[(1.1)]{zheng}. As explained
+after Theorem A there, only finitely many rational parameters are
+exceptional, but the proof does not determine them effectively.
+For an individual fraction one can use the following test.
+
+\begin{theorem}\label{main}
+Reduce $t$ in $\PP^1(\FF_p)$ for each prime below. An entry $r:D$
+assigns the signed square class $D$ to residue $r$. Ignore unlisted
+residues, including infinity when $p$ divides the reduced denominator. If at least two \emph{different} classes
+occur, then $\Pic(S_{t,\overline{\QQ}})=\ZZ h$, where $h$ is the hyperplane class.
+\end{theorem}
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{rl}
+\toprule
+$p$ & Residue and square class\\
+\midrule
+$5$ & $2:{-1}$\\
+$7$ & $2:{-7}\qquad 3:{-66}\qquad 4:{-2}$\\
+$11$ & $6:{-1}\qquad 7:{-129}\qquad 8:{-65}$\\
+$13$ & $3:{-187}\quad 5:{-329}\quad 8:{-13}\quad 9:{-3}\quad
+10:{-3}\quad 11:{-26}\quad 12:{-102}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For instance, $t=3$ gives $-66$ and $-187$. For $t=4/7$ skip $7$ and
+use $5$ and $13$, which give $-1$ and $-13$. At $t=182$, the two hits
+at $5$ and $11$ both give $-1$. This last comparison is inconclusive.
+
+We apply van Luijk's method \cite{vl} using the Artin--Tate formula
+as in \cite{ej}. The rows for $5,7$ recover the earlier test
+$t\equiv2,17,32\bmod 35$ for integral $t$. The four-prime calculation
+comes from the Chinese notes \cite{notes}. This revision includes every
+smooth residue, a height count and an extended direct check. The test
+does not determine the full exceptional set.
+
+\newpage
+\section{How the local data give the theorem}
+Fix $p\in\{5,7,11,13\}$ and $r\in\FF_p\setminus\{0,1\}$. Write $F$
+for geometric Frobenius on the primitive part of
+$\HH(S_{r,\overline{\FF}_p},\QQ_\ell(1))$, with $\ell\ne p$.
+
+\paragraph{Determinant and good reduction.}
+We recall Zheng's calculation \cite[Prop.~2.1]{zheng} to fix its
+normalization at these primes. Let $R_j(u,\lambda)$ denote the
+resultant of the partial derivatives of
+$u x_1^4+\sum_{i<j} x_i^3 x_{i+1}+\lambda x_j^4$.
+For $j\ge2$ and $u\ne0$, splitting off $x_1^2(4u x_1+3x_2)$ gives
+\[
+ R_j(u,\lambda)=R_{j-1}(0,\lambda)^2(4u)^{3^{j-1}}
+                  R_{j-1}(-c/u^3,\lambda),\qquad
+ R_1(u,\lambda)=4(u+\lambda).
+\]
+Here $R_j(0,\lambda)\ne0$ for $\lambda\ne0$ in characteristic greater
+than three. Indeed, if the first nonzero coordinate of a common zero is
+$x_i$ with $i<j$, its derivative forces $x_{i+1}=0$, and the next
+derivative forces $x_i^3=0$. If $i=j$, use $4\lambda x_j^3$.
+With $\lambda=-c^7 r$ the successive first coefficients are
+$-1,c,-c^{-2},c^7$. Modulo squares their contribution, including
+the terminal factor, is $(-1)c(-c^{-2})c^7(1-r)=c^6(1-r)$.
+Thus the resultant is nonzero and has square class $1-r$. This also gives smoothness in characteristic zero when
+$t\ne0,1$. In Saito's formula \cite[Thm.~3.5]{saito} the sign for a
+quartic surface is positive and the divided discriminant removes the
+square $4^{20}$. The twisted hyperplane class is fixed, so
+$\det F=\eps=\bigl(\frac{1-r}{p}\bigr)$.
+
+\paragraph{From traces to polynomials.}
+The pairing is orthogonal in dimension 21. The eigenvalues other
+than $\pm1$ occur in inverse pairs. The determinant therefore occurs
+as an eigenvalue and removing it leaves a reciprocal factor $Q$ of
+degree 20. Put
+\[
+ A_a=\#S_r(\FF_{p^a})-1-p^a-p^{2a},\qquad
+ \det(1-zF)=(1-\eps z)Q(z),\qquad Q(z)=z^{20}Q(z^{-1}).
+\]
+By the trace formula the power sums of the reciprocal roots of $Q$
+are $A_a/p^a-\eps^a$. Newton's identities through $a=10$ and
+reciprocity now determine $Q$. Section~3 reports the calculation,
+and Sections~4--5 give all the counting rules.
+
+\paragraph{Discriminants and specialization.}
+For every entry of Theorem~\ref{main}, $Q$ has no root of unity.
+On the full twisted group the determinant polynomial is
+$(1-z)(1-\eps z)Q(z)$. The two indicated eigenlines split off
+separately, since the hyperplane line is nondegenerate and $\eps$ is
+simple on its orthogonal complement. Over $\FF_{p^2}$ the fixed space
+has dimension two and never grows further. The Tate theorem for K3
+surfaces \cite[Cor.~2]{charles} gives geometric rank two, already
+attained over $\FF_{p^2}$. With $D$ the signed determinant of the
+N\'eron--Severi lattice over this field, Artin--Tate gives
+\[
+ p^2 Q(1)Q(-1)=-D\,\#\Br(S_{r,\FF_{p^2}})
+ \qquad\text{\cite[(2.2)]{as}}.
+\]
+Indeed the remaining factors for $F^2$ multiply to $Q(1)Q(-1)$,
+and $D<0$ by the index theorem. The finite Brauer group has square
+order \cite{llr}. Thus the geometric lattice has class $-Q(1)Q(-1)$,
+since a finite index changes its determinant by a square.
+
+If the characteristic zero geometric rank were greater than one,
+specialization preserving intersections \cite[Prop.~2.2]{vl} would give
+a rank-two sublattice of finite index at both primes. The two square
+classes would agree. Finally the K3 lattice is even, so $h^2=4$
+precludes divisibility of $h$ by any integer greater than one.
+This proves Theorem~\ref{main} subject to the finite calculations.
+
+\newpage
+\section{The local polynomials}
+The coefficient column gives $[z^i]pQ$ for $0\le i\le10$, in increasing
+order. In the last column a negative integer represents the square
+class of $-Q(1)Q(-1)$. Otherwise the column gives all cyclotomic
+factors of $Q$, with $\Phi_n$ denoting the $n$th cyclotomic polynomial.
+Only rows with negative integers are used.
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.09}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{rrcll}
+\toprule
+$p$ & $r$ & $\eps$ & Coefficients of $pQ$ through degree ten & Class or factors\\
+\midrule
+$5$ & $2$ & $+$ & $5,5,5,7,6,2,1,2,2,4,3$ & $-1$ \\
+$5$ & $3$ & $-$ & $5,0,5,-2,1,-4,-1,-1,-2,0,-2$ & $\Phi_{1}^2\Phi_{5}$ \\
+$5$ & $4$ & $-$ & $5,-5,0,6,-8,0,3,-4,1,3,-2$ & $\Phi_{1}^2\Phi_{2}^2\Phi_{6}$ \\
+\addlinespace[3pt]
+$7$ & $2$ & $-$ & $7,0,0,-2,-1,0,-4,-1,1,0,2$ & $-7$ \\
+$7$ & $3$ & $-$ & $7,0,7,-9,3,-10,4,-8,8,-4,12$ & $-66$ \\
+$7$ & $4$ & $+$ & $7,7,7,12,10,7,6,-2,-4,-7,-14$ & $-2$ \\
+$7$ & $5$ & $-$ & $7,-14,14,-16,17,-15,13,-13,11,-8,8$ & $\Phi_{1}^2$ \\
+$7$ & $6$ & $+$ & $7,7,0,-2,-2,-1,-1,-2,-3,3,8$ & $\Phi_{2}^2$ \\
+\addlinespace[3pt]
+$11$ & $2$ & $-$ & $11,-22,12,-6,12,-1,-12,4,5,-5,4$ & $\Phi_{1}^2$ \\
+$11$ & $3$ & $+$ & $11,11,13,7,7,6,4,7,5,10,6$ & $\Phi_{3}$ \\
+$11$ & $4$ & $-$ & $11,0,-3,-12,-8,1,8,14,6,-11,-12$ & $\Phi_{1}^2\Phi_{3}$ \\
+$11$ & $5$ & $-$ & $11,-11,17,-25,30,-35,30,-34,34,-28,30$ & $\Phi_{6}$ \\
+$11$ & $6$ & $-$ & $11,0,5,4,4,4,8,3,4,1,10$ & $-1$ \\
+$11$ & $7$ & $+$ & $11,22,25,19,19,25,30,28,26,34,38$ & $-129$ \\
+$11$ & $8$ & $+$ & $11,11,9,3,-6,-6,-5,-6,2,14,11$ & $-65$ \\
+$11$ & $9$ & $+$ & $11,22,43,57,73,89,103,120,128,132,133$ & $\Phi_{3}$ \\
+$11$ & $10$ & $-$ & $11,-11,4,-2,-5,7,3,-4,-3,6,-12$ & $\Phi_{1}^2$ \\
+\addlinespace[3pt]
+$13$ & $2$ & $+$ & $13,26,13,-11,-20,-7,16,36,27,-11,-32$ & $\Phi_{2}^2$ \\
+$13$ & $3$ & $-$ & $13,-26,26,-28,33,-37,28,-6,-4,4,-4$ & $-187$ \\
+$13$ & $4$ & $+$ & $13,13,0,-3,-5,14,14,13,6,-5,8$ & $\Phi_{2}^4$ \\
+$13$ & $5$ & $+$ & $13,13,26,15,14,9,6,13,16,26,27$ & $-329$ \\
+$13$ & $6$ & $-$ & $13,-26,39,-30,14,-2,-1,-12,25,-44,48$ & $\Phi_{1}^2\Phi_{3}\Phi_{6}$ \\
+$13$ & $7$ & $-$ & $13,0,13,-11,10,-22,8,-20,17,-17,18$ & $\Phi_{1}^2$ \\
+$13$ & $8$ & $-$ & $13,-26,26,-24,21,-22,19,-1,-10,15,-20$ & $-13$ \\
+$13$ & $9$ & $-$ & $13,0,0,9,4,-3,8,2,0,4,-2$ & $-3$ \\
+$13$ & $10$ & $+$ & $13,13,0,-4,-16,-18,-11,-16,6,27,24$ & $-3$ \\
+$13$ & $11$ & $+$ & $13,13,13,23,21,16,24,22,24,26,26$ & $-26$ \\
+$13$ & $12$ & $-$ & $13,0,0,-15,13,-4,5,-17,17,-13,10$ & $-102$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent
+To reproduce the coefficients without rational polynomial arithmetic,
+start with $C_0=1$ and use
+\[
+ C_i=-\frac1i\sum_{j=1}^i\big(A_j-(\eps p)^j\big) C_{i-j},
+ \qquad [z^i]pQ(z)=p^{1-i}C_i.
+\]
+We test each of the 28 rows for divisibility by monic $\Phi_n$
+using integer arithmetic. No order above 800 is needed, since
+$\varphi(n)^2\ge n/2$ by multiplication over prime powers and
+$\varphi(n)\le20$. In fact the largest candidate is 66. On the row
+$(7,3)$ one finds $-Q(1)Q(-1)=-1056/49$ and on $(13,3)$ one finds
+$-748/169$. Their classes are $-66$ and $-187$, respectively.
+
+The \href{https://a1gaoshanlaiyige.github.io/math-research-notes/k3/}{companion files}
+give all 280 traces, the exact rational special values on the selected
+rows, and the programs to regenerate both tables.
+
+\newpage
+\section{A count including the coordinate strata}
+Fix $q=p^a$, $M=q-1$ and the Teichm\"uller character $\omega$ on
+$\FF_q^\times$. For $0\le s<M$ define
+\[
+ \gamma=(27,-36,12,-4,1),\qquad r_j=[\gamma_j s]_M,\qquad
+ u_{jk}=\left\{\frac{p^k r_j}{M}\right\}
+ \quad(1\le j\le5,\ 0\le k<a),
+\]
+where brackets give the least nonnegative residue and braces the
+fractional part. Set
+\[
+ v(s)=\sum_{j,k}u_{jk},\quad G_s=\prod_{j,k}\Gamma_p(u_{jk}),\quad
+ b_s=\begin{cases}q& M\mid12s\text{ or }M\mid9s,\\1&\text{otherwise}.\end{cases}
+\]
+Here $\Gamma_p$ is Morita's gamma function. For $s\ne0$ and each $k$ the sum over
+$j$ is a positive integer, since $\sum_j\gamma_j=0$ and $r_5=s$.
+Thus $v(s)\ge a$ for $s\ne0$.
+
+\begin{proposition}\label{counter}
+For $S_r$ in~\eqref{pencil} the primitive trace satisfies
+\begin{equation}\label{trace}
+ M A_a=-q-\sum_{s=1}^{M-1} b_s(-1)^{v(s)}p^{v(s)-a}
+                       G_s\,\omega(c^7r)^s .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Partition projective points by the nonempty set $I$ of nonzero
+coordinates. List the monomials as $x^4,x^3y,y^3z,z^3w,w^4$, with
+coefficients $-1,1,1,1,-c^7r$, and let $J(I)$ index those active on
+this stratum. Detect the equation with an additive character
+$\psi$ induced by the trace to $\FF_p$. The zero additive parameter
+contributes $M^{|I|-1}/q$. For nonzero parameter expand each term using
+\[
+ \psi(u)=M^{-1}\sum_{j=0}^{M-1}g(\omega^{-j})\,\omega^j(u),\qquad
+ g(\chi)=\sum_{x\in\FF_q^\times}\chi(x)\psi(x).
+\]
+Summing over the parameter and the coordinates and dividing by $M$
+for projective scaling gives the multiplier $M^{|I|-|J|}/q$.
+Pad the inactive indices with zeros. The exponent matrix times the
+index vector and the sum of its coordinates must vanish modulo $M$.
+Starting at $r_5=s$, the equations for $w,z,y$ give in turn
+$-4s,12s,-36s$, and the sum gives $r_1=27s$. These also satisfy the
+equation for $x$. The coefficient signs contribute $\omega(-1)^{28s}=1$.
+
+By Gross--Koblitz \cite{gk,mc}, with the compatible choice of
+$\pi^{p-1}=-p$, the product of the active Gauss sums is
+$(-1)^{|J|}(-p)^{v(s)}G_s$. Here $g(1)=-1$ and $\Gamma_p(0)=1$.
+After multiplication by $M$, the sum of the stratum weights for
+$J_s=\{j:r_j\ne0\}$ is
+\[
+ W_s=\sum_{I:J(I)\supseteq J_s}(-1)^{|J(I)|}M^{1+|I|-|J(I)|}.
+\]
+If $s$ has additive order $d>1$, index $j$ vanishes exactly if
+$d\mid\gamma_j$. For $d\nmid108$ all indices are nonzero and $W_s=-1$.
+For $d\mid108$, summing over the fifteen nonempty masks gives $-q$
+for $d=2,3,4,6,9,12$ and $-1$ otherwise. For the zero index,
+$W_0+\sum_I M^{|I|}=q[M(1+q+q^2)-q]$. These polynomial identities
+are checked in the companion code by evaluation at six integers, as
+all degrees are at most five. The zero terms contribute
+$[W_0+\sum_I M^{|I|}]/q$ to $M\#S_r(\FF_q)$, so subtracting
+$M(1+q+q^2)$ yields~\eqref{trace}.
+\end{proof}
+
+\newpage
+\section{Two ways to reproduce the traces}
+\subsection*{Exact recovery from a short residue}
+By the Weil bound $|A_a|\le21q$. Take $N=p^e$ with $e=a+3$ for
+$p=5,7$ and $e=a+2$ for $p=11,13$. In either case $N>42q$.
+Since $M$ is a unit, the centered representative obtained from
+\eqref{trace} modulo $N$ recovers $A_a$ exactly. Lift the nonzero
+residue of $c^7r$ to its Teichm\"uller representative by raising any
+integer lift to $p^{e-1}$ modulo $N$.
+
+Put $B=p^{\lceil e/2\rceil}$. For $0\le j<B$ and $b\ge0$ use
+\begin{equation}\label{block}
+ \Gamma_p(j+bB)\equiv\Gamma_p(j)
+ \left[1+b\left(\Gamma_p(B)-1+
+ B\sum_{\substack{0<i<j\\p\nmid i}}i^{-1}\right)\right]\pmod N.
+\end{equation}
+Indeed $\Gamma_p(n)=(-1)^n\prod_{0<i<n,\ p\nmid i}i$ for positive
+integers. A complete block of length $p^m$ has signed unit product
+one modulo $p^m$, by inverse pairing. This gives periodicity modulo
+$p^m$ and extends the evaluation to $p$-adic inputs by continuity.
+In a block shifted by a multiple of $B$, the first-order correction to
+the complete unit product vanishes since the sum of the inverses of all
+units modulo $B$ is zero. Higher corrections vanish modulo $B^2$.
+The complete blocks contribute $\Gamma_p(B)^b$ and the partial block
+contributes the displayed sum. Since $B^2$ is divisible by $N$ and
+$\Gamma_p(B)\equiv1\bmod B$, this proves~\eqref{block}.
+
+The map $s\mapsto ps\bmod M$ permutes the factors and leaves the
+prime-field character value unchanged. Each orbit contributes its
+actual length times one term. Cyclic rotation of the $a$ base-$p$
+digits gives $v(s)=\sum_j s_p(r_j)/(p-1)$ with $s_p$ digit sum.
+After including the power of $p$ in $b_s$, terms of valuation at least
+$e$ vanish. The rest need only the remaining precision. In the serial
+program $N\le13^{12}$, $B\le13^6$ and $qB\le13^{16}<2^{64}$.
+Products of two general residues modulo $N$ use unsigned 128-bit arithmetic.
+
+\subsection*{An independent enumeration}
+The program builds $\FF_q$ by trying monic relations of degree $a$
+for $g$. It requires the powers of $g$ to visit each nonzero vector
+of the quotient ring exactly once before returning to one. Thus every
+nonzero element is invertible. In the chart $w=1$ the two summands at fixed $y$ are
+$x^3(y-x)$ and $z^3+y^3z$. For $y=0$ count their values directly.
+Otherwise write $y=g^{2m+j}$ for a generator $g$ and $j\in\{0,1\}$.
+With $x=yu$ and $z=g^{3m}v$, their sum becomes
+\[
+ y^4u^3(1-u)+g^{9m}(v^3+g^{3j}v).
+\]
+Count the values of the three unscaled polynomials once. Scaling just
+permutes the nonzero bins. For the two resulting histograms $L,R$,
+the contribution is $\sum_{\xi\in\FF_q}L(\xi)R(c^7r-\xi)$.
+Conjugate $y$ give equal counts. At infinity, $y=1$ gives one $z$
+for each $x$ and $y=0$ gives one more point. Thus the affine count
+minus $q^2$ is $A_a$.
+
+For $q\le400000$ this reproduces 154 traces, through degrees $8,6,5,5$
+at the four primes respectively. These computations use no gamma
+values or input traces. The other 126 traces use~\eqref{trace} only.
+
+\newpage
+\section{Coverage and height}
+There is a useful distinction between two hits and two different
+classes. The only value shared between primes is $-1$, at
+$(5,2)$ and $(11,6)$. Let $n_p$ be the number of allowed local
+residues, including all the entries of Theorem~\ref{main}. Put
+$k_p=1,3,3,7$ respectively and $m_p=n_p-k_p$. Among the
+$\prod_p n_p$ tuples the number accepted is
+\begin{equation}\label{census}
+ \prod_p n_p-\prod_p m_p-\sum_p k_p\prod_{l\ne p}m_l-m_7m_{13}.
+\end{equation}
+Indeed the three subtractions remove zero hits, exactly one hit, and
+two hits with the same class. The two entries of class $-3$ occur at the
+same prime, so they cannot both occur in a tuple.
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lrrrrr}
+\toprule
+Local set at $p$ & Total & None & One & Repeated & Accepted\\
+\midrule
+$\FF_p$ &5005&768&1952&24&2261\\
+$\PP^1(\FF_p)$ &8064&1575&3360&35&3094\\
+$\FF_p\setminus\{0,1\}$ &1485&96&408&8&973\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row counts integer classes modulo $L=5005$ by the Chinese
+remainder theorem and gives a density of $323/715$. The last row
+restricts to residues smooth in this model at every prime in the test.
+
+\begin{proposition}
+For $t=u/v$ in lowest terms with $v>0$, put $H(t)=\max(|u|,v)$.
+The proportion accepted among parameters of height at most $X$ is
+$221/576+O((\log X)/X)$ as $X\to\infty$.
+\end{proposition}
+\begin{proof}
+Each prescribed projective tuple is represented by
+$K=\prod_p(p-1)$ pairs modulo $L$. In $|u|\le X$, $1\le v\le X$,
+impose primitivity by M\"obius inversion. A common divisor $d$
+must be prime to $L$, and division by $d$ preserves the tuple.
+Counting the resulting rectangle in each residue class gives
+\[
+ \sum_{\substack{d\le X\\(d,L)=1}}\mu(d)K
+ \left(\frac{2X^2}{d^2 L^2}+O(X/d+1)\right)
+ =\frac{2KX^2}{L^2}\prod_{\ell\ \mathrm{prime},\,\ell\nmid L}
+     (1-\ell^{-2})+O(X\log X).
+\]
+The main term is positive and independent of the tuple. Omitting
+$t=0,1$ affects at most two fractions. The second row gives
+$3094/8064=221/576$.
+\end{proof}
+These counts measure the reach of this particular sufficient condition.
+They do not estimate the frequency of geometric Picard number one.
+
+\newpage
+\section*{Reproduction and scope}
+The companion package at
+\href{https://a1gaoshanlaiyige.github.io/math-research-notes/k3/}{\texttt{math-research-notes/k3}}
+includes the two counters and the tables. From the unpacked directory
+run the following commands with Python 3.10 or later. The last two
+commands also need a C++17 compiler with 128-bit unsigned integers.
+\begin{verbatim}
+  python3 Check.py 3 182 4/7
+  python3 Check.py --direct
+  python3 Check.py --recount
+\end{verbatim}
+The first command checks the stratum identities and reconstructs the
+tables and the census from the saved traces. The second compares the
+154 direct counts. The last recomputes all 280 traces from the
+Gross--Koblitz formula, including the largest field of size $13^{10}$.
+The defaults are serial. No external table of finite fields is required.
+
+\paragraph{Provenance.}
+The contributor participated in the research and verification of the
+AI-assisted Chinese notes~\cite{notes}. OpenAI Codex (GPT-6) prepared
+this English revision, including the height argument, the expanded
+polynomial table, the direct counter and the Python checks. The finite
+calculations assume the geometric inputs and the point-count formulas.
+The arguments have not been formally verified or externally refereed.
+No claim of priority is made.
+
+\begin{thebibliography}{10}\small\raggedright\setlength{\itemsep}{3pt}
+\bibitem{as}
+A. Auel and S. Shaikh.
+\href{https://math.dartmouth.edu/~auel/papers/docs/AS_refinedAT.pdf}{A
+cyclotomic Artin--Tate formula and sphere packing for K3 surfaces}, (2.2).
+\bibitem{charles}
+F. Charles. The Tate conjecture for K3 surfaces over finite fields.
+\href{https://arxiv.org/abs/1206.4002}{arXiv:1206.4002}.
+\bibitem{ej}
+A.-S. Elsenhans and J. Jahnel.
+\href{https://math.uni-paderborn.de/fileadmin-eim/mathematik/AG-Computeralgebra/Publications-elsenhans/det2m_r3.pdf}{On
+the computation of the Picard group for certain singular quartic surfaces},
+\S1.
+\bibitem{gk}
+B. H. Gross and N. Koblitz. \href{https://doi.org/10.2307/1971226}{Gauss sums and the $p$-adic $\Gamma$-function}.
+\emph{Ann. of Math.} (2) \textbf{109} (1979), 569--581.
+\bibitem{llr}
+Q. Liu, D. Lorenzini and M. Raynaud.
+\href{https://doi.org/10.1007/s00222-004-0403-2}{On the Brauer group of a surface}.
+\emph{Invent. Math.} \textbf{159} (2005), 673--676.
+See also the \href{https://arxiv.org/abs/1804.11158}{corrigendum}.
+\bibitem{mc}
+D. McCarthy.
+\href{https://dermotmccarthymath.github.io/publications/DiagHypDeformation.pdf}{The
+number of $\FF_q$-points on diagonal hypersurfaces with monomial deformation},
+Thm.~3.6.
+\bibitem{saito}
+T. Saito. The discriminant and the determinant of a hypersurface of
+even dimension. \href{https://arxiv.org/abs/1110.1717}{arXiv:1110.1717}.
+\bibitem{vl}
+R. van Luijk. K3 surfaces with Picard number one and infinitely many
+rational points. \href{https://arxiv.org/abs/math/0506416}{arXiv:math/0506416}.
+\bibitem{zheng}
+D. Zheng. The Hodge and Tate conjectures for a quartic K3 pencil.
+\href{https://hexagonmath.org/abs/2612.07734v1}{Hexagon 2612.07734v1}.
+\bibitem{notes}
+a1gaoshanlaiyige.
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/blob/425a24258f36c629645efccb7b634942deeb0a21/lefschetz-transfers/quartic-certificate.md}{Two-prime}
+and
+\href{https://github.com/a1gaoshanlaiyige/math-research-notes/blob/425a24258f36c629645efccb7b634942deeb0a21/lefschetz-transfers/zheng-residues.md}{four-prime}
+tests (in Chinese). \emph{Mathematical Research Notes}, December 2026
+supplement, \texttt{lefschetz-transfers}.
+\href{https://doi.org/10.5281/zenodo.25696114}{doi:10.5281/zenodo.25696114}.
+\end{thebibliography}
+\smallskip
+{\footnotesize \copyright\ 2026 a1gaoshanlaiyige.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\end{document}
