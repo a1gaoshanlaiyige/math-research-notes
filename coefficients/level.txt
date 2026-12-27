@@ -1,0 +1,9 @@
+(1, 1, 1)  s=1  primes=2,3,5  length=96  type=1  pieces/field=27
+(1, 1, 1)  s=2  primes=2,3,5  length=660  type=4  pieces/field=64
+(1, 1, 1)  s=3  primes=2,3,5  length=2610  type=10  pieces/field=125
+(1, 1, 2)  s=1  primes=2,3,5  length=300  type=1  pieces/field=48
+(1, 1, 2)  s=2  primes=2,3,5  length=2280  type=5  pieces/field=100
+(1, 1, 1, 1)  s=1  primes=2,3,5  length=3000  type=1  pieces/field=256
+(1, 0, 1)  s=2  primes=2,3,5  length=120  type=3  pieces/field=36
+(0, 0, 0)  s=2  primes=2,3,5  length=8  type=1  pieces/field=8
+24 component algebras. 1992 multiplication maps. All kernels as predicted.

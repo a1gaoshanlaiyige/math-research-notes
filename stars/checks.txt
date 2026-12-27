@@ -1,0 +1,11 @@
+ q        lower          upper      2q*lower/pi^2
+  3    0.632812500    0.974278579    0.384703869
+  5    0.599811637    0.697261861    0.607736250
+  7    0.504464836    0.544394070    0.715581640
+ 11    0.366825604    0.378258825    0.817678496
+ 51    0.092957375    0.093089764    0.960692232
+101    0.047890648    0.047908027    0.980172103
+501    0.009810572    0.009810717    0.996006850
+Fourier checks passed for all odd q from 3 to 501.
+Ordered chord tests passed: 48 cases.
+Maximum relative error in the quadratic coefficient: 2.493e-07

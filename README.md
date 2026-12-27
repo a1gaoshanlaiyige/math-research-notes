@@ -8,6 +8,14 @@
 
 *Research drafts, executable examples and Lean 4 proofs. Start with the [subject index](CATALOG.md) or the [verification record](REPRODUCE.md). The formal proofs cover the stated declarations only. The manuscripts have not been externally peer reviewed.*
 
+## [泛多项式乘积的系数理想及其普通幂](coefficients/README.md)
+
+三个泛一次多项式相乘。取涉及全部因子的分量，第一次幂时商的长度为 96，socle 维数为 1。换成平方，两个数变成 660 和 4。论文把这个现象推广到任意多个泛多项式和任意普通幂，给出子集交式，并用整数上的迹配对检测各分量的商类。[英文修订稿 · 14 页](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/coefficients-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#cvv-ordinary-power-intersection-proof)
+
+## [内接奇数阶标星最大周长的支撑函数界](stars/README.md)
+
+沿凸体边界选五点，隔一个点连一条边。与同周长圆盘相比，能画出的最长五角星会多出多少？对每个奇数阶 q，支撑函数给出一个定量下界，边界有角也适用。几何最佳系数随阶数增加渐近于 π²/(2q)。[英文修订稿 · 4 页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#odd-star-perimeter-mean-support-gap)
+
 ## [五组数学札记 · 系数理想、凸几何、球面能量和两项复核](studies/README.md)
 
 [Zenodo · 10.5281/zenodo.25698497](https://doi.org/10.5281/zenodo.25698497) · [检索全部 61 份材料](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html) · [校订与复算范围](studies/EDITORIAL.md) · [下载归档 ZIP](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/math-notes-studies-2026-12-28.zip)
