@@ -2,7 +2,7 @@
 
 **Ordinary powers of generic Gaussian ideals** · a1gaoshanlaiyige · 28 December 2026 (UTC+8)
 
-[阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/) · [PDF · 14 页](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/coefficients.pdf) · [LaTeX](coefficients.tex) · [BibTeX](coefficients.bib) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/coefficients-checks.zip) · [原始札记](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#cvv-ordinary-power-intersection-proof)
+[Hexagon · 2612.09676v1](https://hexagonmath.org/abs/2612.09676v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09676v1) · [阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/) · [PDF · 14 页](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/coefficients.pdf) · [LaTeX](coefficients.tex) · [BibTeX](coefficients.bib) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/coefficients-checks.zip) · [原始札记](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#cvv-ordinary-power-intersection-proof)
 
 令 $f_i$ 为正次数的泛一元多项式，所有系数相互独立。对非空子集 $S$，记 $C_S$ 为该子乘积的全部系数生成的理想，$d_S$ 为这组多项式的次数之和。对任意整数 $s\ge1$，文稿在交换底环上给出
 

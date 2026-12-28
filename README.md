@@ -1,8 +1,10 @@
 # 数学研究手稿 · Mathematical Research Notes
 
-[**论文与归档总页 · 7 篇预印本，42 页**](https://a1gaoshanlaiyige.github.io/math-research-notes/records/) · [离线合集 ZIP](https://a1gaoshanlaiyige.github.io/math-research-notes/records/preprints-2026-12.zip) · [9 条引用 · BibTeX](records/records.bib) · [RIS](records/records.ris) · [按版本引用](records/README.md)
+[**论文与归档总页 · 10 篇预印本，68 页**](https://a1gaoshanlaiyige.github.io/math-research-notes/records/) · [跨辑全文检索 · 981 份](https://a1gaoshanlaiyige.github.io/math-research-notes/records/find.html) · [论文 PDF 合辑](https://a1gaoshanlaiyige.github.io/math-research-notes/records/preprints-2026-12-r2.zip) · [完整离线包](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/download/studies-2026-12-28/complete-math-2026-12-28.zip) · [13 条引用 · BibTeX](records/records.bib) · [RIS](records/records.ris) · [按版本引用](records/README.md)
 
-[Zenodo 原稿归档](https://doi.org/10.5281/zenodo.25258015) · [检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
+Zenodo · [原稿归档](https://doi.org/10.5281/zenodo.25258015) · [五个研究目录](https://doi.org/10.5281/zenodo.25696114) · [五组数学札记](https://doi.org/10.5281/zenodo.25698497)
+
+[早期检索页与两仓快照下载](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/archive-2026-12-15) · [按问题读](guide/README.md) · [按学科查](CATALOG.md) · [复算记录](REPRODUCE.md) · [正文里的程序](COMPUTATIONS.md) · [早期分批记录](research-releases/README.md) · [BCK 与代表作选集](https://github.com/a1gaoshanlaiyige/bck-nonredundancy)
 
 这里收录 AI 辅助的独立数学研究。15 个方向、8 篇导读，12 月 15 日快照中的原文及配套说明共 **818 份**。上下篇、同题不同版本和复算说明分别计数。文稿未经外部同行评议，不主张优先权。
 
@@ -10,13 +12,19 @@
 
 ## [泛多项式乘积的系数理想及其普通幂](coefficients/README.md)
 
+[Hexagon · 2612.09676v1](https://hexagonmath.org/abs/2612.09676v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09676v1)
+
 三个泛一次多项式相乘。取涉及全部因子的分量，第一次幂时商的长度为 96，socle 维数为 1。换成平方，两个数变成 660 和 4。论文把这个现象推广到任意多个泛多项式和任意普通幂，给出子集交式，并用整数上的迹配对检测各分量的商类。[英文修订稿 · 14 页](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/coefficients/coefficients-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#cvv-ordinary-power-intersection-proof)
 
 ## [内接奇数阶标星最大周长的支撑函数界](stars/README.md)
 
+[Hexagon · 2612.09678v1](https://hexagonmath.org/abs/2612.09678v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09678v1)
+
 沿凸体边界选五点，隔一个点连一条边。与同周长圆盘相比，能画出的最长五角星会多出多少？对每个奇数阶 q，支撑函数给出一个定量下界，边界有角也适用。几何最佳系数随阶数增加渐近于 π²/(2q)。[英文修订稿 · 4 页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#odd-star-perimeter-mean-support-gap)
 
 ## [双中心化矩阵三次和的精确上界与稳定性](cubic/README.md)
+
+[Hexagon · 2612.09687v1](https://hexagonmath.org/abs/2612.09687v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09687v1)
 
 每行、每列的和都等于零，所有元素的平方和为 1。把元素逐个立方后相加，最大能有多大？只有 3 × 3 打破乘积公式。3 × 4 的最大值仍符合公式，但秩一、秩二都能取到。[英文修订稿 · 8 页](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/cubic-checks.zip) · [原稿](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#spherical-energy-cubic-constant-all-pair-counts)
 
@@ -123,6 +131,8 @@ python3 combinatorics/bck-erasure-lean/all/verify.py
 ## 版本和引用
 
 [Zenodo 增补 1.0.0 · DOI 10.5281/zenodo.25696114](https://doi.org/10.5281/zenodo.25696114) · [增补的 BibTeX](supplement/zenodo-25696114.bib) · [五个来源版本](supplement/COMMITS.tsv)
+
+The [bilingual collection](https://a1gaoshanlaiyige.github.io/math-research-notes/records/) lists ten Hexagon preprints and three Zenodo archives. [Search the original text](https://a1gaoshanlaiyige.github.io/math-research-notes/records/find.html) or [download the offline collection](https://github.com/a1gaoshanlaiyige/math-research-notes/releases/tag/studies-2026-12-28) with PDFs, source snapshots and verification materials.
 
 The [December supplement](supplement/README.md) preserves five complete research directories. The [offline reader](https://a1gaoshanlaiyige.github.io/math-research-notes/supplement/read.html) searches 84 new or revised texts. Cite the [English Cayley–Bacharach revision](picoco/README.md) and the [four-prime K3 test](k3/README.md) separately.
 

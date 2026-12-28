@@ -1,5 +1,47 @@
 TY  - UNPB
 AU  - a1gaoshanlaiyige
+TI  - Ordinary powers of generic Gaussian ideals
+PY  - 2026
+DA  - 2026/12/27
+PB  - Hexagon
+UR  - https://hexagonmath.org/abs/2612.09676v1
+M3  - Preprint
+AN  - hexagon:2612.09676v1
+N1  - Hexagon 2612.09676v1. Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16
+KW  - math.AC
+KW  - MSC 13A15
+ER  -
+
+TY  - UNPB
+AU  - a1gaoshanlaiyige
+TI  - Sharp cubic bounds and stability for doubly centered matrices
+PY  - 2026
+DA  - 2026/12/27
+PB  - Hexagon
+UR  - https://hexagonmath.org/abs/2612.09687v1
+M3  - Preprint
+AN  - hexagon:2612.09687v1
+N1  - Hexagon 2612.09687v1. Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16; Lean Lean 4.26.0
+KW  - math.CA
+KW  - MSC 15A45
+ER  -
+
+TY  - UNPB
+AU  - a1gaoshanlaiyige
+TI  - A support function bound for maximal perimeters of inscribed odd stars
+PY  - 2026
+DA  - 2026/12/27
+PB  - Hexagon
+UR  - https://hexagonmath.org/abs/2612.09678v1
+M3  - Preprint
+AN  - hexagon:2612.09678v1
+N1  - Hexagon 2612.09678v1. Contributor credit: a1gaoshanlaiyige. Text origin: Primarily AI-generated. Some parts of this contribution, but not all, have been checked and understood by a human. Declared AI tools: OpenAI Codex GPT-6; Python Software Foundation Python 3.12.16
+KW  - math.MG
+KW  - MSC 52A40
+ER  -
+
+TY  - UNPB
+AU  - a1gaoshanlaiyige
 TI  - The exact nilpotency-class threshold for the Ingleton inequality
 PY  - 2026
 DA  - 2026/12/27
@@ -116,6 +158,18 @@ DA  - 2026/12/27
 PB  - Zenodo
 UR  - https://doi.org/10.5281/zenodo.25696114
 DO  - 10.5281/zenodo.25696114
+M3  - Research archive
+ET  - 1.0.0
+ER  -
+
+TY  - GEN
+AU  - a1gaoshanlaiyige
+TI  - Mathematical Research Notes: Coefficient Ideals, Convex Geometry, Spherical Energy and Two Verification Studies (December 2026)
+PY  - 2026
+DA  - 2026/12/28
+PB  - Zenodo
+UR  - https://doi.org/10.5281/zenodo.25698497
+DO  - 10.5281/zenodo.25698497
 M3  - Research archive
 ET  - 1.0.0
 ER  -

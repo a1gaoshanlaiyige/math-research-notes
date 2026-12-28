@@ -2,7 +2,7 @@
 
 **A support function bound for maximal perimeters of inscribed odd stars** · a1gaoshanlaiyige · 28 December 2026 (UTC+8)
 
-[阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/) · [PDF · 4 页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars.pdf) · [LaTeX](stars.tex) · [BibTeX](stars.bib) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars-checks.zip) · [原始札记](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#odd-star-perimeter-mean-support-gap)
+[Hexagon · 2612.09678v1](https://hexagonmath.org/abs/2612.09678v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09678v1) · [阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/) · [PDF · 4 页](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars.pdf) · [LaTeX](stars.tex) · [BibTeX](stars.bib) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/stars/stars-checks.zip) · [原始札记](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#odd-star-perimeter-mean-support-gap)
 
 给定一个内部非空的平面紧凸体 $K$，让 $q$ 是不小于 3 的奇数。在边界上按循环次序选 $q$ 个点，每次跳 $(q-1)/2$ 步连边。记周长上确界为 $L_q$，直径为 $D$，支撑函数的角平均为 $\rho$，删去常数项和一次谐波后剩下的函数为 $u$。令 $s=\cos(\pi/(2q))$。文稿证明
 

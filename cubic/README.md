@@ -2,7 +2,7 @@
 
 **Sharp cubic bounds and stability for doubly centered matrices** · a1gaoshanlaiyige · 28 December 2026 (UTC+8)
 
-[阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/) · [PDF · 8 页](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/cubic.pdf) · [LaTeX](cubic.tex) · [BibTeX](cubic.bib) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/cubic-checks.zip) · [原始札记](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#spherical-energy-cubic-constant-all-pair-counts)
+[Hexagon · 2612.09687v1](https://hexagonmath.org/abs/2612.09687v1) · [平台 BibTeX](https://hexagonmath.org/api/bibtex/2612.09687v1) · [阅读页](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/) · [PDF · 8 页](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/cubic.pdf) · [LaTeX](cubic.tex) · [BibTeX](cubic.bib) · [复算包](https://a1gaoshanlaiyige.github.io/math-research-notes/cubic/cubic-checks.zip) · [原始札记](https://a1gaoshanlaiyige.github.io/math-research-notes/studies/read.html#spherical-energy-cubic-constant-all-pair-counts)
 
 设实矩阵 $A$ 为 $k\times m$，其中 $2\le k\le m$。每一行、每一列的和均为零，且 $\sum A_{ij}^2=1$。记
 
