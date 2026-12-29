@@ -1,3 +1,61 @@
+# 数论之外 · 第十四轮　十维主环面丛的共同核与第四列杯积
+
+2026-12-30　|　[共同核](toral-rank/UNIFORM2.md)　·　[多重收缩](toral-rank/POWERS14.md)　·　[中央区间](toral-rank/BALANCE.md)　·　[分块杯积](toral-rank/WINDOWBLOCK.md)　·　[显式比例](toral-rank/SHARP.md)
+
+**研究稿，尚未外审。** 设 $T^u\to X\to B$ 为主环面丛，底空间为连通有限 CW 复形，满足十维有理 Poincaré 对偶及 $H^1(B;\mathbb Q)=0$。取
+$$
+ n=b_2(B),\qquad \ell=b_4(B),\qquad h=2b_3(B)+b_5(B),\qquad b(X)=\dim H^*(X;\mathbb Q).
+$$
+以下关于 $b(X)$ 的界允许任意陈类秩。$n$ 是底空间的第二 Betti 数，独立陈类的个数可能更小。一般情形仍然开放。按独立秩逐一覆盖的结果仍见[秩 55 总稿](toral-rank/WIDE55.md)。
+
+## 第四列给出的下界
+
+令 $n\to\infty$。考虑 $w\in H^2(B;\mathbb C)$ 在第四列的对称双线性型 $\mu(w)(x,y)=\int_B wxy$，其中 $x,y\in H^4(B;\mathbb C)$。若整个矩阵族同时分块，称第 $j$ 块的方向数 $d_j$ 为 $w$ 到该块的线性映射的秩。不同块可以使用不同方向。下表各行单独使用，均不限制 $h$。
+
+| 条件 | 下界 |
+|---|---|
+| $\ell=o(\sqrt n)$ | $\liminf b(X)/2^u\ge13.71$ |
+| $\limsup\ell/\sqrt n\le17.9$ | 最终 $b(X)>1.01\cdot2^u$ |
+| 所有 $d_j\le10$，例如同时分成至多四维的对称块 | $\liminf b(X)/2^u\ge1.261$ |
+| 除去总源维数至多 $(1/5+o(1))\sqrt n$ 的例外块，其余 $d_j\le10$ | $\liminf b(X)/2^u>1.020$ |
+
+[中央区间稿](toral-rank/BALANCE.md)用第五列的对称平移消去第二列杯积的未知分布。[分块稿](toral-rank/WINDOWBLOCK.md)再将每块的外次数秩与二项分布卷积。第 5、6 节处理矩形块、过滤的秩损失及不同方向数的混合情形。只有块三角形式时，必须额外检查秩损失。
+
+## 任意方向空间的共同核
+
+对独立秩 $r$ 的部分，记其总上同调为 $H$，$L=\dim H$，$\beta=b(B)2^r/L$。若 $D\to\infty$ 且 $\log\beta=o(D)$，则
+$$
+ \sup_{\dim A=D}\frac1L\dim\bigcap_{\xi\in A}\ker(I_\xi|_H)=o(1).
+$$
+[证明](toral-rank/UNIFORM2.md)先裂出低列和对偶高列中的自由直和项，再消去微扰矩阵的非对角块。这样去掉了第十三轮界中的永久页第四列损失。[定量推广](toral-rank/POWERS14.md)允许把单次收缩换成全部长度为 $j$ 的收缩乘积，并允许 $j$ 缓慢增长。这个结论本身不推出 $L\ge2^r$。
+
+## 有限起点
+
+[显式比例稿](toral-rank/SHARP.md)给出的若干充分条件如下。任一行都推出 $b(X)>(1+4\cdot10^{-6})2^u$。
+
+| $n$ 的下界 | $h/n$ 的范围 |
+|---:|---|
+| $6$ | $\ge14250$ |
+| $5000$ | $\le0.0015$ |
+| $10^6$ | $\le0.00168$ |
+| $10^{10}$ | $\le0.00174$ 或 $\ge13800$ |
+
+完整表及新常数 $\gamma=0.002343$ 见该稿。旧稿中相同比例 $h/n\le0.0015$ 和相同严格余量的[显式起点](toral-rank/LIMIT10.md)为 $10^{10}$。
+
+## 复算与阅读
+
+在仓库根目录运行以下命令，只需 Python 标准库。
+
+~~~sh
+python3 -S -B beyond-arithmetic/verify_pd10_round14.py
+~~~
+
+[总入口](verify_pd10_round14.py)依次运行五份有限检验，核对外代数计数、同伦公式、小矩阵、二项卷积、比例表及余量。它们不能核验谱序列、过滤分裂和全部渐近论证。[另附 gln 阅读笔记](toral-rank/GLN14.md)，说明命题与证明入口的差异，以及子空间距离如何用于比较第四列。未运行该项目的 Lean 验证。
+
+以下保留历轮索引，数值按各轮进度记录。
+
+---
+
 # 数论之外 · 独立秩 55、任意方向的收缩与两端比例
 
 2026-12-30　|　[秩 55 总稿](toral-rank/WIDE55.md)　·　[任意方向的收缩](toral-rank/UNIFORM.md)　·　[连续渐近界](toral-rank/LIMIT.md)　·　[显式起点](toral-rank/LIMIT10.md)
