@@ -1,3 +1,56 @@
+# 数论之外 · 十维主环面丛的独立秩 52、53 与 91
+
+2026-12-30　|　[矩形估计](toral-rank/WIDE.md)　·　[秩 53 的最后一支](toral-rank/EDGE53.md)　·　[两个奇次类](toral-rank/EIGHT91.md)　·　[不限制陈类秩的估计](toral-rank/THRESHOLD.md)
+
+**研究稿，尚未外审。** 设 $T^u\to X\to B$ 为主环面丛，底空间是连通有限 CW 复形，满足十维有理 Poincaré 对偶和 $H^1(B;\mathbb Q)=0$。写 $a$ 为陈类的有理秩，$b(X)$ 为总有理 Betti 数，并记
+$$
+ (n,m,\ell,2k)=(b_2,b_3,b_4,b_5)(B),\qquad h=2(m+k).
+$$
+
+## 一般独立秩
+
+本组笔记给出 $a=52,53$ 两个秩的严格不等式。结合前稿，得到以下候选结论。
+$$
+ \boxed{a\le53\ \Longrightarrow\ b(X)\ge2^u,\qquad
+ 25\le a\le53\ \Longrightarrow\ b(X)>2^u.}
+$$
+[独立化](toral-rank/EIGHT.md)保证右端用的是环面维数 $u$。不要求所有陈类独立。
+
+| 覆盖范围 | 秩 52 | 秩 53 |
+|---|---|---|
+| $h=0$ | [纯偶取等条件](toral-rank/MODULES.md) | [同一条件](toral-rank/MODULES.md) |
+| $h=2$ | [逐次乘法](toral-rank/PAIRS.md) | [中点估计](toral-rank/MIDPOINTS.md) |
+| 公共乘法界及 $h=4$ | [矩形与截断外幂](toral-rank/WIDE.md)，14 份 | [同稿](toral-rank/WIDE.md)，14 份 |
+| $h\ge6,\ k\le2$ | [余各向同性像](toral-rank/FINITE52.md)，36 份 | [六个坐标泛函](toral-rank/FINITE53.md)，37 份，另有[超平面上的核](toral-rank/EDGE53.md)，10 份 |
+| $k\ge3$ | [非退化商](toral-rank/MOVING52.md)，34 份 | [第三列增长与收缩](toral-rank/MOVING53.md)，69 份 |
+| 新整数证书总数 | 84 | 130 |
+
+秩 53 最后待处理的一个分支有 $n=53,m=k=2,\ell=141$ 或 $142$。取一般的 11 维方向空间和 7 个二次乘法元，先排除乘积核有 7 维或更多。把方向空间限制到一般超平面，若核仍至少二维，微分求值映射可知其中每个张量的秩至多四，因而又被已证的约束排除。这样得到 70 个乘积中的至少 69 个独立，足以完成交换迹估计。整组证书中读数最紧的一份实际在 $m=k=6$。
+
+## 两个奇次类与大秩范围
+
+[八个乘法元](toral-rank/EIGHT91.md)另给出 $h=2,\ a=91$ 时 $b(X)>2^u$ 的候选证明，含 33 份证书。这里单列秩 91，本次脚本没有从头检查所有更小秩。
+
+[加权缩放与起始秩](toral-rank/THRESHOLD.md)不限制 $a$。下列任一行推出 $b(X)>(1+10^{-6})\,2^u$。
+
+| 第二 Betti 数 | 奇次总维数 |
+|---|---|
+| $n\ge6$ | $h\le0.0011n$ 或 $h\ge17000n$ |
+| $n\ge150000$ | $h\le0.0014n$ |
+| $n\ge10^6$ | $h\le0.00145n$ |
+
+## 核验
+
+在仓库根目录运行以下命令。复算仅需 Python 标准库。
+
+~~~sh
+python3 -S -B beyond-arithmetic/verify_pd10_53.py
+~~~
+
+程序重建 247 份整数证书的约束并核对四组常数。证书中的严格读数用于排除反设，不能充当所有实际主丛的统一超额。代码未形式化证明几何引理、分支完备性或所引前稿。一般独立秩 54 及以上仍有未覆盖的情形。以下保留历史各轮的原始索引和当时的进度记录。
+
+---
+
 # 数论之外 · 第九轮研究笔记
 
 2026-12-28　|　[秩 51 分支汇总](toral-rank/FOUR51.md)　·　[四方向估计](toral-rank/CASCADE.md)　·　[大秩估计](toral-rank/TWOSTEP.md)　·　[方向子空间](toral-rank/DIRECTION.md)　·　[复算入口](verify_round9.py)
