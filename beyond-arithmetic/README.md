@@ -1,3 +1,77 @@
+# 数论之外 · 第十六轮　宽矩阵的秩与十维主环面丛
+
+2026-12-30　|　[分组自由性](toral-rank/FREE16.md)　·　[有环矩阵](toral-rank/GRAPH16.md)　·　[子空间上的三角化](toral-rank/FILTER16.md)　·　[第四列的秩曲线](toral-rank/CENTRAL16.md)　·　[比例界](toral-rank/COUPLE16.md)
+
+**研究稿，尚未外审。** 设 $T^u\to X\to B$ 为主环面丛，底为连通有限 CW 复形，满足十维有理 Poincaré 对偶及 $H^1(B;\mathbf Q)=0$。记
+$$
+ n=b_2(B),\qquad s=b_5(B),\qquad h=2b_3(B)+s,\qquad b(X)=\dim H^*(X;\mathbf Q).
+$$
+下面关于 $b(X)$ 的充分条件均允许任意陈类秩。关于收缩矩阵的命题会明确所用的陈类空间。
+
+## 一个能算出极限的宽矩阵
+
+在独立化后的丛上，记 $W$ 为独立陈类空间，$H$ 为总上同调，$L=\dim H$，$\beta=b(B)2^{\dim W}/L$。沿 $\xi\in W^*$ 的一次收缩记为 $I_\xi$。取 $2k$ 个线性无关的方向 $\xi_i,\zeta_i$，令
+$$
+ M_k:H^{\oplus k}\longrightarrow H^{\oplus k},
+ \qquad (M_k v)_i=I_{\xi_i}v_i+I_{\zeta_i}v_{i+1},
+ \qquad v_{k+1}=v_1 .
+$$
+若 $k\to\infty$ 且 $\log\beta=o(k)$，则[有环矩阵稿第 5 节](toral-rank/GRAPH16.md)给出
+$$
+ \boxed{\displaystyle\lim_{k\to\infty}\frac{\operatorname{rank}M_k}{kL}=\frac23 .}
+$$
+在 $2k$ 元自由外代数上，有限 $k\ge2$ 的精确比值为 $\frac23(1-4^{-k})$。证明先把单项式基上的矩阵拆成路径，数出核的维数。实际丛上先切成有界大小的路径块，再令块长趋于无穷。若另有固定个数的新独立方向带任意矩阵系数，仍有下极限 $\ge2/3$。同稿第 1 节给出一般固定度数正则二部图的下界。
+
+这一步依赖[分组自由性稿](toral-rank/FREE16.md)。取 $m$ 个预先指定的方向组，每组固定 $a$ 个方向，全部 $ma$ 个方向线性无关。若 $m\to\infty$ 且 $\log\beta=o(m)$，则各组顶乘积 $T_j$ 满足
+$$
+ \frac1{mL}\sum_{j=1}^m\operatorname{rank}T_j\longrightarrow2^{-a}.
+$$
+因而除 $o(m)$ 组外，各组都有余维 $o(L)$ 的自由直和项。不同组可以用不同的分解。最需要复核的是该稿第 4 至 6 节从常数项到两步核与余核的比较。
+
+## 两种不依赖上述自由性证明的十维判据
+
+**只在子空间上检验平方。** 令 $P\subset H^2(B;\mathbf C)$ 的余维为 $o(n/\log^2 n)$。若杯积的对偶映到 $\operatorname{Sym}^2P^*$ 后包含 $k$ 个线性无关的一次形式各自的平方，且 $k\ge h+\varepsilon n$，固定 $0<\varepsilon\le1$，则对充分大的 $n$，
+$$
+ b(X)>(1+\varepsilon/12)2^u .
+$$
+[过滤稿](toral-rank/FILTER16.md)通过外指标个数分层，允许余下方向带任意系数，并给出有限参数检验。
+
+**只看奇次比例。** [比例界稿](toral-rank/COUPLE16.md)把连续估计中的 $\gamma$ 从 $0.002868$ 提高到 $0.00318$。下表任一行都推出 $b(X)>(1+4\cdot10^{-6})2^u$。
+
+| $n$ 的下界 | $h/n$ 的范围 |
+|---:|---|
+| $6$ | $\ge10300$ |
+| $5000$ | $\le0.00214$ |
+| $10^4$ | $\le0.00223$ |
+| $10^5$ | $\le0.00230$ |
+| $10^6$ | $\le0.00233$ |
+| $10^7$ | $\le0.00235$ |
+| $10^{10}$ | $\le0.00236$ 或 $\ge10150$ |
+| 充分大 | $\le0.002374$ 或 $\ge10100$ |
+
+## 仍可能逼近等号的情形
+
+设 $n\to\infty$，补齐陈类后的归一化总 Betti 数 $b\le1.01$。记 $d$ 为单个二次类从第四次到第六次的最大乘法秩，$v$ 为同一杯积与自由外代数收缩配对后的总秩除以 $2^n$。[第四列稿](toral-rank/CENTRAL16.md)给出
+$$
+ d>v/2+4.24+1.30\,s/n
+$$
+对充分大项成立，并在 $s/n\to\infty$ 时给出次阶限制。证明保留第四列逐次秩的折线，在正态权重下控制它与二次函数的积分误差。
+
+尚未处理全部宽矩阵，也没有证明一般十维底的环面秩猜想。一个具体的后续问题是，对边标签独立的三正则二部图，能否在没有小块分解时也把实际秩与自由模型的差控制到 $o(kL)$。
+
+## 复算
+
+在仓库根目录运行[第十六轮总入口](verify_pd10_round16.py)，只需 Python 标准库。
+
+~~~sh
+python3 -E -S -B beyond-arithmetic/verify_pd10_round16.py
+~~~
+
+五项检查覆盖两步比较的符号、过滤商、有限环与正则图、正态积分界和代入计数。小矩阵的部分消元在 $\mathbf F_{101}$ 上进行。有限复算不构成对一般证明的形式化验证。
+
+---
+
+
 # 数论之外 · 第十五轮　第四列的秩、非分块扰动与成组收缩
 
 2026-12-30　|　[中央符号](toral-rank/MOMENT15.md)　·　[矩阵扰动](toral-rank/PERTURB15.md)　·　[切片秩](toral-rank/SLICE15.md)　·　[成组收缩](toral-rank/JOINT15.md)　·　[比例界](toral-rank/SUBSTITUTE15.md)
