@@ -1,3 +1,53 @@
+# 数论之外 · 独立秩 55、任意方向的收缩与两端比例
+
+2026-12-30　|　[秩 55 总稿](toral-rank/WIDE55.md)　·　[任意方向的收缩](toral-rank/UNIFORM.md)　·　[连续渐近界](toral-rank/LIMIT.md)　·　[显式起点](toral-rank/LIMIT10.md)
+
+**第十三轮研究稿，尚未外审。** 设 $T^u\to X\to B$ 为主环面丛，底空间为连通有限 CW 复形，满足十维有理 Poincaré 对偶与 $H^1(B;\mathbb Q)=0$。记 $a$ 为陈类的有理秩，$n=b_2(B)$，$h=2b_3(B)+b_5(B)$ 为奇次总维数，$b(X)$ 为总有理 Betti 数。
+
+## 独立秩 55
+
+本次给出 $a=55$ 时 $b(X)>2^u$ 的候选证明，允许任意奇次维数。结合此前各稿，得到
+$$
+ \boxed{\quad a\le55\Longrightarrow b(X)\ge2^u,\qquad
+ 25\le a\le55\Longrightarrow b(X)>2^u.\quad}
+$$
+
+| 研究稿 | 主要步骤 | 本次证书 |
+|---|---|---:|
+| [总稿与公共约束](toral-rank/WIDE55.md) | 独立乘积矩形、交换迹及 $h=4$ | 14 |
+| [小中次维数](toral-rank/FINITE55.md) | 根基方向及多个矩形之间的推理顺序 | 82 |
+| [端点](toral-rank/EDGE55.md) | 逐步限制乘积像，得到 80 个独立乘积 | 11 |
+| [较大中次维数](toral-rank/MOVING55.md) | 二次系数平面、几乎满射的根基方向 | 142 |
+
+[前缀引理](toral-rank/PREFIX55.md)给出本次用到的一条一般线性代数估计。若不能找到指定尺寸的独立乘积矩形，就能选出一个有序基，让前 $i$ 个向量之间的乘法关系在这 $i$ 项内延拓。对应的切空间乘积落在前 $i$ 项的像中。对 $10\times8$ 矩形的失败分支，这一改进在核张量秩为 3 时尤其有用。
+
+## 不限制陈类秩的估计
+
+令 $E=2+2n+2b_4(B)$。[连续界](toral-rank/LIMIT.md)将外侧五个杯积块作为一个矩阵族，给出依赖 $b_2,b_3,b_4,b_5$ 的渐近下界。[常数复核](toral-rank/LIMIT10.md)给出
+$$
+ n\ge10^{10},\qquad h\le0.0015n\ \text{或}\ h\ge16000n
+ \quad\Longrightarrow\quad b(X)>(1+4\cdot10^{-6})2^u .
+$$
+当 $h=o(n)$ 或 $h/n\to\infty$ 且 $n\to\infty$ 时，比值 $b(X)/2^u$ 的下极限分别至少为 $1600000/1598791$ 和 $400000/399597$。此前的[阈值表](toral-rank/THRESHOLD.md)在较窄区间有较小起点。若 $E=h$，连续界中的分子为零，一般问题仍未解决。
+
+[联合收缩稿](toral-rank/UNIFORM.md)独立于上述比例估计。对独立部分记 $L$ 为总 Betti 数，$F_4$ 为主丛谱序列永久页第四列的总维数，$\beta=b(B)2^a/L$。当 $D\to\infty$ 且 $\log\beta=o(D^{1/3})$ 时，沿任一 $D$ 维方向空间的共同收缩核至多为 $F_4+o(L)$。这个结论允许指定方向空间。
+
+## 复算
+
+在仓库根目录运行以下命令。前两项使用同一套不等式生成代码，分别以逐项下整和原坐标通分核对 249 份证书。后三项核对有限计数与常数。
+
+~~~sh
+python3 -S -B beyond-arithmetic/verify_pd10_55.py
+python3 -S -B beyond-arithmetic/toral-rank/raw55_check.py
+python3 -S -B beyond-arithmetic/toral-rank/uniform_check.py
+python3 -S -B beyond-arithmetic/toral-rank/limit_check.py
+python3 -S -B beyond-arithmetic/toral-rank/limit10_check.py
+~~~
+
+上述复算只需 Python 标准库。可选搜索程序使用浮点优化，运行时会重写相应证书。证书余量只适用于所在反设。谱序列、矩阵代入与分支覆盖仍需人工审核。以下保留前稿索引，各项范围按当时进度记录。
+
+---
+
 # 数论之外 · 独立秩 54 与两个奇次类下的秩 108
 
 2026-12-30　|　[秩 54 总稿](toral-rank/WIDE54.md)　·　[秩 54 端点](toral-rank/EDGE54.md)　·　[秩 108](toral-rank/PAIRED108.md)
