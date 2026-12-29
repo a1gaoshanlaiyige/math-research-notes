@@ -1,3 +1,65 @@
+# 数论之外 · 第十五轮　第四列的秩、非分块扰动与成组收缩
+
+2026-12-30　|　[中央符号](toral-rank/MOMENT15.md)　·　[矩阵扰动](toral-rank/PERTURB15.md)　·　[切片秩](toral-rank/SLICE15.md)　·　[成组收缩](toral-rank/JOINT15.md)　·　[比例界](toral-rank/SUBSTITUTE15.md)
+
+**研究稿，尚未外审。** 设 $T^u\to X\to B$ 为主环面丛，底空间为连通有限 CW 复形，满足十维有理 Poincaré 对偶与 $H^1(B;\mathbb Q)=0$。记
+$$
+ n=b_2(B),\quad m=b_3(B),\quad \ell=b_4(B),\quad
+ s=b_5(B),\quad h=2m+s,\quad b(X)=\dim H^*(X;\mathbb Q).
+$$
+下述总 Betti 数估计允许任意陈类秩。$n$ 与独立陈类的个数是两个参数。
+
+## 无须分块的两条判据
+
+当 $n$ 充分大时，[中央符号稿](toral-rank/MOMENT15.md)给出
+$$
+ \boxed{\ell\le32.28\sqrt n\quad\text{或}\quad s\ge 2n+2m-21.10\sqrt n
+ \quad\Longrightarrow\quad b(X)>1.01\cdot2^u .}
+$$
+第一条将上轮的 $17.9$ 提高到 $32.28$，不限制奇次维数。第二条不限制 $\ell$，例如 $h=2n$ 时只需 $m\le5.27\sqrt n$。证明保留第四列的入射和出射秩，按中央外次数两边分别取符号，并比较删方向前后的两列核。尚未给出这两条判据的显式起点。
+
+## 第四列矩阵族
+
+令 $W=H^2(B;\mathbb C)$，$E=H^4(B;\mathbb C)$，记 $\mu(w)(x,y)=\int_B wxy$。以下是 $n\to\infty$ 时两种独立的充分条件。
+
+* [任意线性扰动](toral-rank/PERTURB15.md)。若 $\mu=\mu_0+\Delta$，其中 $\mu_0$ 可同时分块，每块用至多 10 个方向，而 $\max_{w\in W}\operatorname{rank}\Delta(w)=o(\sqrt n)$，则 $\liminf b(X)/2^u\ge1.26129$。扰动可以连接所有块。证明用两个核模去其交后的维数之差，对比它们在中央区间两侧的变化。
+* [方向子空间与切片秩](toral-rank/SLICE15.md)。若 $\mu:W\otimes E\to E^*$ 的复切片秩至多为 $\lfloor\log_2 n-\tfrac32\log_2\log_2 n\rfloor+4$，则 $\liminf b(X)/2^u\ge1.589$。同稿还给出在余维约为 $\log_2 n$ 的任意子空间上，第四列外收缩秩必须满足的下界。
+
+## 只取每组内部的收缩乘积
+
+在独立秩 $r$ 的部分上，记 $H$ 为总上同调，$L=\dim H$，$\beta=b(B)2^r/L$。取 $k$ 组方向，每组固定 $a$ 个，全部 $ka$ 个方向线性独立。若 $k\to\infty$ 且 $\log\beta=o(k)$，则[成组收缩稿](toral-rank/JOINT15.md)给出
+$$
+ \dim\bigcap_{i=1}^k\ker(I_{\xi_{i1}}\cdots I_{\xi_{ia}})=o(L).
+$$
+每组只需一个乘积。因此由这些一次收缩组成的 $k\times a$ 矩阵在 $H^a\to H^k$ 上的秩至少为 $(1-o(1))aL$，这里幂表示直和份数。该稿允许列数缓慢增长，尚未覆盖一般宽矩阵。
+
+## 有显式起点的奇次比例
+
+[矩阵代入稿](toral-rank/SUBSTITUTE15.md)将连续界中的 $\gamma$ 从 $0.002343$ 提高至 $0.002868$。下表任一行都给出 $b(X)>(1+4\cdot10^{-6})2^u$。
+
+| $n$ 的下界 | $h/n$ 的范围 |
+|---:|---|
+| $6$ | $\ge11600$ |
+| $5000$ | $\le0.0018$ |
+| $10^4$ | $\le0.0019$ |
+| $10^5$ | $\le0.002$ |
+| $10^6$ | $\le0.00205$ |
+| $10^7$ | $\le0.0021$ |
+| $10^{10}$ | $\le0.00213$ 或 $\ge11250$ |
+| 充分大 | $\le0.00214$ 或 $\ge11200$ |
+
+## 复算与范围
+
+在仓库根目录运行[第十五轮总入口](verify_pd10_round15.py)，只需 Python 标准库。
+
+~~~sh
+python3 -S -B beyond-arithmetic/verify_pd10_round15.py
+~~~
+
+五份程序检查有理数余量、方向限制、单项式计数、有限域矩阵和二项分布平移。一般模型、过滤与极限论证仍需数学审阅。尚未解决一般十维情形。按独立秩逐一覆盖的结果仍见[秩 55 总稿](toral-rank/WIDE55.md)。以下保留旧稿索引，范围以各轮当时的结论为准。
+
+---
+
 # 数论之外 · 第十四轮　十维主环面丛的共同核与第四列杯积
 
 2026-12-30　|　[共同核](toral-rank/UNIFORM2.md)　·　[多重收缩](toral-rank/POWERS14.md)　·　[中央区间](toral-rank/BALANCE.md)　·　[分块杯积](toral-rank/WINDOWBLOCK.md)　·　[显式比例](toral-rank/SHARP.md)
