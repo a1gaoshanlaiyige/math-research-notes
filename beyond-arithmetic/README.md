@@ -1,3 +1,43 @@
+# 数论之外 · 独立秩 54 与两个奇次类下的秩 108
+
+2026-12-30　|　[秩 54 总稿](toral-rank/WIDE54.md)　·　[秩 54 端点](toral-rank/EDGE54.md)　·　[秩 108](toral-rank/PAIRED108.md)
+
+**工作稿，尚未外审。** 设 $T^u\to X\to B$ 为主环面丛，底空间是连通有限 CW 复形，满足十维有理 Poincaré 对偶与 $H^1(B;\mathbb Q)=0$。记 $a$ 为陈类在有理上同调中张成空间的维数，$h=\dim H^{\rm odd}(B;\mathbb Q)$，$b(X)=\dim H^*(X;\mathbb Q)$。
+
+本次给出 $a=54$ 以及 $a=108,\ h=2$ 两种情形下 $b(X)>2^u$ 的候选证明。结合本分支前稿，一般范围推进为
+$$
+ \boxed{\quad a\le54\Longrightarrow b(X)\ge 2^u,\qquad
+ 25\le a\le54\Longrightarrow b(X)>2^u.\quad}
+$$
+$a=108$ 一项单独成立。本次没有复验 $h=2$ 时从 92 到 107 的各个秩，也没有得到所有更大秩的一般结论。
+
+| 研究稿 | 主要步骤 | 新证书 |
+|---|---|---:|
+| [公共界及分支覆盖](toral-rank/WIDE54.md) | 秩 54 的独立乘积矩形与 $h=4$ | 14 |
+| [$b_5(B)\le4$ 的主要分支](toral-rank/FINITE54.md) | 根基方向上的收缩和拉格朗日像 | 42 |
+| [最后一个乘法类型](toral-rank/EDGE54.md) | 同时分解第三页第二列与第三页微分的核 | 11 |
+| [$b_5(B)\ge6$](toral-rank/MOVING54.md) | 不同外次数共用一张局部秩表 | 81 |
+| [两个奇次类](toral-rank/PAIRED108.md) | 秩 108 的对偶总次数与坐标排列平均 | 25 |
+
+在总 Betti 数下界失败的反设下，秩 54 最后一个乘法类型可缩到 $(b_2,b_3,b_4,b_5)=(54,2,144,4)$。在这一支，二次乘法中能选出十个陈类方向和七个二次类，使 70 个乘积线性无关。秩 108 的论证按互补总次数配对，在同一个联合收缩秩上比较两条下界，避免把相同贡献累计两次。
+
+在仓库根目录分别运行以下命令，使用 Python 标准库复验 $148+25=173$ 份新证书。
+
+~~~sh
+python3 -S -B beyond-arithmetic/verify_pd10_54.py
+python3 -S -B beyond-arithmetic/toral-rank/paired108_check.py
+~~~
+
+另可运行下面的[通分复核程序](toral-rank/raw54_check.py)，它共用约束生成代码，在原坐标中独立完成算术求和。
+
+~~~sh
+python3 -S -B beyond-arithmetic/toral-rank/raw54_check.py
+~~~
+
+程序核对线性约束的整数和有理数推论。几何引理、分支覆盖和所引旧证明仍需人工审阅。下面保留此前各次研究的原始索引，范围与未完成项按当时的进度记录。
+
+---
+
 # 数论之外 · 十维主环面丛的独立秩 52、53 与 91
 
 2026-12-30　|　[矩形估计](toral-rank/WIDE.md)　·　[秩 53 的最后一支](toral-rank/EDGE53.md)　·　[两个奇次类](toral-rank/EIGHT91.md)　·　[不限制陈类秩的估计](toral-rank/THRESHOLD.md)
